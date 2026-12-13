@@ -1,0 +1,8 @@
+{
+  "title": "NCC B & C Certificate Practice",
+  "subjects": [
+    {"name": "Military Communication", "chapters": [
+      {"code": "MC1", "title": "MC I Types of Communication", "file": "data/mc1.json"}
+    ]}
+  ]
+}

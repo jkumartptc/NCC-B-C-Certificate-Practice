@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCC B &amp; C Certificate Practice</title>
+<meta name="claude:search" content="A mobile-friendly MCQ practice and mock test web app for NCC B and C certificate exam preparation, opening with a poster-style front page with the college letterhead, logos, subjects covered and an Enter button. Cadets pick a subject and chapter, practise questions with instant feedback, or take a timed mock test with shuffled options and a scored review. Styled in NCC red, deep blue and sky blue, like an exam practice or quiz app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#d52b1e;--blue:light-dark(#1b2a6b,#8fa3f0);--sky:#6fb8e6;--bg:light-dark(#f4f6fb,#0e1330);--card:light-dark(#fff,#18204a);--ink:light-dark(#111633,#eef1ff);--mute:light-dark(#555c7a,#aab1d6);--line:light-dark(#d9deec,#2c3670);--ok:light-dark(#137a3a,#5fd08a);--bad:light-dark(#c0271b,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+button,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.lh{background:#fff;color:#1b2a6b}
+.lh .in{max-width:1000px;margin:0 auto;padding:12px 12px;display:flex;align-items:center;gap:10px}
+.lh img{flex:none;width:clamp(56px,14vw,110px);height:auto}
+.lh .t{flex:1;text-align:center;line-height:1.2}
+.lh .n{font:700 clamp(17px,4.2vw,36px)/1.05 "Barlow Condensed",Barlow,sans-serif}
+.lh .s{font-weight:600;font-size:clamp(12px,2.6vw,19px);color:#222;margin-top:3px}
+.lh .u{font:700 clamp(15px,3.4vw,26px)/1.1 "Barlow Condensed",sans-serif;margin-top:6px;display:flex;align-items:center;justify-content:center;gap:10px}
+.lh .u::before,.lh .u::after{content:"";width:clamp(18px,7vw,70px);height:2px;background:#d52b1e}
+.lh .c{font-weight:600;font-size:clamp(11px,2.4vw,17px);color:#222}
+.flag{display:flex;height:6px}.flag i{flex:1}
+header{background:#1b2a6b;color:#fff}
+header .wrap{padding-block:16px 18px}
+header h1{font-size:clamp(26px,5vw,36px)}
+header p{margin:4px 0 0;color:#c9d3ff;font-size:15px}
+.back{background:none;border:0;color:#c9d3ff;padding:0;min-height:36px;font-weight:600}
+</style>
+<div class="lh">
+  <div class="in">
+    <img src="assets/college-logo.png" alt="Thiagarajar Polytechnic College logo">
+    <div class="t">
+      <div class="n">THIAGARAJAR POLYTECHNIC COLLEGE</div>
+      <div class="s">(Govt. Aided | Autonomous | NBA Accredited)</div>
+      <div class="s">SALEM – 636 005 &nbsp;|&nbsp; ESTD. 1958</div>
+      <div class="u">1/11 (TN) SIG COY NCC</div>
+      <div class="c">Thiagarajar Polytechnic College, Salem.</div>
+    </div>
+    <img src="assets/ncc-logo.png" alt="NCC logo">
+  </div>
+  <div class="flag"><i style="background:#d52b1e"></i><i style="background:#1b2a6b"></i><i style="background:#6fb8e6"></i></div>
+</div>
+
+<style>
+#landing{position:relative;overflow:hidden;background:radial-gradient(ellipse at 55% 38%,#fff 0,#e6f2fc 45%,#cfe6f8 100%);color:#1b2a6b}
+.hero{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.cadet{display:none}
+.hc{padding:22px 14px 120px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.ttl{background:#1b2a6b;color:#fff;transform:skew(-10deg);padding:10px 26px;box-shadow:6px 6px 0 #f5b400;border-radius:6px;text-align:center}
+.ttl h2{transform:skew(10deg);font:700 clamp(32px,8.5vw,70px)/1 "Barlow Condensed",sans-serif;font-style:italic;letter-spacing:.5px}
+.ttl em{color:#ffe600;font-style:italic}
+.rib{white-space:nowrap;background:#d52b1e;color:#fff;font:700 clamp(15px,4.2vw,32px)/1.1 "Barlow Condensed",sans-serif;font-style:italic;padding:8px clamp(12px,3vw,26px);border-radius:40px;text-align:center;box-shadow:0 4px 0 #8f1a12}
+.rib::before,.rib::after{content:"★";color:#f5b400;margin:0 10px;font-style:normal}
+.pills{display:grid;gap:12px;width:min(100%,440px)}
+.pill{display:flex;align-items:center;gap:14px;background:#1b2a6b;color:#fff;border-radius:40px;padding:8px 20px 8px 8px}
+.pill i{flex:none;width:58px;height:58px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.pill svg{width:32px;height:32px;stroke:#1b2a6b;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pill b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif}
+.pill span{color:#ffd43b;font:italic 700 19px/1.1 "Barlow Condensed",sans-serif}
+.subj{width:100%;border:3px solid #f5b400;border-radius:18px;background:#fff8e6;padding:30px 12px 14px;position:relative;margin-top:14px}
+.subj h3{position:absolute;top:-19px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#1b2a6b;color:#fff;font:italic 700 22px "Barlow Condensed",sans-serif;padding:6px 20px;border-radius:30px;border:2px solid #f5b400}
+.subj h3::before,.subj h3::after{content:"★";color:#f5b400;margin:0 8px;font-style:normal}
+.sg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sc{background:#fff;border:1px solid #f1d58a;border-radius:12px;padding:12px 8px;text-align:center;font-weight:700;color:#1b2a6b;font-size:15px;line-height:1.2}
+.sc i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;margin:0 auto 8px;color:#fff}
+.sc svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sc small{display:block;font-style:italic;font-weight:600;color:#3a4a9a;margin-top:2px}
+.enter{display:flex;align-items:center;gap:16px;background:linear-gradient(#e63a2c,#b81f14);color:#fff;border:3px solid #fff;box-shadow:0 6px 18px #b81f1466,0 0 0 2px #d52b1e;border-radius:60px;padding:10px 34px 10px 12px;font:italic 700 clamp(26px,6vw,44px) "Barlow Condensed",sans-serif;margin-top:6px}
+.enter i{width:56px;height:56px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.enter i::after{content:"";border-left:20px solid #d52b1e;border-block:13px solid transparent;margin-left:6px}
+.swoosh{position:absolute;left:0;bottom:0;width:100%;height:90px;pointer-events:none}
+@media(min-width:760px){
+ .hero{grid-template-columns:240px minmax(0,1fr)}
+ .cadet{display:block;width:100%;height:100%;object-fit:cover;object-position:top;align-self:stretch;-webkit-mask-image:linear-gradient(90deg,#000 70%,transparent);mask-image:linear-gradient(90deg,#000 70%,transparent)}
+ .sg{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+</style>
+<section id="landing">
+  <div class="hero">
+    <img class="cadet" src="assets/cadet.jpg" alt="NCC cadets on parade">
+    <div class="hc">
+      <div class="ttl"><h2>NCC <em>B &amp; C</em> CERTIFICATE</h2></div>
+      <div class="rib">PRACTICE &amp; MOCK TEST WEB APP</div>
+      <div class="pills">
+        <div class="pill"><i><svg viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/></svg></i><div><b>B Certificate</b><span>(1st &amp; 2nd Year)</span></div></div>
+        <div class="pill"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><circle cx="12" cy="9" r="2.5"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></i><div><b>C Certificate</b><span>(3rd Year)</span></div></div>
+        <div class="pill"><i><svg viewBox="0 0 24 24"><path d="M3 7h16l2 3H5z"/><path d="M3 12h16l2 3H5z"/><path d="M3 17h16l2 3H5z"/></svg></i><div><b>As per</b><span>NCC New Syllabus</span></div></div>
+      </div>
+      <div class="subj">
+        <h3>SUBJECTS COVERED</h3>
+        <div class="sg">
+          <div class="sc"><i style="background:#14808a"><svg viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/></svg></i>Life Skills<small>(Common Subject)</small></div>
+          <div class="sc"><i style="background:#a3203a"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="9" r="2.2"/><circle cx="19" cy="9" r="2.2"/><path d="M6 20v-3a6 6 0 0 1 12 0v3"/><path d="M1.5 19v-2a3.5 3.5 0 0 1 3.5-3.5M22.5 19v-2a3.5 3.5 0 0 0-3.5-3.5"/></svg></i>Nation Building &amp; Civic Preparedness</div>
+          <div class="sc"><i style="background:#1b2a6b"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></i>Technical Skills</div>
+          <div class="sc"><i style="background:#c0271b"><svg viewBox="0 0 24 24"><circle cx="8" cy="6" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="16" cy="6" r="2"/><path d="M3 13c2 0 4 1 5 3h4a2 2 0 0 0 0-4H9"/><path d="M21 13c-2 0-4 1-5 3"/><path d="M3 13v7h4l3-1h4l3 1h4v-7"/></svg></i>Social Service &amp; Community Development (SSCD)</div>
+        </div>
+      </div>
+      <button class="enter" id="enter"><i></i>ENTER WEB APP</button>
+    </div>
+  </div>
+  <svg class="swoosh" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q400 0 1000 40 L1000 48 Q400 12 0 72z" fill="#ff9933"/><path d="M0 72 Q400 12 1000 48 L1000 56 Q400 26 0 82z" fill="#fff"/><path d="M0 82 Q400 26 1000 56 L1000 90 L0 90z" fill="#138808"/></svg>
+</section>
+
+<header class="hide" id="topbar">
+  <div class="wrap">
+    <button class="back" id="toFront">← Front page</button>
+    <h1>NCC B &amp; C Certificate Practice</h1><p>Practise MCQs chapter by chapter, then take a timed mock test.</p>
+  </div>
+</header>
+
+<style>
+main{padding-block:22px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+.card h2{font-size:26px;margin-bottom:12px;color:var(--blue)}
+label{display:block;font-weight:600;margin:12px 0 6px}
+select{width:100%;padding:8px 12px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:8px 16px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.chip[aria-pressed=true]{background:var(--blue);color:var(--card);border-color:var(--blue)}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:18px}
+.mode{text-align:start;padding:16px;border:0;color:#fff}
+.mode b{display:block;font:700 24px "Barlow Condensed",sans-serif}
+.mode span{font-size:15px;opacity:.9}
+.m-prac{background:#1b2a6b}.m-test{background:#d52b1e}
+.count{color:var(--mute);font-size:15px;margin:10px 0 0}
+</style>
+<main class="wrap">
+<section id="home" class="hide">
+  <div class="card">
+    <h2>Choose what to study</h2>
+    <label for="subj">Subject</label>
+    <select id="subj"></select>
+    <label for="chap">Chapter</label>
+    <select id="chap"></select>
+    <p class="count" id="qcount">Loading questions…</p>
+    <label>Mock test length</label>
+    <div class="chips" id="lens"></div>
+    <div class="modes">
+      <button class="mode m-prac" id="goPrac"><b>Practice</b><span>One question at a time, answer shown instantly</span></button>
+      <button class="mode m-test" id="goTest"><b>Mock test</b><span>Timed, scored at the end with full review</span></button>
+    </div>
+  </div>
+  <p class="count">Options are shuffled every time, so remember the answer, not its letter.</p>
+</section>
+
+<style>
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+.bar .tag{font-weight:600;color:var(--mute)}
+.timer{font:700 24px "Barlow Condensed",sans-serif;color:var(--red)}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:16px}
+.prog i{display:block;height:100%;background:var(--sky);transition:width .2s}
+.qtext{font-size:20px;font-weight:600;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:center;text-align:start;padding:12px 14px;background:var(--bg);color:var(--ink);border:2px solid var(--line)}
+.opt b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);font-size:15px}
+.opt.sel{border-color:var(--blue)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--bg))}
+.fb{margin:14px 0 0;font-weight:600;min-height:1.5em}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn{padding:10px 20px;border:0;background:var(--blue);color:var(--card);font-weight:600}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.red{background:var(--red);color:#fff}
+.btn:disabled{opacity:.4;cursor:default}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.dots button{min-height:36px;min-width:36px;padding:0;font-size:14px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.dots .on{border:2px solid var(--blue)}.dots .done{background:var(--blue);color:var(--card)}
+</style>
+<section id="quiz" class="hide">
+  <div class="card">
+    <div class="bar"><span class="tag" id="qpos"></span><span class="timer" id="timer"></span><button class="btn alt" id="quit">Exit</button></div>
+    <div class="prog"><i id="progbar"></i></div>
+    <p class="qtext" id="qtext"></p>
+    <div class="opts" id="opts"></div>
+    <p class="fb" id="fb" aria-live="polite"></p>
+    <div class="nav">
+      <button class="btn alt" id="prev">Previous</button>
+      <button class="btn" id="next">Next</button>
+      <button class="btn red hide" id="submit">Submit test</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<style>
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.big{font:700 64px/1 "Barlow Condensed",sans-serif;color:var(--blue)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.stats div{background:var(--bg);border-radius:10px;padding:10px;text-align:center}
+.stats b{display:block;font:700 28px "Barlow Condensed",sans-serif}
+.rev{border-top:1px solid var(--line);padding:14px 0}
+.rev p{margin:0 0 6px;font-weight:600}
+.rev .a{font-size:15px;margin:2px 0}
+.ok-t{color:var(--ok)}.bad-t{color:var(--bad)}.mute{color:var(--mute)}
+</style>
+<section id="result" class="hide">
+  <div class="card">
+    <h2>Your result</h2>
+    <div class="score"><span class="big" id="pct"></span><span id="verdict"></span></div>
+    <div class="stats"><div><b class="ok-t" id="sOk"></b>Correct</div><div><b class="bad-t" id="sBad"></b>Wrong</div><div><b class="mute" id="sSkip"></b>Skipped</div></div>
+    <div class="nav"><button class="btn" id="again">Try another test</button><button class="btn alt" id="home2">Back to start</button><button class="btn alt" id="onlyWrong">Show wrong only</button></div>
+  </div>
+  <div class="card"><h2>Review answers</h2><div id="review"></div></div>
+</section>
+</main>
+
+<style>
+footer{background:#1b2a6b;color:#fff;text-align:center}
+footer .wrap{padding-block:16px;display:flex;align-items:center;justify-content:center;gap:14px;font:700 clamp(18px,4vw,26px) "Barlow Condensed",sans-serif}
+footer .wrap b{font:inherit;white-space:nowrap}footer .wrap::before,footer .wrap::after{content:"";flex:0 1 120px;height:3px;background:#f5b400}@media(max-width:480px){footer .wrap{flex-wrap:wrap;gap:4px 8px;font-size:17px}footer .wrap::before,footer .wrap::after{display:none}}
+footer span{color:#f5b400}
+</style>
+<footer>
+  <div class="wrap"><b>Developed by Lt. P. Jayakumar</b> <span>|</span> <b>NCC ANO</b></div>
+</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const L = ['A','B','C','D'];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const LENS = [10, 25, 50];
+let cat = null, cache = {}, len = 25, S = null, tick = null, wrongOnly = false;
+
+async function load(file) {
+  if (!cache[file]) { const r = await fetch(file); if (!r.ok) throw new Error(file); cache[file] = await r.json(); }
+  return cache[file];
+}
+
+function fillSubjects() {
+  $('subj').innerHTML = '<option value="all">All subjects</option>' + cat.subjects.map((s, i) => `<option value="${i}">${esc(s.name)}</option>`).join('');
+  fillChapters();
+}
+function chosenChapters() {
+  const sv = $('subj').value, cv = $('chap').value;
+  const subs = sv === 'all' ? cat.subjects : [cat.subjects[+sv]];
+  const chs = subs.flatMap(s => s.chapters);
+  return cv === 'all' ? chs : [chs[+cv]];
+}
+function fillChapters() {
+  const sv = $('subj').value;
+  const chs = (sv === 'all' ? cat.subjects : [cat.subjects[+sv]]).flatMap(s => s.chapters);
+  $('chap').innerHTML = '<option value="all">All chapters</option>' + chs.map((c, i) => `<option value="${i}">${esc(c.title)}</option>`).join('');
+  updateCount();
+}
+async function pool() {
+  const files = await Promise.all(chosenChapters().map(c => load(c.file)));
+  return files.flatMap(f => f.questions.map(q => ({ ...q, chapter: f.chapter })));
+}
+async function updateCount() {
+  try { const p = await pool(); $('qcount').textContent = p.length + ' questions available'; }
+  catch (e) { $('qcount').textContent = 'Could not load questions. Please refresh the page.'; }
+}
+function fillLens() {
+  $('lens').innerHTML = LENS.map(n => `<button class="chip" data-n="${n}" aria-pressed="${n === len}">${n} questions</button>`).join('');
+}
+
+function show(id) {
+  ['landing', 'home', 'quiz', 'result'].forEach(s => $(s).classList.toggle('hide', s !== id));
+  $('topbar').classList.toggle('hide', id === 'landing');
+  document.querySelector('main').classList.toggle('hide', id === 'landing');
+  window.scrollTo(0, 0);
+}
+$('enter').addEventListener('click', () => show('home'));
+$('toFront').addEventListener('click', () => { clearInterval(tick); show('landing'); });
+
+async function start(mode) {
+  let p;
+  try { p = await pool(); } catch (e) { $('qcount').textContent = 'Could not load questions. Please refresh the page.'; return; }
+  let qs = shuffle(p);
+  if (mode === 'test') qs = qs.slice(0, Math.min(len, qs.length));
+  S = { mode, i: 0, items: qs.map(q => { const order = shuffle([0, 1, 2, 3]); return { q, order, correct: order.indexOf(L.indexOf(q.answer)), pick: null }; }) };
+  clearInterval(tick); $('timer').textContent = '';
+  if (mode === 'test') {
+    S.end = Date.now() + qs.length * 36000;
+    tick = setInterval(timer, 500); timer();
+  }
+  $('submit').classList.toggle('hide', mode !== 'test');
+  $('dots').classList.toggle('hide', mode !== 'test');
+  show('quiz'); render();
+}
+function timer() {
+  const left = Math.max(0, S.end - Date.now()), m = Math.floor(left / 60000), s = Math.floor(left / 1000) % 60;
+  $('timer').textContent = m + ':' + String(s).padStart(2, '0');
+  if (!left) finish();
+}
+
+function render() {
+  const it = S.items[S.i], n = S.items.length, prac = S.mode === 'prac', answered = it.pick !== null;
+  $('qpos').textContent = `Question ${S.i + 1} of ${n} · ${it.q.chapter}`;
+  $('progbar').style.width = ((S.i + 1) / n * 100) + '%';
+  $('qtext').textContent = it.q.q;
+  $('opts').innerHTML = it.order.map((o, k) => {
+    let c = 'opt';
+    if (prac && answered) { if (k === it.correct) c += ' ok'; else if (k === it.pick) c += ' bad'; }
+    else if (k === it.pick) c += ' sel';
+    return `<button class="${c}" data-k="${k}"><b>${L[k]}</b><span>${esc(it.q.options[o])}</span></button>`;
+  }).join('');
+  $('fb').innerHTML = prac && answered ? (it.pick === it.correct ? '<span class="ok-t">Correct!</span>' : `<span class="bad-t">Not quite.</span> The answer is ${L[it.correct]}: ${esc(it.q.options[it.order[it.correct]])}`) : '';
+  $('prev').disabled = S.i === 0;
+  $('next').textContent = S.i === n - 1 ? (prac ? 'Finish' : 'Last question') : 'Next';
+  $('next').disabled = S.i === n - 1 && !prac;
+  if (!prac) $('dots').innerHTML = S.items.map((x, k) => `<button data-j="${k}" class="${k === S.i ? 'on ' : ''}${x.pick !== null ? 'done' : ''}" aria-label="Question ${k + 1}">${k + 1}</button>`).join('');
+}
+function pick(k) {
+  const it = S.items[S.i];
+  if (S.mode === 'prac' && it.pick !== null) return;
+  it.pick = k; render();
+}
+function finish() {
+  clearInterval(tick);
+  const ok = S.items.filter(x => x.pick === x.correct).length, skip = S.items.filter(x => x.pick === null).length, n = S.items.length, pct = Math.round(ok / n * 100);
+  $('pct').textContent = pct + '%';
+  $('verdict').textContent = pct >= 80 ? 'Excellent, well prepared.' : pct >= 60 ? 'Good. Revise the ones you missed.' : 'Keep practising this chapter.';
+  $('sOk').textContent = ok; $('sBad').textContent = n - ok - skip; $('sSkip').textContent = skip;
+  wrongOnly = false; $('onlyWrong').textContent = 'Show wrong only';
+  renderReview(); show('result');
+}
+function renderReview() {
+  $('review').innerHTML = S.items.map((x, k) => {
+    const right = x.pick === x.correct;
+    if (wrongOnly && right) return '';
+    const ans = esc(x.q.options[x.order[x.correct]]);
+    const yours = x.pick === null ? '<span class="mute">Skipped</span>' : `<span class="${right ? 'ok-t' : 'bad-t'}">${esc(x.q.options[x.order[x.pick]])}</span>`;
+    return `<div class="rev"><p>${k + 1}. ${esc(x.q.q)}</p><div class="a">Your answer: ${yours}</div>${right ? '' : `<div class="a">Correct answer: <span class="ok-t">${ans}</span></div>`}</div>`;
+  }).join('') || '<p class="mute">No wrong answers. Well done!</p>';
+}
+
+$('subj').addEventListener('change', fillChapters);
+$('chap').addEventListener('change', updateCount);
+$('lens').addEventListener('click', e => { const b = e.target.closest('[data-n]'); if (b) { len = +b.dataset.n; fillLens(); } });
+$('goPrac').addEventListener('click', () => start('prac'));
+$('goTest').addEventListener('click', () => start('test'));
+$('opts').addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) pick(+b.dataset.k); });
+$('dots').addEventListener('click', e => { const b = e.target.closest('[data-j]'); if (b) { S.i = +b.dataset.j; render(); } });
+$('prev').addEventListener('click', () => { if (S.i > 0) { S.i--; render(); } });
+$('next').addEventListener('click', () => { if (S.i < S.items.length - 1) { S.i++; render(); } else if (S.mode === 'prac') finish(); });
+$('submit').addEventListener('click', () => { const left = S.items.filter(x => x.pick === null).length; if (!left || $('submit').dataset.sure) { delete $('submit').dataset.sure; finish(); } else { $('submit').dataset.sure = 1; $('submit').textContent = `${left} unanswered. Tap again to submit`; setTimeout(() => { delete $('submit').dataset.sure; $('submit').textContent = 'Submit test'; }, 4000); } });
+$('quit').addEventListener('click', () => { clearInterval(tick); show('home'); });
+$('again').addEventListener('click', () => show('home'));
+$('home2').addEventListener('click', () => show('home'));
+$('onlyWrong').addEventListener('click', () => { wrongOnly = !wrongOnly; $('onlyWrong').textContent = wrongOnly ? 'Show all' : 'Show wrong only'; renderReview(); });
+document.addEventListener('keydown', e => { if ($('quiz').classList.contains('hide')) return; const k = 'abcd'.indexOf(e.key.toLowerCase()); if (k >= 0) pick(k); if (e.key === 'ArrowRight') $('next').click(); if (e.key === 'ArrowLeft') $('prev').click(); });
+
+fillLens();
+load('data/subjects.json').then(c => { cat = c; fillSubjects(); }).catch(() => { $('qcount').textContent = 'Could not load the subject list. Please refresh the page.'; });
+}
+</script>
+</body>
+</html>
