@@ -1,0 +1,609 @@
+{
+ "code": "MC3",
+ "subject": "Military Communication",
+ "chapter": "MC III Wireless Communication & Latest Trends",
+ "certificate": "Both",
+ "source": "3 Military Communication/MC III Wireless Communication  Latest Trends .pdf",
+ "questions": [
+  {
+   "id": "MC3-001",
+   "q": "Wireless communication means:",
+   "options": [
+    "Communication through wires",
+    "Communication without physical wires",
+    "Postal communication",
+    "Optical communication only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MC3-002",
+   "q": "Wireless communication mainly uses:",
+   "options": [
+    "Water waves",
+    "Radio waves",
+    "Sound waves",
+    "Heat waves"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MC3-003",
+   "q": "The basic components of a wireless communication system are:",
+   "options": [
+    "Transmitter, Channel, Receiver",
+    "Keyboard, Monitor, CPU",
+    "Camera, Screen, Printer",
+    "Router, Switch, Hub only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-004",
+   "q": "Which device converts electrical signals into radio waves?",
+   "options": [
+    "Receiver",
+    "Antenna",
+    "Printer",
+    "Scanner"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MC3-005",
+   "q": "A walkie-talkie is an example of:",
+   "options": [
+    "Wired communication",
+    "Wireless communication",
+    "Optical communication",
+    "Satellite TV"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MC3-006",
+   "q": "Which communication is commonly used by the Armed Forces during operations?",
+   "options": [
+    "Wireless radio communication",
+    "Postal service",
+    "Courier service",
+    "Fax only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-007",
+   "q": "Wireless communication provides:",
+   "options": [
+    "Mobility",
+    "Fixed location only",
+    "Paper communication",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-008",
+   "q": "Which frequency band is commonly used for Wi-Fi?",
+   "options": [
+    "2.4 GHz",
+    "5 GHz",
+    "Both A and B",
+    "50 MHz only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MC3-009",
+   "q": "Wi-Fi stands for:",
+   "options": [
+    "Wireless Fidelity",
+    "Wide Fiber",
+    "Wireless Frequency",
+    "Wired Fidelity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-010",
+   "q": "Bluetooth is mainly used for:",
+   "options": [
+    "Long-distance communication",
+    "Short-range wireless communication",
+    "Satellite communication",
+    "Television broadcasting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MC3-011",
+   "q": "NFC stands for:",
+   "options": [
+    "Near Field Communication",
+    "New Frequency Communication",
+    "National Fibre Communication",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-012",
+   "q": "GPS is mainly used for:",
+   "options": [
+    "Navigation",
+    "Cooking",
+    "Banking",
+    "Printing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-013",
+   "q": "GPS works through:",
+   "options": [
+    "Satellites",
+    "Underground cables",
+    "Optical fibre",
+    "Telephone lines"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-014",
+   "q": "Which network covers a small area like a home?",
+   "options": [
+    "LAN",
+    "WAN",
+    "MAN",
+    "PAN"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-015",
+   "q": "PAN stands for:",
+   "options": [
+    "Personal Area Network",
+    "Public Area Network",
+    "Private Access Network",
+    "Permanent Area Network"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-016",
+   "q": "Mobile communication is an example of:",
+   "options": [
+    "Wireless communication",
+    "Wired communication",
+    "Mechanical communication",
+    "Optical communication only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-017",
+   "q": "Which generation introduced high-speed internet on mobile phones?",
+   "options": [
+    "2G",
+    "3G",
+    "1G",
+    "0G"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MC3-018",
+   "q": "4G mainly provides:",
+   "options": [
+    "Faster internet than 3G",
+    "Postal service",
+    "Fax service only",
+    "Telegraph service"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-019",
+   "q": "5G offers:",
+   "options": [
+    "High speed and low latency",
+    "Slow communication",
+    "Only voice calls",
+    "No internet"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-020",
+   "q": "Latency means:",
+   "options": [
+    "Delay in communication",
+    "Signal strength",
+    "Battery life",
+    "Frequency"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-021",
+   "q": "Which technology connects smart devices to the internet?",
+   "options": [
+    "IoT",
+    "GPS",
+    "Radar",
+    "Morse Code"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-022",
+   "q": "IoT stands for:",
+   "options": [
+    "Internet of Things",
+    "Internet of Technology",
+    "Indian Online Technology",
+    "Internal Operating Terminal"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-023",
+   "q": "Smart homes are based on:",
+   "options": [
+    "IoT",
+    "Telegraph",
+    "Morse code",
+    "Wired telephone only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-024",
+   "q": "Which communication system provides global coverage?",
+   "options": [
+    "Satellite communication",
+    "LAN",
+    "PAN",
+    "Bluetooth"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-025",
+   "q": "ISRO mainly provides:",
+   "options": [
+    "Space and satellite services",
+    "Railway services",
+    "Banking services",
+    "Shipping services"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-026",
+   "q": "Which satellite system is developed by India for navigation?",
+   "options": [
+    "NavIC",
+    "GPS (USA)",
+    "Galileo",
+    "GLONASS"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-027",
+   "q": "AI in communication helps in:",
+   "options": [
+    "Network optimization",
+    "Cooking food",
+    "Printing books",
+    "Driving trains manually"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-028",
+   "q": "Which technology improves communication security?",
+   "options": [
+    "Encryption",
+    "Deletion",
+    "Formatting",
+    "Compression only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-029",
+   "q": "Cyber security protects:",
+   "options": [
+    "Digital information",
+    "Roads",
+    "Buildings",
+    "Forests"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-030",
+   "q": "Cloud computing allows:",
+   "options": [
+    "Online data storage",
+    "Paper storage",
+    "Radio repair",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-031",
+   "q": "Which device provides wireless internet access?",
+   "options": [
+    "Wi-Fi Router",
+    "Printer",
+    "Scanner",
+    "Keyboard"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-032",
+   "q": "Which communication uses electromagnetic waves?",
+   "options": [
+    "Wireless communication",
+    "Postal communication",
+    "Courier service",
+    "Hand signals only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-033",
+   "q": "6G is expected to provide:",
+   "options": [
+    "Even faster communication than 5G",
+    "Slower internet",
+    "No wireless services",
+    "Fax communication only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-034",
+   "q": "Which is NOT a wireless technology?",
+   "options": [
+    "Bluetooth",
+    "Wi-Fi",
+    "Optical Fibre Cable",
+    "NFC"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MC3-035",
+   "q": "Which communication is suitable in disaster management?",
+   "options": [
+    "Wireless communication",
+    "Postal communication",
+    "Courier service",
+    "Printed notices only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-036",
+   "q": "Drones mainly communicate using:",
+   "options": [
+    "Wireless signals",
+    "Telegraph",
+    "Postal letters",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-037",
+   "q": "Which communication is best for remote areas?",
+   "options": [
+    "Satellite communication",
+    "Wired LAN only",
+    "Telegraph",
+    "Fax"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-038",
+   "q": "Wi-Fi mainly provides:",
+   "options": [
+    "Internet connectivity",
+    "Electricity",
+    "Water supply",
+    "Fuel supply"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-039",
+   "q": "Bluetooth range is generally:",
+   "options": [
+    "Short",
+    "Very long",
+    "Worldwide",
+    "Unlimited"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-040",
+   "q": "Wireless communication reduces:",
+   "options": [
+    "Cable dependency",
+    "Internet speed",
+    "Radio signals",
+    "Electricity generation"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-041",
+   "q": "Which generation first introduced digital mobile communication?",
+   "options": [
+    "2G",
+    "1G",
+    "3G",
+    "5G"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-042",
+   "q": "Video conferencing mainly uses:",
+   "options": [
+    "Internet communication",
+    "Telegraph",
+    "Postal service",
+    "Fax only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-043",
+   "q": "Which communication is used in smartphones?",
+   "options": [
+    "Cellular network",
+    "Morse code",
+    "Semaphore",
+    "Postal service"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-044",
+   "q": "Wireless communication is widely used in:",
+   "options": [
+    "Defence and disaster response",
+    "Agriculture only",
+    "Printing only",
+    "Banking only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-045",
+   "q": "Which is a benefit of wireless communication?",
+   "options": [
+    "Easy installation",
+    "Limited mobility",
+    "High cable cost",
+    "No portability"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-046",
+   "q": "Which communication technology supports smart cities?",
+   "options": [
+    "IoT",
+    "Morse Code",
+    "Telegraph",
+    "Fax"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-047",
+   "q": "Which latest trend supports autonomous vehicles?",
+   "options": [
+    "5G communication",
+    "Telegraph",
+    "Fax",
+    "Postal service"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-048",
+   "q": "Wireless communication is affected by:",
+   "options": [
+    "Interference",
+    "Ink quality",
+    "Paper size",
+    "Stapler pins"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-049",
+   "q": "Which is an important requirement for secure wireless communication?",
+   "options": [
+    "Encryption",
+    "Paper records",
+    "Manual typing",
+    "Carbon copy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MC3-050",
+   "q": "The future of communication is expected to include:",
+   "options": [
+    "AI, IoT, 6G and satellite integration",
+    "Telegraph only",
+    "Morse code only",
+    "Fax only"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

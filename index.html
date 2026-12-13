@@ -283,7 +283,7 @@ async function start(mode) {
   try { p = await pool(); } catch (e) { $('qcount').textContent = 'Could not load questions. Please refresh the page.'; return; }
   let qs = shuffle(p);
   if (mode === 'test') qs = qs.slice(0, Math.min(len, qs.length));
-  S = { mode, i: 0, items: qs.map(q => { const order = shuffle([0, 1, 2, 3]); return { q, order, correct: order.indexOf(L.indexOf(q.answer)), pick: null }; }) };
+  S = { mode, i: 0, items: qs.map(q => { const fixed = q.options.some(o => /^(both|all|none|neither)\b/i.test(o)); const order = fixed ? [0, 1, 2, 3] : shuffle([0, 1, 2, 3]); return { q, order, correct: order.indexOf(L.indexOf(q.answer)), pick: null }; }) };
   clearInterval(tick); $('timer').textContent = '';
   if (mode === 'test') {
     S.end = Date.now() + qs.length * 36000;

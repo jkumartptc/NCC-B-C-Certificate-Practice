@@ -2,7 +2,9 @@
   "title": "NCC B & C Certificate Practice",
   "subjects": [
     {"name": "Military Communication", "chapters": [
-      {"code": "MC1", "title": "MC I Types of Communication", "file": "data/mc1.json"}
+      {"code": "MC1", "title": "MC I Types of Communication", "file": "data/mc1.json"},
+      {"code": "MC2", "title": "MC II Basics of RT Procedure & Phonetic Alphabets", "file": "data/mc2.json"},
+      {"code": "MC3", "title": "MC III Wireless Communication & Latest Trends", "file": "data/mc3.json"}
     ]}
   ]
 }
