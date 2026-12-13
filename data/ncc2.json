@@ -1,0 +1,597 @@
+{
+ "code": "NCC2",
+ "subject": "NCC Building Blocks",
+ "chapter": "NCC II Incentives to NCC Cadets, Duties & Responsibilities",
+ "certificate": "Both",
+ "source": "16 NCC Building Blocks/NCC II   Incentives to NCC Cadets, Duties  Responsibilities.pdf",
+ "questions": [
+  {
+   "id": "NCC2-001",
+   "q": "What is one of the major objectives of providing incentives to NCC cadets?",
+   "options": [
+    "To increase school fees",
+    "To encourage youth participation and excellence",
+    "To reduce training time",
+    "To promote private jobs"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-002",
+   "q": "Which certificate is most beneficial for entry into the Armed Forces?",
+   "options": [
+    "A Certificate",
+    "B Certificate",
+    "C Certificate",
+    "D Certificate"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-003",
+   "q": "NCC 'C' Certificate holders get special entry into which process for Army officer selection?",
+   "options": [
+    "Written Exam only",
+    "Direct SSB Interview (subject to eligibility)",
+    "Medical Test only",
+    "Physical Test only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-004",
+   "q": "NCC incentives are provided mainly by:",
+   "options": [
+    "Private companies",
+    "Central and State Governments",
+    "NGOs only",
+    "Banks only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-005",
+   "q": "Which of the following is an educational incentive for NCC cadets?",
+   "options": [
+    "Free hostel for all",
+    "Bonus marks/weightage in admissions (varies by state)",
+    "Free laptops for all cadets",
+    "Free coaching for all"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-006",
+   "q": "NCC cadets may receive scholarships based on:",
+   "options": [
+    "Attendance only",
+    "Merit and eligibility",
+    "Age only",
+    "Religion"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-007",
+   "q": "Financial assistance is provided to cadets in case of:",
+   "options": [
+    "Vacation travel",
+    "Injury during authorised NCC activities",
+    "Buying uniforms privately",
+    "Sports only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-008",
+   "q": "NCC cadets may receive awards for:",
+   "options": [
+    "Poor discipline",
+    "Outstanding performance",
+    "Late attendance",
+    "Absence from camps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-009",
+   "q": "Which Ministry provides bonus marks for NCC certificate holders in CAPF recruitment?",
+   "options": [
+    "Ministry of Education",
+    "Ministry of Home Affairs",
+    "Ministry of Railways",
+    "Ministry of Health"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-010",
+   "q": "NCC helps cadets develop:",
+   "options": [
+    "Indiscipline",
+    "Leadership qualities",
+    "Carelessness",
+    "Laziness"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-011",
+   "q": "The word \"Cadet\" means:",
+   "options": [
+    "Officer",
+    "Trainer",
+    "Trainee",
+    "Soldier"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-012",
+   "q": "SD/SW stands for:",
+   "options": [
+    "Senior Division/Senior Wing",
+    "State Division/State Wing",
+    "Student Division/Student Wing",
+    "Service Division/Service Wing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-013",
+   "q": "NCC cadets are expected to maintain:",
+   "options": [
+    "Discipline and honesty",
+    "Carelessness",
+    "Fear",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-014",
+   "q": "A cadet should always respect:",
+   "options": [
+    "Rules and regulations",
+    "Rumours",
+    "Personal opinions only",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-015",
+   "q": "NCC cadets should obey:",
+   "options": [
+    "Unauthorised persons",
+    "Lawful orders of seniors",
+    "Friends only",
+    "Nobody"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-016",
+   "q": "Which quality is most important for an NCC cadet?",
+   "options": [
+    "Selfishness",
+    "Discipline",
+    "Anger",
+    "Negligence"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-017",
+   "q": "Cadets should wear:",
+   "options": [
+    "Casual dress during parade",
+    "Proper NCC uniform",
+    "Any dress they like",
+    "Sports dress only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-018",
+   "q": "NCC cadets should protect:",
+   "options": [
+    "Public property",
+    "Only private property",
+    "Nothing",
+    "Personal vehicles only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-019",
+   "q": "Which value is promoted by NCC?",
+   "options": [
+    "National integration",
+    "Regionalism",
+    "Disunity",
+    "Violence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-020",
+   "q": "NCC encourages cadets to become:",
+   "options": [
+    "Responsible citizens",
+    "Careless citizens",
+    "Self-centred people",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-021",
+   "q": "A cadet must attend:",
+   "options": [
+    "NCC parades regularly",
+    "Only annual camps",
+    "No parade",
+    "Sports only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-022",
+   "q": "Which behaviour is expected from NCC cadets?",
+   "options": [
+    "Good conduct",
+    "Misconduct",
+    "Indiscipline",
+    "Disrespect"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-023",
+   "q": "NCC cadets should help during:",
+   "options": [
+    "Community service activities",
+    "Illegal activities",
+    "Strikes",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-024",
+   "q": "Cadets should maintain:",
+   "options": [
+    "Personal hygiene",
+    "Untidiness",
+    "Poor turnout",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-025",
+   "q": "Which quality strengthens teamwork?",
+   "options": [
+    "Cooperation",
+    "Jealousy",
+    "Ego",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-026",
+   "q": "NCC develops:",
+   "options": [
+    "Leadership",
+    "Fearfulness",
+    "Indiscipline",
+    "Weak character"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-027",
+   "q": "Cadets should be:",
+   "options": [
+    "Punctual",
+    "Habitually late",
+    "Irregular",
+    "Careless"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-028",
+   "q": "NCC promotes:",
+   "options": [
+    "Social service",
+    "Violence",
+    "Corruption",
+    "Discrimination"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-029",
+   "q": "Cadets should respect:",
+   "options": [
+    "All religions and cultures",
+    "Only their own group",
+    "None",
+    "Foreign rules only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-030",
+   "q": "Which is a core NCC value?",
+   "options": [
+    "Unity and Discipline",
+    "Division and Fear",
+    "Anger and Violence",
+    "Pride only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-031",
+   "q": "NCC cadets should maintain:",
+   "options": [
+    "Physical fitness",
+    "Poor health habits",
+    "Laziness",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-032",
+   "q": "Cadets should participate actively in:",
+   "options": [
+    "NCC training",
+    "Rumour spreading",
+    "Unauthorised activities",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-033",
+   "q": "Which activity reflects social responsibility?",
+   "options": [
+    "Blood donation awareness",
+    "Vandalism",
+    "Littering",
+    "Fighting"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-034",
+   "q": "NCC encourages:",
+   "options": [
+    "Environmental protection",
+    "Pollution",
+    "Deforestation",
+    "Wastefulness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-035",
+   "q": "Cadets should always show:",
+   "options": [
+    "Patriotism",
+    "Disrespect",
+    "Fear",
+    "Selfishness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-036",
+   "q": "Which is an important responsibility during camps?",
+   "options": [
+    "Follow camp discipline",
+    "Ignore rules",
+    "Skip activities",
+    "Disturb others"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-037",
+   "q": "NCC cadets should be role models in:",
+   "options": [
+    "Character and behaviour",
+    "Misconduct",
+    "Indiscipline",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-038",
+   "q": "Cadets should respect:",
+   "options": [
+    "National Flag and National Anthem",
+    "None of these",
+    "Only local symbols",
+    "Personal symbols"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-039",
+   "q": "NCC aims to produce:",
+   "options": [
+    "Future leaders",
+    "Undisciplined youth",
+    "Unemployed youth",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-040",
+   "q": "NCC develops the spirit of:",
+   "options": [
+    "Selfless service",
+    "Selfishness",
+    "Hatred",
+    "Negligence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-041",
+   "q": "Which quality helps cadets during emergencies?",
+   "options": [
+    "Presence of mind",
+    "Panic",
+    "Fear",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-042",
+   "q": "NCC cadets should avoid:",
+   "options": [
+    "Indiscipline",
+    "Teamwork",
+    "Punctuality",
+    "Honesty"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-043",
+   "q": "NCC cadets are encouraged to participate in:",
+   "options": [
+    "Adventure activities",
+    "Illegal activities",
+    "Gambling",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-044",
+   "q": "Cadets should maintain good relations with:",
+   "options": [
+    "Fellow cadets and instructors",
+    "Nobody",
+    "Only friends",
+    "Opponents"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-045",
+   "q": "Which of the following is a responsibility of an NCC cadet?",
+   "options": [
+    "Serve society willingly",
+    "Break rules",
+    "Spread rumours",
+    "Ignore duties"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-046",
+   "q": "NCC promotes national unity through:",
+   "options": [
+    "Unity in Diversity",
+    "Regional hatred",
+    "Discrimination",
+    "Violence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-047",
+   "q": "Which of the following is an incentive available to deserving NCC cadets?",
+   "options": [
+    "Scholarships and awards",
+    "Guaranteed government job for everyone",
+    "Free car",
+    "Free land"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-048",
+   "q": "An NCC cadet should always display:",
+   "options": [
+    "Integrity and responsibility",
+    "Dishonesty",
+    "Carelessness",
+    "Arrogance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "NCC2-049",
+   "q": "The overall aim of NCC incentives and responsibilities is to develop:",
+   "options": [
+    "Disciplined, responsible and patriotic citizens",
+    "Only athletes",
+    "Only soldiers",
+    "Only government employees"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

@@ -1,6 +1,11 @@
 {
   "title": "NCC B & C Certificate Practice",
   "subjects": [
+    {"name": "NCC Building Blocks", "chapters": [
+      {"code": "NCC1", "title": "NCC I What NCC Means, Aim, Objectives & Organisation", "file": "data/ncc1.json"},
+      {"code": "NCC2", "title": "NCC II Incentives, Duties & Responsibilities", "file": "data/ncc2.json"},
+      {"code": "NCC3", "title": "NCC III Training Curriculum & Camps", "file": "data/ncc3.json"}
+    ]},
     {"name": "Military Communication", "chapters": [
       {"code": "MC1", "title": "MC I Types of Communication", "file": "data/mc1.json"},
       {"code": "MC2", "title": "MC II Basics of RT Procedure & Phonetic Alphabets", "file": "data/mc2.json"},
