@@ -1,0 +1,489 @@
+{
+ "code": "AF6",
+ "subject": "Armed Forces",
+ "chapter": "AF VI Role and Task of CAPF and Police Forces",
+ "certificate": "Both",
+ "source": "1 Armed Forces/AF VI ROLE AND TASK OF CAPF AND.pdf",
+ "questions": [
+  {
+   "id": "AF6-001",
+   "q": "BSF is mainly responsible for:",
+   "options": [
+    "Railway Security",
+    "Indo-Pakistan and Indo-Bangladesh border security",
+    "VIP Security",
+    "Airport Security"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF6-002",
+   "q": "ITBP guards the border with:",
+   "options": [
+    "Pakistan",
+    "Nepal",
+    "China",
+    "Bangladesh"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF6-003",
+   "q": "CISF provides security to:",
+   "options": [
+    "Villages",
+    "Industrial establishments and airports",
+    "Forests",
+    "Farms"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF6-004",
+   "q": "SSB guards India's border with:",
+   "options": [
+    "Nepal and Bhutan",
+    "Pakistan",
+    "China",
+    "Myanmar"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-005",
+   "q": "Assam Rifles mainly operates in:",
+   "options": [
+    "Western India",
+    "North-East India",
+    "Southern India",
+    "Central India"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF6-006",
+   "q": "RPF stands for:",
+   "options": [
+    "Railway Protection Force",
+    "Road Protection Force",
+    "Reserve Police Force",
+    "Railway Patrol Force"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-007",
+   "q": "State Police functions under:",
+   "options": [
+    "Central Government",
+    "State Government",
+    "Parliament",
+    "President"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF6-008",
+   "q": "The main duty of State Police is:",
+   "options": [
+    "Border Security",
+    "Maintaining law and order",
+    "Air Defence",
+    "Naval Patrol"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF6-009",
+   "q": "Police investigate:",
+   "options": [
+    "Crimes",
+    "Elections",
+    "School Activities",
+    "Banking"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-010",
+   "q": "Traffic management is handled mainly by:",
+   "options": [
+    "Army",
+    "Police",
+    "Navy",
+    "BSF"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF6-011",
+   "q": "Which force is known as the first line of defence at international borders?",
+   "options": [
+    "BSF",
+    "CISF",
+    "CRPF",
+    "Police"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-012",
+   "q": "Which CAPF assists during elections?",
+   "options": [
+    "CRPF",
+    "Navy",
+    "Air Force",
+    "Coast Guard"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-013",
+   "q": "VIP security is mainly provided by:",
+   "options": [
+    "CRPF",
+    "NSG",
+    "Police",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF6-014",
+   "q": "Which force protects Parliament during emergencies?",
+   "options": [
+    "BSF",
+    "CRPF",
+    "Delhi Police with CAPFs",
+    "Navy"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF6-015",
+   "q": "The motto of the Police is mainly to:",
+   "options": [
+    "Win Wars",
+    "Protect citizens and maintain peace",
+    "Guard Borders",
+    "Build Roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF6-016",
+   "q": "Which force provides disaster rescue support along with NDRF?",
+   "options": [
+    "CAPFs",
+    "Navy only",
+    "Air Force only",
+    "Railways"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-017",
+   "q": "Which police wing deals with cyber crimes?",
+   "options": [
+    "Cyber Crime Cell",
+    "Traffic Police",
+    "Railway Police",
+    "Forest Police"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-018",
+   "q": "Which CAPF specializes in anti-Naxal operations?",
+   "options": [
+    "CRPF (CoBRA Units)",
+    "CISF",
+    "BSF",
+    "ITBP"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-019",
+   "q": "A police station is headed by:",
+   "options": [
+    "SHO (Station House Officer)",
+    "Collector",
+    "Judge",
+    "Governor"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-020",
+   "q": "Border fencing is mainly supervised by:",
+   "options": [
+    "BSF",
+    "Police",
+    "Navy",
+    "Air Force"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-021",
+   "q": "Which force prevents cross-border smuggling?",
+   "options": [
+    "BSF",
+    "CISF",
+    "Police",
+    "RPF"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-022",
+   "q": "CAPFs help during:",
+   "options": [
+    "Natural disasters",
+    "Sports only",
+    "Elections only",
+    "Festivals only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-023",
+   "q": "Which force guards railway property?",
+   "options": [
+    "RPF",
+    "CRPF",
+    "BSF",
+    "CISF"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-024",
+   "q": "Maintaining communal harmony is a duty of:",
+   "options": [
+    "Police",
+    "Navy",
+    "Air Force",
+    "Coast Guard"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-025",
+   "q": "Police enforce:",
+   "options": [
+    "Laws",
+    "School Rules",
+    "Company Rules",
+    "Club Rules"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-026",
+   "q": "Investigation of theft cases is done by:",
+   "options": [
+    "Police",
+    "Army",
+    "BSF",
+    "CISF"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-027",
+   "q": "Which force is deployed for riot control?",
+   "options": [
+    "CRPF",
+    "Navy",
+    "Coast Guard",
+    "Air Force"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-028",
+   "q": "Which force protects public sector undertakings?",
+   "options": [
+    "CISF",
+    "BSF",
+    "Police",
+    "ITBP"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-029",
+   "q": "Which CAPF assists the Army in border areas?",
+   "options": [
+    "Assam Rifles",
+    "CISF",
+    "RPF",
+    "Police"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-030",
+   "q": "The emergency helpline number in India is:",
+   "options": [
+    "100",
+    "112",
+    "108",
+    "101"
+   ],
+   "answer": "B",
+   "status": "reworded"
+  },
+  {
+   "id": "AF6-031",
+   "q": "Which force conducts anti-insurgency operations in the Northeast?",
+   "options": [
+    "Assam Rifles",
+    "CISF",
+    "RPF",
+    "Police"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-032",
+   "q": "Who registers an FIR?",
+   "options": [
+    "Police",
+    "Judge",
+    "Collector",
+    "Army"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-033",
+   "q": "Which force guards the Indo-Nepal border?",
+   "options": [
+    "SSB",
+    "BSF",
+    "ITBP",
+    "CISF"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-034",
+   "q": "CAPFs are trained for:",
+   "options": [
+    "Internal Security",
+    "Farming",
+    "Banking",
+    "Teaching"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-035",
+   "q": "Which police unit controls vehicle movement?",
+   "options": [
+    "Traffic Police",
+    "Railway Police",
+    "Cyber Police",
+    "Forest Police"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-036",
+   "q": "Police help in:",
+   "options": [
+    "Crime Prevention",
+    "Space Research",
+    "Weather Forecasting",
+    "Agriculture"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-037",
+   "q": "Which CAPF is called the 'Sentinels of the Himalayas'?",
+   "options": [
+    "ITBP",
+    "BSF",
+    "CISF",
+    "SSB"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-038",
+   "q": "CAPFs work in coordination with:",
+   "options": [
+    "State Police",
+    "Army",
+    "Civil Administration",
+    "All of the above"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-039",
+   "q": "The ultimate objective of CAPFs and Police is:",
+   "options": [
+    "Maintain national security, law and order, and protect citizens",
+    "Collect Taxes",
+    "Conduct Elections",
+    "Manage Banks"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF6-040",
+   "q": "The primary role of the CRPF is:",
+   "options": [
+    "Air Defence",
+    "Internal Security and Law & Order",
+    "Naval Operations",
+    "Coastal Security"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

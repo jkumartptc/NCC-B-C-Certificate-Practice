@@ -1,0 +1,609 @@
+{
+ "code": "AF3",
+ "subject": "Armed Forces",
+ "chapter": "AF III Honours and Awards of the Indian Armed Forces",
+ "certificate": "Both",
+ "source": "1 Armed Forces/AF III HONOURS AND AWARDS OF.pdf",
+ "questions": [
+  {
+   "id": "AF3-001",
+   "q": "Which is the highest wartime gallantry award in India?",
+   "options": [
+    "Ashoka Chakra",
+    "Param Vir Chakra",
+    "Maha Vir Chakra",
+    "Vir Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-002",
+   "q": "Which is the highest peacetime gallantry award?",
+   "options": [
+    "Kirti Chakra",
+    "Shaurya Chakra",
+    "Ashoka Chakra",
+    "Sena Medal"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-003",
+   "q": "The Param Vir Chakra was instituted in:",
+   "options": [
+    "1945",
+    "1947",
+    "1950",
+    "1952"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-004",
+   "q": "Who designed the Param Vir Chakra medal?",
+   "options": [
+    "Abanindranath Tagore",
+    "Savitri Khanolkar",
+    "M.F. Husain",
+    "Nandalal Bose"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-005",
+   "q": "The second-highest wartime gallantry award is:",
+   "options": [
+    "Vir Chakra",
+    "Maha Vir Chakra",
+    "Ashoka Chakra",
+    "Kirti Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-006",
+   "q": "The third-highest wartime gallantry award is:",
+   "options": [
+    "Vir Chakra",
+    "Shaurya Chakra",
+    "Sena Medal",
+    "Vishisht Seva Medal"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-007",
+   "q": "The second-highest peacetime gallantry award is:",
+   "options": [
+    "Shaurya Chakra",
+    "Kirti Chakra",
+    "Sena Medal",
+    "Vir Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-008",
+   "q": "The third-highest peacetime gallantry award is:",
+   "options": [
+    "Shaurya Chakra",
+    "Kirti Chakra",
+    "Sena Medal",
+    "Maha Vir Chakra"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-009",
+   "q": "Which award is given for distinguished service of the highest order?",
+   "options": [
+    "Param Vishisht Seva Medal",
+    "Ati Vishisht Seva Medal",
+    "Vishisht Seva Medal",
+    "Sena Medal"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-010",
+   "q": "Which medal is awarded for distinguished service of an exceptional order?",
+   "options": [
+    "Vishisht Seva Medal",
+    "Ati Vishisht Seva Medal",
+    "Sena Medal",
+    "Kirti Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-011",
+   "q": "Vishisht Seva Medal is awarded for:",
+   "options": [
+    "Gallantry in war",
+    "Distinguished service of a high order",
+    "Civilian bravery",
+    "Sports"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-012",
+   "q": "Sena Medal is associated with the:",
+   "options": [
+    "Indian Navy",
+    "Indian Air Force",
+    "Indian Army",
+    "Coast Guard"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-013",
+   "q": "Nao Sena Medal is awarded by the:",
+   "options": [
+    "Army",
+    "Navy",
+    "Air Force",
+    "BSF"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-014",
+   "q": "Vayu Sena Medal is awarded by the:",
+   "options": [
+    "Army",
+    "Navy",
+    "Air Force",
+    "Assam Rifles"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-015",
+   "q": "Param Vir Chakra is awarded for:",
+   "options": [
+    "Distinguished service",
+    "Highest wartime bravery",
+    "Civil services",
+    "Sports achievements"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-016",
+   "q": "Ashoka Chakra is awarded for:",
+   "options": [
+    "Wartime gallantry",
+    "Peacetime gallantry",
+    "Distinguished service",
+    "Scientific research"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-017",
+   "q": "Gallantry awards are announced mainly on:",
+   "options": [
+    "Independence Day & Republic Day",
+    "Army Day only",
+    "Navy Day only",
+    "Air Force Day only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-018",
+   "q": "PVC ribbon colour is:",
+   "options": [
+    "Blue",
+    "Purple",
+    "Green",
+    "Red"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-019",
+   "q": "Maha Vir Chakra is awarded during:",
+   "options": [
+    "Peace",
+    "War",
+    "Sports",
+    "Disaster relief"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-020",
+   "q": "Vir Chakra is awarded for:",
+   "options": [
+    "Wartime gallantry",
+    "Long service",
+    "Peacekeeping only",
+    "Sports"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-021",
+   "q": "Ashoka Chakra series replaced the:",
+   "options": [
+    "Param Vir Chakra",
+    "Ashoka Medal Classes I, II & III",
+    "Sena Medal",
+    "Police Medal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-022",
+   "q": "Kirti Chakra was formerly known as:",
+   "options": [
+    "Ashoka Chakra Class II",
+    "Vir Chakra",
+    "Maha Vir Chakra",
+    "Sena Medal"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-023",
+   "q": "Shaurya Chakra was formerly known as:",
+   "options": [
+    "Ashoka Chakra Class III",
+    "Vir Chakra",
+    "Sena Medal",
+    "Police Medal"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-024",
+   "q": "Which medal recognizes exceptional devotion to duty?",
+   "options": [
+    "Sena Medal",
+    "Param Vir Chakra",
+    "Ashoka Chakra",
+    "Vir Chakra"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-025",
+   "q": "Who is eligible for Indian military gallantry awards?",
+   "options": [
+    "Only Army personnel",
+    "Only officers",
+    "Armed Forces personnel and eligible civilians as applicable",
+    "Only NCC cadets"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-026",
+   "q": "Param Vishisht Seva Medal is a:",
+   "options": [
+    "Gallantry award",
+    "Distinguished service award",
+    "Sports award",
+    "Police award"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-027",
+   "q": "Ati Vishisht Seva Medal ranks below:",
+   "options": [
+    "Vishisht Seva Medal",
+    "Param Vishisht Seva Medal",
+    "Sena Medal",
+    "Vir Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-028",
+   "q": "Vishisht Seva Medal ranks below:",
+   "options": [
+    "Param Vishisht Seva Medal",
+    "Ati Vishisht Seva Medal",
+    "Vir Chakra",
+    "Sena Medal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-029",
+   "q": "Which award is not a wartime gallantry award?",
+   "options": [
+    "Vir Chakra",
+    "Maha Vir Chakra",
+    "Param Vir Chakra",
+    "Ashoka Chakra"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF3-030",
+   "q": "Which award is not a peacetime gallantry award?",
+   "options": [
+    "Ashoka Chakra",
+    "Kirti Chakra",
+    "Shaurya Chakra",
+    "Maha Vir Chakra"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF3-031",
+   "q": "PVC recipients are popularly called:",
+   "options": [
+    "Bravehearts",
+    "Param Virs",
+    "Heroes Medalists",
+    "Gallant Officers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-032",
+   "q": "Captain Vikram Batra received:",
+   "options": [
+    "Ashoka Chakra",
+    "Param Vir Chakra",
+    "Vir Chakra",
+    "Maha Vir Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-033",
+   "q": "Major Shaitan Singh was awarded:",
+   "options": [
+    "Vir Chakra",
+    "Maha Vir Chakra",
+    "Param Vir Chakra",
+    "Kirti Chakra"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-034",
+   "q": "Abdul Hamid received:",
+   "options": [
+    "Ashoka Chakra",
+    "Param Vir Chakra",
+    "Shaurya Chakra",
+    "Sena Medal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-035",
+   "q": "Flying Officer Nirmal Jit Singh Sekhon received:",
+   "options": [
+    "Vir Chakra",
+    "Param Vir Chakra",
+    "Ashoka Chakra",
+    "Sena Medal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-036",
+   "q": "Captain Manoj Kumar Pandey received:",
+   "options": [
+    "Vir Chakra",
+    "Param Vir Chakra",
+    "Ashoka Chakra",
+    "Vishisht Seva Medal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-037",
+   "q": "Grenadier Yogendra Singh Yadav is a recipient of:",
+   "options": [
+    "Param Vir Chakra",
+    "Vir Chakra",
+    "Ashoka Chakra",
+    "Sena Medal"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-038",
+   "q": "Rifleman Sanjay Kumar received:",
+   "options": [
+    "Maha Vir Chakra",
+    "Param Vir Chakra",
+    "Shaurya Chakra",
+    "Sena Medal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-039",
+   "q": "Subedar Major Bana Singh was awarded:",
+   "options": [
+    "Vir Chakra",
+    "Param Vir Chakra",
+    "Ashoka Chakra",
+    "Sena Medal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-040",
+   "q": "The first Param Vir Chakra recipient was:",
+   "options": [
+    "Captain Vikram Batra",
+    "Major Somnath Sharma",
+    "Abdul Hamid",
+    "Manoj Pandey"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-041",
+   "q": "Major Somnath Sharma earned the PVC in:",
+   "options": [
+    "1962 War",
+    "1947–48 Indo-Pak War",
+    "1965 War",
+    "Kargil War"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-042",
+   "q": "Gallantry awards may be awarded:",
+   "options": [
+    "Only during service",
+    "Posthumously also",
+    "Only after retirement",
+    "Only to officers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-043",
+   "q": "Which is a service medal?",
+   "options": [
+    "Param Vishisht Seva Medal",
+    "Param Vir Chakra",
+    "Maha Vir Chakra",
+    "Vir Chakra"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-044",
+   "q": "Which is not a service medal?",
+   "options": [
+    "Vishisht Seva Medal",
+    "Ati Vishisht Seva Medal",
+    "Param Vir Chakra",
+    "Param Vishisht Seva Medal"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-045",
+   "q": "Gallantry awards recognize:",
+   "options": [
+    "Administrative work",
+    "Acts of courage and bravery",
+    "Sports performance",
+    "Academic excellence"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-046",
+   "q": "Who confers gallantry awards on behalf of the nation?",
+   "options": [
+    "The President of India",
+    "The Prime Minister",
+    "The Defence Minister",
+    "The Chief of Defence Staff"
+   ],
+   "answer": "A",
+   "status": "reworded"
+  },
+  {
+   "id": "AF3-047",
+   "q": "Which award belongs to the wartime gallantry series?",
+   "options": [
+    "Vir Chakra",
+    "Shaurya Chakra",
+    "Kirti Chakra",
+    "Ashoka Chakra"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF3-048",
+   "q": "Which award belongs to the peacetime gallantry series?",
+   "options": [
+    "Maha Vir Chakra",
+    "Vir Chakra",
+    "Ashoka Chakra",
+    "Param Vir Chakra"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF3-049",
+   "q": "Which medal is specifically for the Indian Air Force?",
+   "options": [
+    "Sena Medal",
+    "Vayu Sena Medal",
+    "Nao Sena Medal",
+    "Kirti Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF3-050",
+   "q": "Which medal is specifically for the Indian Navy?",
+   "options": [
+    "Sena Medal",
+    "Nao Sena Medal",
+    "Vayu Sena Medal",
+    "Shaurya Chakra"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

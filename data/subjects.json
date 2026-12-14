@@ -1,15 +1,80 @@
 {
-  "title": "NCC B & C Certificate Practice",
-  "subjects": [
-    {"name": "NCC Building Blocks", "chapters": [
-      {"code": "NCC1", "title": "NCC I What NCC Means, Aim, Objectives & Organisation", "file": "data/ncc1.json"},
-      {"code": "NCC2", "title": "NCC II Incentives, Duties & Responsibilities", "file": "data/ncc2.json"},
-      {"code": "NCC3", "title": "NCC III Training Curriculum & Camps", "file": "data/ncc3.json"}
-    ]},
-    {"name": "Military Communication", "chapters": [
-      {"code": "MC1", "title": "MC I Types of Communication", "file": "data/mc1.json"},
-      {"code": "MC2", "title": "MC II Basics of RT Procedure & Phonetic Alphabets", "file": "data/mc2.json"},
-      {"code": "MC3", "title": "MC III Wireless Communication & Latest Trends", "file": "data/mc3.json"}
-    ]}
-  ]
+ "title": "NCC B & C Certificate Practice",
+ "subjects": [
+  {
+   "name": "NCC Building Blocks",
+   "chapters": [
+    {
+     "code": "NCC1",
+     "title": "NCC I What NCC Means, Aim, Objectives & Organisation",
+     "file": "data/ncc1.json"
+    },
+    {
+     "code": "NCC2",
+     "title": "NCC II Incentives, Duties & Responsibilities",
+     "file": "data/ncc2.json"
+    },
+    {
+     "code": "NCC3",
+     "title": "NCC III Training Curriculum & Camps",
+     "file": "data/ncc3.json"
+    }
+   ]
+  },
+  {
+   "name": "Armed Forces",
+   "chapters": [
+    {
+     "code": "AF1",
+     "title": "AF I Introduction to the Indian Armed Forces",
+     "file": "data/af1.json"
+    },
+    {
+     "code": "AF2",
+     "title": "AF II Badges of Rank",
+     "file": "data/af2.json"
+    },
+    {
+     "code": "AF3",
+     "title": "AF III Honours and Awards",
+     "file": "data/af3.json"
+    },
+    {
+     "code": "AF4",
+     "title": "AF IV Central Armed Police Forces & State Police",
+     "file": "data/af4.json"
+    },
+    {
+     "code": "AF5",
+     "title": "AF V Combat Arms, Combat Support Arms & Services",
+     "file": "data/af5.json"
+    },
+    {
+     "code": "AF6",
+     "title": "AF VI Role and Task of CAPF & Police",
+     "file": "data/af6.json"
+    }
+   ]
+  },
+  {
+   "name": "Military Communication",
+   "chapters": [
+    {
+     "code": "MC1",
+     "title": "MC I Types of Communication",
+     "file": "data/mc1.json"
+    },
+    {
+     "code": "MC2",
+     "title": "MC II Basics of RT Procedure & Phonetic Alphabets",
+     "file": "data/mc2.json"
+    },
+    {
+     "code": "MC3",
+     "title": "MC III Wireless Communication & Latest Trends",
+     "file": "data/mc3.json"
+    }
+   ]
+  }
+ ]
 }

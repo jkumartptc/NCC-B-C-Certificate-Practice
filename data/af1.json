@@ -1,0 +1,2745 @@
+{
+ "code": "AF1",
+ "subject": "Armed Forces",
+ "chapter": "AF I Introduction to the Indian Armed Forces",
+ "certificate": "Both",
+ "source": "1 Armed Forces/AF-I INTRODUCTION TO INDIAN ARMED.pdf",
+ "questions": [
+  {
+   "id": "AF1-001",
+   "q": "The responsibility for National Defence in India rests with the:",
+   "options": [
+    "President of India",
+    "Central Cabinet",
+    "Parliament",
+    "Prime Minister"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-002",
+   "q": "The Central Cabinet discharges its responsibility for national defence through the:",
+   "options": [
+    "Ministry of External Affairs",
+    "Ministry of Home Affairs",
+    "Ministry of Defence",
+    "National Security Council"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-003",
+   "q": "The Ministry of Defence provides ______ to the Armed Forces.",
+   "options": [
+    "Recruitment procedures",
+    "Policy framework and resources",
+    "Military training only",
+    "Foreign policy guidelines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-004",
+   "q": "Which organisation plays the most vital role in maintaining sovereignty and territorial integrity of India?",
+   "options": [
+    "Central Armed Police Forces",
+    "Defence Services",
+    "Intelligence Bureau",
+    "Ministry of Home Affairs"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-005",
+   "q": "The Defence Services protect the nation from:",
+   "options": [
+    "Economic threats",
+    "Cultural threats",
+    "External and internal threats",
+    "Trade competition"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-006",
+   "q": "The transformation of the Indian Defence Forces has taken place mainly based on:",
+   "options": [
+    "Economic reforms",
+    "Major wars, struggles and relations with neighbouring countries",
+    "Technological revolutions only",
+    "Industrial development"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-007",
+   "q": "The main aim of transforming the Defence Forces is to ensure compliance with the:",
+   "options": [
+    "Government budget",
+    "Assigned defence mandate",
+    "International law",
+    "United Nations guidelines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-008",
+   "q": "The overview of the Indian Armed Forces helps NCC cadets understand:",
+   "options": [
+    "Military recruitment policies",
+    "Military technology",
+    "The structure and functioning of defence organisations",
+    "Foreign diplomacy"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-009",
+   "q": "Who is the Supreme Commander of the Indian Armed Forces?",
+   "options": [
+    "Prime Minister",
+    "Defence Minister",
+    "President of India",
+    "Chief of Defence Staff"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-010",
+   "q": "The Indian Armed Forces consist of how many main services?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-011",
+   "q": "Which of the following is NOT a constituent of the Indian Armed Forces?",
+   "options": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force",
+    "Border Security Force"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-012",
+   "q": "The Indian Army is responsible primarily for:",
+   "options": [
+    "Maritime defence",
+    "Land warfare",
+    "Space defence",
+    "Cyber warfare"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-013",
+   "q": "The Indian Navy is responsible mainly for:",
+   "options": [
+    "Air defence",
+    "Land defence",
+    "Maritime defence",
+    "Border policing"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-014",
+   "q": "The Indian Air Force is primarily responsible for:",
+   "options": [
+    "Sea operations",
+    "Air defence and aerial warfare",
+    "Internal security",
+    "Intelligence gathering"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-015",
+   "q": "The position of Chief of Defence Staff (CDS) was created to:",
+   "options": [
+    "Increase military spending",
+    "Enhance tri-service coordination and effectiveness",
+    "Replace the three service chiefs",
+    "Command the Army only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-016",
+   "q": "The CDS acts as the chief advisor to the Government of India on matters related to:",
+   "options": [
+    "Foreign affairs",
+    "Internal security",
+    "Defence forces",
+    "Economic security"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-017",
+   "q": "The first Chief of Defence Staff of India was:",
+   "options": [
+    "General Manoj Mukund Naravane",
+    "General Bipin Rawat",
+    "General V.K. Singh",
+    "General Dalbir Singh"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-018",
+   "q": "The creation of the CDS post aims at improving:",
+   "options": [
+    "Economic integration",
+    "Tri-service combat capabilities",
+    "Civil administration",
+    "Border trade"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-019",
+   "q": "The Defence Services contribute significantly to:",
+   "options": [
+    "National defence, security and integration",
+    "Industrial production",
+    "Agricultural development",
+    "Tourism promotion"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-020",
+   "q": "The Indian Army is the ______ branch of the Indian Armed Forces.",
+   "options": [
+    "Sea-based",
+    "Air-based",
+    "Land-based",
+    "Space-based"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-021",
+   "q": "The Indian Army is the ______ component of the Indian Armed Forces.",
+   "options": [
+    "Smallest",
+    "Largest",
+    "Second smallest",
+    "Least important"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-022",
+   "q": "Historically, the army of India was raised during the:",
+   "options": [
+    "Mughal period",
+    "British Raj",
+    "Mauryan period",
+    "Gupta period"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-023",
+   "q": "The Indian Army was formed in the 19th century by merging the:",
+   "options": [
+    "Provincial armies",
+    "Presidency Armies",
+    "Mughal armies",
+    "Princely state armies"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-024",
+   "q": "The Presidency Armies were merged under the:",
+   "options": [
+    "East India Company",
+    "British Crown",
+    "Indian Parliament",
+    "British Parliament"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-025",
+   "q": "The army during British rule was called the:",
+   "options": [
+    "Colonial Army",
+    "British Indian Army",
+    "Imperial Army",
+    "Royal Army"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-026",
+   "q": "The British Indian Army fought in:",
+   "options": [
+    "Only World War I",
+    "Only World War II",
+    "Both World Wars",
+    "No wars"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-027",
+   "q": "The British Indian Army fought wars at many places across the:",
+   "options": [
+    "Country",
+    "Continent",
+    "World",
+    "Empire only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-028",
+   "q": "The modern Indian Army became operational after India gained:",
+   "options": [
+    "Dominion status",
+    "Independence",
+    "Republic status",
+    "Economic freedom"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-029",
+   "q": "The Indian Army is the ______ largest standing army in the world.",
+   "options": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-030",
+   "q": "The approximate number of reserve troops in the Indian Army is:",
+   "options": [
+    "5,00,000",
+    "7,50,000",
+    "9,60,000",
+    "12,00,000"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-031",
+   "q": "The headquarters of the Indian Army is located in:",
+   "options": [
+    "Mumbai",
+    "New Delhi",
+    "Pune",
+    "Chandigarh"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-032",
+   "q": "The Indian Army functions under the:",
+   "options": [
+    "Chief of Defence Staff",
+    "Defence Secretary",
+    "Chief of Army Staff",
+    "President of India"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-033",
+   "q": "The Chief of Army Staff holds the rank of:",
+   "options": [
+    "Three-star general",
+    "Four-star general",
+    "Five-star general",
+    "Lieutenant General"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-034",
+   "q": "The COAS is responsible for:",
+   "options": [
+    "Recruitment only",
+    "Training only",
+    "Command, control and administration of the Army",
+    "Foreign policy"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-035",
+   "q": "The Chief of Army Staff is assisted by the:",
+   "options": [
+    "Defence Minister",
+    "Vice Chief of Army Staff",
+    "Chief of Naval Staff",
+    "Chief of Air Staff"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-036",
+   "q": "How many Deputy Chiefs of Army Staff assist the COAS?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-037",
+   "q": "PSO stands for:",
+   "options": [
+    "Principal Security Officer",
+    "Principal Staff Officers",
+    "Personnel Service Officer",
+    "Professional Staff Officer"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-038",
+   "q": "The Indian Army is divided into:",
+   "options": [
+    "Four commands",
+    "Five commands",
+    "Six operational commands",
+    "Eight commands"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-039",
+   "q": "Apart from operational commands, the Army also has a:",
+   "options": [
+    "Naval command",
+    "Air command",
+    "Training command",
+    "Strategic command"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-040",
+   "q": "Each Army operational command is headed by a:",
+   "options": [
+    "Major General",
+    "Lieutenant General",
+    "Brigadier",
+    "Field Marshal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-041",
+   "q": "The officer commanding an Army command is called:",
+   "options": [
+    "Corps Commander",
+    "Army Commander",
+    "Battalion Commander",
+    "Brigade Commander"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-042",
+   "q": "The Army Commander is also known as:",
+   "options": [
+    "Chief Officer Commanding",
+    "General Officer Commanding-in-Chief",
+    "Chief Commanding Officer",
+    "Field Commander"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-043",
+   "q": "Each Army command is responsible for defence of a specific:",
+   "options": [
+    "Battalion",
+    "State",
+    "Region or area",
+    "Regiment"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-044",
+   "q": "The primary role of the Indian Army is to ensure:",
+   "options": [
+    "Economic security",
+    "National security and unity",
+    "Cultural unity",
+    "Trade security"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-045",
+   "q": "The Indian Army protects the nation from:",
+   "options": [
+    "Internal disputes",
+    "External aggression",
+    "Internal threats",
+    "Both (b) and (c)"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-046",
+   "q": "The Army helps maintain:",
+   "options": [
+    "Political stability",
+    "Peace and security within borders",
+    "International relations",
+    "Economic growth"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-047",
+   "q": "During natural disasters, the Army conducts:",
+   "options": [
+    "Military exercises",
+    "Rescue operations",
+    "Diplomatic missions",
+    "Trade protection"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-048",
+   "q": "The Indian Army also participates in:",
+   "options": [
+    "NATO operations",
+    "UN peacekeeping missions",
+    "World Bank operations",
+    "IMF missions"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-049",
+   "q": "Central Command headquarters is located in:",
+   "options": [
+    "Delhi",
+    "Lucknow",
+    "Jaipur",
+    "Shimla"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-050",
+   "q": "Eastern Command headquarters is located in:",
+   "options": [
+    "Kolkata",
+    "Guwahati",
+    "Patna",
+    "Ranchi"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-051",
+   "q": "Northern Command headquarters is located in:",
+   "options": [
+    "Srinagar",
+    "Udhampur",
+    "Jammu",
+    "Leh"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-052",
+   "q": "Southern Command headquarters is located in:",
+   "options": [
+    "Chennai",
+    "Hyderabad",
+    "Pune",
+    "Bengaluru"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-053",
+   "q": "Army Training Command headquarters is located in:",
+   "options": [
+    "Shimla",
+    "Dehradun",
+    "Chandigarh",
+    "Delhi"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-054",
+   "q": "The British Indian Army was formed on:",
+   "options": [
+    "1 January 1895",
+    "1 April 1895",
+    "15 August 1895",
+    "26 January 1895"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-055",
+   "q": "The British Indian Army was formed by amalgamating which armies?",
+   "options": [
+    "Bengal, Punjab, Hyderabad",
+    "Bombay, Bengal, Madras",
+    "Mysore, Bengal, Bombay",
+    "Madras, Hyderabad, Bengal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-056",
+   "q": "The Bombay, Bengal and Madras Armies were established by the:",
+   "options": [
+    "British Government",
+    "British East India Company",
+    "Mughal Empire",
+    "Portuguese Empire"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-057",
+   "q": "These Presidency Armies were established during the:",
+   "options": [
+    "17th century",
+    "18th century",
+    "19th century",
+    "20th century"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-058",
+   "q": "Before the British Indian Army, India's military system consisted mainly of:",
+   "options": [
+    "National armies",
+    "NATO forces",
+    "Regional armies and kingdoms",
+    "Foreign armies"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-059",
+   "q": "According to the Global Firepower Military Strength Ranking, India is ranked:",
+   "options": [
+    "1st",
+    "2nd",
+    "3rd",
+    "4th"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-060",
+   "q": "The Indian Army has how many main constituents?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-061",
+   "q": "The three constituents of the Indian Army are:",
+   "options": [
+    "Infantry, Navy, Air Force",
+    "Combat Arms, Combat Support Arms, Services",
+    "Commands, Corps, Divisions",
+    "Battalions, Companies, Platoons"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-062",
+   "q": "These constituents are organised into field formations such as:",
+   "options": [
+    "Battalions only",
+    "Platoons only",
+    "Brigades, Divisions, Corps and Commands",
+    "Squadrons only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-063",
+   "q": "All three constituents of the Army fight the war as:",
+   "options": [
+    "Separate units",
+    "Independent groups",
+    "A team",
+    "Individual forces"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-064",
+   "q": "Combat Arms are primarily responsible for:",
+   "options": [
+    "Training soldiers",
+    "Direct combat operations",
+    "Administrative duties",
+    "Intelligence gathering only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-065",
+   "q": "The backbone of the Indian Army is the:",
+   "options": [
+    "Armoured Corps",
+    "Infantry",
+    "Artillery",
+    "Engineers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-066",
+   "q": "An infantry soldier primarily fights:",
+   "options": [
+    "From tanks",
+    "From aircraft",
+    "On foot",
+    "From ships"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-067",
+   "q": "The infantry is responsible for:",
+   "options": [
+    "Air defence",
+    "Destroying the enemy in close combat",
+    "Medical support",
+    "Transporting troops"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-068",
+   "q": "Mechanised Infantry combines infantry with:",
+   "options": [
+    "Aircraft",
+    "Armoured vehicles",
+    "Naval ships",
+    "Submarines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-069",
+   "q": "Mechanised infantry is essential for:",
+   "options": [
+    "Defensive warfare only",
+    "Mobile warfare",
+    "Naval warfare",
+    "Space warfare"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-070",
+   "q": "The Armoured Corps is equipped mainly with:",
+   "options": [
+    "Guns",
+    "Tanks and armoured vehicles",
+    "Aircraft",
+    "Missiles"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-071",
+   "q": "The Armoured Corps provides:",
+   "options": [
+    "Medical support",
+    "Mobility and firepower",
+    "Food supply",
+    "Training support"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-072",
+   "q": "The Armoured Corps is the key element of:",
+   "options": [
+    "Defensive battle",
+    "Battle of manoeuvre",
+    "Naval warfare",
+    "Air warfare"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-073",
+   "q": "Combat Support Arms provide:",
+   "options": [
+    "Administrative duties",
+    "Essential capabilities for war fighting",
+    "Legal support",
+    "Medical services"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-074",
+   "q": "Artillery provides:",
+   "options": [
+    "Logistics support",
+    "Fire support",
+    "Medical support",
+    "Intelligence support"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-075",
+   "q": "Artillery uses:",
+   "options": [
+    "Tanks",
+    "Guns, howitzers and rocket systems",
+    "Aircraft only",
+    "Ships"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-076",
+   "q": "The Army Aviation Corps is used for:",
+   "options": [
+    "Naval operations",
+    "Air assault and reconnaissance",
+    "Food supply",
+    "Legal operations"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-077",
+   "q": "The Army Aviation Corps also performs:",
+   "options": [
+    "Banking services",
+    "Casualty evacuation",
+    "Postal services",
+    "Intelligence training"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-078",
+   "q": "The Corps of Engineers provides:",
+   "options": [
+    "Intelligence support",
+    "Engineering support",
+    "Medical care",
+    "Legal services"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-079",
+   "q": "Engineering support includes:",
+   "options": [
+    "Financial management",
+    "Construction and demolition",
+    "Intelligence gathering",
+    "Food supply"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-080",
+   "q": "Army Air Defence protects the Army from:",
+   "options": [
+    "Land threats",
+    "Naval threats",
+    "Aerial threats",
+    "Economic threats"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-081",
+   "q": "Army Air Defence uses:",
+   "options": [
+    "Anti-aircraft weapons and missile systems",
+    "Tanks",
+    "Naval ships",
+    "Submarines"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-082",
+   "q": "The Corps of Signals manages:",
+   "options": [
+    "Food supply",
+    "Military communications",
+    "Legal services",
+    "Intelligence training"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-083",
+   "q": "The Corps of Signals also manages:",
+   "options": [
+    "Information systems",
+    "Medical treatment",
+    "Air defence",
+    "Tanks"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-084",
+   "q": "Services provide:",
+   "options": [
+    "Combat operations",
+    "Logistical and administrative support",
+    "Naval warfare",
+    "Air defence"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-085",
+   "q": "The Army Service Corps is responsible for:",
+   "options": [
+    "Intelligence",
+    "Logistics and transportation",
+    "Legal services",
+    "Dental care"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-086",
+   "q": "The Army Medical Corps provides:",
+   "options": [
+    "Legal advice",
+    "Medical care",
+    "Intelligence support",
+    "Communication services"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-087",
+   "q": "The Corps of Electronics and Mechanical Engineers maintains:",
+   "options": [
+    "Communication systems only",
+    "Equipment and vehicles",
+    "Legal records",
+    "Military intelligence"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-088",
+   "q": "The Army Ordnance Corps manages:",
+   "options": [
+    "Food supply",
+    "Ammunition and weapons supply",
+    "Medical services",
+    "Communication networks"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-089",
+   "q": "The Remount and Veterinary Corps manages:",
+   "options": [
+    "Military vehicles",
+    "Army animals",
+    "Aircraft",
+    "Ships"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-090",
+   "q": "The Judge Advocate General's Department provides:",
+   "options": [
+    "Medical support",
+    "Legal services",
+    "Intelligence support",
+    "Communication services"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-091",
+   "q": "The Army Dental Corps provides:",
+   "options": [
+    "Medical surgery",
+    "Dental care",
+    "Intelligence services",
+    "Training support"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-092",
+   "q": "The Army Educational Corps is responsible for:",
+   "options": [
+    "Military intelligence",
+    "Education and training of Army personnel",
+    "Medical services",
+    "Logistics supply"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-093",
+   "q": "The Corps of Military Police maintains:",
+   "options": [
+    "Communication systems",
+    "Discipline and law enforcement",
+    "Air defence",
+    "Logistics"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-094",
+   "q": "The Army Postal Service manages:",
+   "options": [
+    "Communication satellites",
+    "Postal services for the Army",
+    "Intelligence reports",
+    "Financial services"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-095",
+   "q": "The Intelligence Corps provides:",
+   "options": [
+    "Medical care",
+    "Military intelligence",
+    "Legal services",
+    "Food supply"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-096",
+   "q": "The Pioneer Corps supports:",
+   "options": [
+    "Naval warfare",
+    "Infrastructure development",
+    "Air defence",
+    "Medical operations"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-097",
+   "q": "The Pioneer Corps also provides:",
+   "options": [
+    "Logistic assistance",
+    "Legal services",
+    "Intelligence training",
+    "Dental care"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-098",
+   "q": "The Pioneer Corps helps in:",
+   "options": [
+    "Security of vital installations",
+    "Air warfare",
+    "Naval warfare",
+    "Medical treatment"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-099",
+   "q": "Which of the following is NOT a Combat Arm?",
+   "options": [
+    "Infantry",
+    "Armoured Corps",
+    "Mechanised Infantry",
+    "Army Medical Corps"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-100",
+   "q": "Which of the following is a Combat Support Arm?",
+   "options": [
+    "Army Service Corps",
+    "Artillery",
+    "Army Dental Corps",
+    "Army Educational Corps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-101",
+   "q": "Which of the following belongs to Services?",
+   "options": [
+    "Infantry",
+    "Artillery",
+    "Army Medical Corps",
+    "Armoured Corps"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-102",
+   "q": "The Corps of Signals belongs to:",
+   "options": [
+    "Combat Arms",
+    "Combat Support Arms",
+    "Services",
+    "Air Defence Forces"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-103",
+   "q": "Combat Arms, Combat Support Arms and Services together ensure:",
+   "options": [
+    "Only combat operations",
+    "Effective functioning of the Army in war and peace",
+    "Only training activities",
+    "Only administrative work"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-104",
+   "q": "India has a coastline of approximately:",
+   "options": [
+    "5000 km",
+    "6000 km",
+    "7500 km",
+    "9000 km"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-105",
+   "q": "India is surrounded by water on how many sides?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-106",
+   "q": "The Indian Navy ensures:",
+   "options": [
+    "Internal security",
+    "Maritime security",
+    "Air defence",
+    "Space security"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-107",
+   "q": "India's maritime interests include:",
+   "options": [
+    "Trade routes",
+    "Culture",
+    "Commerce",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-108",
+   "q": "The Indian Coast Guard mainly:",
+   "options": [
+    "Conducts war",
+    "Enforces maritime laws",
+    "Controls airspace",
+    "Controls borders"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-109",
+   "q": "The Indian Navy is a:",
+   "options": [
+    "Single-dimensional force",
+    "Multi-dimensional force",
+    "Ground force",
+    "Space force"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-110",
+   "q": "The Navy protects India's:",
+   "options": [
+    "Air bases",
+    "Maritime sovereignty",
+    "Railways",
+    "Mountains"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-111",
+   "q": "Humanitarian roles of the Navy include:",
+   "options": [
+    "War",
+    "Disaster relief",
+    "Elections",
+    "Tax collection"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-112",
+   "q": "The influence of the sea affects a nation's:",
+   "options": [
+    "Freedom",
+    "Trade",
+    "Culture",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-113",
+   "q": "Maritime trade routes are protected by the:",
+   "options": [
+    "Army",
+    "Navy",
+    "Police",
+    "BSF"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-114",
+   "q": "The naval arm was renamed Her Majesty's Indian Navy in:",
+   "options": [
+    "1858",
+    "1830",
+    "1892",
+    "1934"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-115",
+   "q": "The Royal Indian Marine was formed in:",
+   "options": [
+    "1858",
+    "1892",
+    "1934",
+    "1950"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-116",
+   "q": "The role of the Royal Indian Marine included:",
+   "options": [
+    "Lighthouse upkeep",
+    "Surveys",
+    "Troop transport",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-117",
+   "q": "The Royal Indian Navy was formed in:",
+   "options": [
+    "1934",
+    "1892",
+    "1950",
+    "1947"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-118",
+   "q": "The headquarters of the Royal Indian Navy was at:",
+   "options": [
+    "Delhi",
+    "Chennai",
+    "Bombay",
+    "Kolkata"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-119",
+   "q": "India became a Republic in:",
+   "options": [
+    "1947",
+    "1950",
+    "1934",
+    "1892"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-120",
+   "q": "The \"Royal\" prefix was dropped from the Indian Navy on:",
+   "options": [
+    "15 Aug 1947",
+    "26 Jan 1950",
+    "2 Oct 1934",
+    "1 May 1830"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-121",
+   "q": "At Partition, the Navy was divided into:",
+   "options": [
+    "2 parts",
+    "3 parts",
+    "4 parts",
+    "Not divided"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-122",
+   "q": "RIN stood for:",
+   "options": [
+    "Royal Indian Navy",
+    "Regional Indian Navy",
+    "Republic Indian Navy",
+    "Reserve Indian Navy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-123",
+   "q": "The head of the Indian Navy is the:",
+   "options": [
+    "CNS",
+    "COAS",
+    "CAS",
+    "PM"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-124",
+   "q": "The Chief of Naval Staff (CNS) holds a:",
+   "options": [
+    "3-star rank",
+    "4-star rank",
+    "5-star rank",
+    "2-star rank"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-125",
+   "q": "The Vice Chief of Naval Staff (VCNS) holds the rank of:",
+   "options": [
+    "Admiral",
+    "Vice Admiral",
+    "Commodore",
+    "Captain"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-126",
+   "q": "Integrated Headquarters (Navy) is in:",
+   "options": [
+    "Mumbai",
+    "Delhi",
+    "Kochi",
+    "Vizag"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-127",
+   "q": "The Deputy Chief of Naval Staff (DCNS) is a:",
+   "options": [
+    "PSO",
+    "Soldier",
+    "Pilot",
+    "Clerk"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-128",
+   "q": "The Chief of Personnel (Navy) holds the rank of:",
+   "options": [
+    "Admiral",
+    "Vice Admiral",
+    "Captain",
+    "Commander"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-129",
+   "q": "The Chief of Material (Navy) holds the rank of:",
+   "options": [
+    "Vice Admiral",
+    "Captain",
+    "Commander",
+    "Commodore"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-130",
+   "q": "The number of Indian Navy commands is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-131",
+   "q": "Western Naval Command headquarters is at:",
+   "options": [
+    "Kochi",
+    "Mumbai",
+    "Vizag",
+    "Delhi"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-132",
+   "q": "Eastern Naval Command headquarters is at:",
+   "options": [
+    "Chennai",
+    "Vizag",
+    "Goa",
+    "Kochi"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-133",
+   "q": "Southern Naval Command headquarters is at:",
+   "options": [
+    "Kochi",
+    "Mumbai",
+    "Delhi",
+    "Goa"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-134",
+   "q": "A fleet is a:",
+   "options": [
+    "Small group",
+    "Large formation",
+    "Aircraft",
+    "Base"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-135",
+   "q": "The Western Fleet operates in the:",
+   "options": [
+    "Bay of Bengal",
+    "Arabian Sea",
+    "Pacific",
+    "Atlantic"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-136",
+   "q": "The Eastern Fleet operates in the:",
+   "options": [
+    "Arabian Sea",
+    "Bay of Bengal",
+    "Red Sea",
+    "Pacific"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-137",
+   "q": "A flotilla is a:",
+   "options": [
+    "Formation bigger than a fleet",
+    "Smaller formation",
+    "Aircraft group",
+    "Submarine only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-138",
+   "q": "Indian Navy submarine squadrons are based in:",
+   "options": [
+    "Mumbai",
+    "Vizag",
+    "Both Mumbai and Vizag",
+    "None of these"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-139",
+   "q": "Aircraft carriers carry:",
+   "options": [
+    "Tanks",
+    "Aircraft",
+    "Submarines",
+    "Troops"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-140",
+   "q": "An example of an aircraft carrier is:",
+   "options": [
+    "INS Vikrant",
+    "INS Kolkata",
+    "INS Shivalik",
+    "INS Kamorta"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-141",
+   "q": "Destroyers are:",
+   "options": [
+    "Small ships",
+    "Multi-role ships",
+    "Transport ships",
+    "Civil ships"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-142",
+   "q": "Destroyers perform:",
+   "options": [
+    "Anti-air warfare",
+    "Anti-ship warfare",
+    "Anti-submarine warfare",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-143",
+   "q": "Frigates are:",
+   "options": [
+    "Larger than destroyers",
+    "Smaller than destroyers",
+    "Aircraft carriers",
+    "Tankers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-144",
+   "q": "Corvettes are:",
+   "options": [
+    "Large ships",
+    "Coastal defence ships",
+    "Aircraft",
+    "Submarines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-145",
+   "q": "Submarines operate:",
+   "options": [
+    "In the air",
+    "On land",
+    "Underwater",
+    "In space"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-146",
+   "q": "Mine countermeasure vessels:",
+   "options": [
+    "Destroy mines",
+    "Carry aircraft",
+    "Transport troops",
+    "Survey land"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-147",
+   "q": "Landing platform docks are used for:",
+   "options": [
+    "Launching aircraft",
+    "Amphibious assault",
+    "Fishing",
+    "Patrol"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-148",
+   "q": "Offshore patrol vessels are used for:",
+   "options": [
+    "War",
+    "Surveillance",
+    "Mining",
+    "Space"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-149",
+   "q": "Kalvari class submarines are of which origin?",
+   "options": [
+    "Russia",
+    "France",
+    "Germany",
+    "USA"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-150",
+   "q": "Shishumar class submarines are of which origin?",
+   "options": [
+    "France",
+    "Germany",
+    "Russia",
+    "UK"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-151",
+   "q": "Sindhughosh class submarines are of which origin?",
+   "options": [
+    "Germany",
+    "France",
+    "Russia",
+    "USA"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-152",
+   "q": "INS Kalvari belongs to the:",
+   "options": [
+    "Shishumar class",
+    "Kalvari class",
+    "Sindhughosh class",
+    "Arihant class"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-153",
+   "q": "INS Shishumar belongs to the:",
+   "options": [
+    "Kalvari class",
+    "Shishumar class",
+    "Sindhughosh class",
+    "Arihant class"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-154",
+   "q": "INS Sindhuraj belongs to the:",
+   "options": [
+    "Kalvari class",
+    "Shishumar class",
+    "Sindhughosh class",
+    "Arihant class"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-155",
+   "q": "INS Shankul belongs to the:",
+   "options": [
+    "Kalvari class",
+    "Shishumar class",
+    "Sindhughosh class",
+    "Aircraft carrier class"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-156",
+   "q": "INS Sindhukirti belongs to the:",
+   "options": [
+    "Kalvari class",
+    "Sindhughosh class",
+    "Shishumar class",
+    "Destroyer class"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-157",
+   "q": "The Naval Air Arm provides:",
+   "options": [
+    "Ground attack",
+    "Carrier-based strike",
+    "Tank transport",
+    "Space missions"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-158",
+   "q": "The MiG-29K is a:",
+   "options": [
+    "Tank",
+    "Aircraft",
+    "Ship",
+    "Missile"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-159",
+   "q": "The HAWK is a:",
+   "options": [
+    "Fighter",
+    "Trainer aircraft",
+    "Ship",
+    "Tank"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-160",
+   "q": "The Chetak is a:",
+   "options": [
+    "Helicopter",
+    "Submarine",
+    "Ship",
+    "Missile"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-161",
+   "q": "INS Hansa is located at:",
+   "options": [
+    "Kochi",
+    "Goa",
+    "Vizag",
+    "Mumbai"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-162",
+   "q": "INS Dega is located at:",
+   "options": [
+    "Goa",
+    "Vizag",
+    "Kochi",
+    "Delhi"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-163",
+   "q": "INS Rajali is located in the:",
+   "options": [
+    "Chennai region",
+    "Goa",
+    "Mumbai",
+    "Kochi"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-164",
+   "q": "The Naval Air Arm's role includes:",
+   "options": [
+    "Reconnaissance",
+    "Anti-submarine warfare",
+    "Logistics",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-165",
+   "q": "The Sea King is a:",
+   "options": [
+    "Tank",
+    "Helicopter",
+    "Ship",
+    "Missile"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-166",
+   "q": "The Navy operates:",
+   "options": [
+    "In the air only",
+    "On the sea surface only",
+    "Above, on and under the sea",
+    "On land only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-167",
+   "q": "The Indian Air Force is the ______ branch of the Armed Forces.",
+   "options": [
+    "Land",
+    "Maritime",
+    "Aerial",
+    "Cyber"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-168",
+   "q": "The IAF was established on:",
+   "options": [
+    "15 Aug 1947",
+    "26 Jan 1950",
+    "8 Oct 1932",
+    "1 Apr 1954"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-169",
+   "q": "The IAF participated in:",
+   "options": [
+    "World War I",
+    "World War II",
+    "Kargil only",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-170",
+   "q": "The \"Royal\" prefix was removed from the IAF on:",
+   "options": [
+    "15 Aug 1947",
+    "26 Jan 1950",
+    "1 Jan 1951",
+    "2 Oct 1947"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-171",
+   "q": "The first Indian Chief of Air Staff was:",
+   "options": [
+    "Arjan Singh",
+    "Subroto Mukherjee",
+    "Bipin Rawat",
+    "Manoj Pandey"
+   ],
+   "answer": "B",
+   "status": "reworded"
+  },
+  {
+   "id": "AF1-172",
+   "q": "Subroto Mukherjee took over as Chief of Air Staff in:",
+   "options": [
+    "1932",
+    "1950",
+    "1954",
+    "1962"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-173",
+   "q": "The IAF is the ______ largest Air Force globally.",
+   "options": [
+    "2nd",
+    "3rd",
+    "4th",
+    "5th"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-174",
+   "q": "The IAF secures India's:",
+   "options": [
+    "Land",
+    "Airspace",
+    "Sea",
+    "Borders"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-175",
+   "q": "The IAF also performs:",
+   "options": [
+    "Disaster relief",
+    "War",
+    "Peacekeeping",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-176",
+   "q": "The primary mission of the IAF is:",
+   "options": [
+    "Naval defence",
+    "Airspace security",
+    "Agriculture",
+    "Industry"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-177",
+   "q": "Aerial warfare is conducted during:",
+   "options": [
+    "Peace",
+    "Conflicts",
+    "Festivals",
+    "Elections"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-178",
+   "q": "Strategic bombing is a:",
+   "options": [
+    "Civil work",
+    "Military operation",
+    "Medical aid",
+    "Rescue"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-179",
+   "q": "The IAF destroys:",
+   "options": [
+    "Civil aircraft",
+    "Enemy air assets",
+    "Ships",
+    "Tanks only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-180",
+   "q": "Reconnaissance means:",
+   "options": [
+    "Attack",
+    "Survey",
+    "Cooking",
+    "Training"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-181",
+   "q": "Air support is provided by the IAF to the:",
+   "options": [
+    "Army",
+    "Navy",
+    "Both Army and Navy",
+    "None"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-182",
+   "q": "Humanitarian missions of the IAF include:",
+   "options": [
+    "War",
+    "Rescue",
+    "Tax",
+    "Banking"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-183",
+   "q": "Disaster relief is part of the:",
+   "options": [
+    "Civil duty",
+    "IAF role",
+    "Police duty",
+    "Judiciary"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-184",
+   "q": "Peacekeeping is an:",
+   "options": [
+    "Internal work",
+    "International role",
+    "Trade",
+    "Politics"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-185",
+   "q": "The IAF supports ground forces:",
+   "options": [
+    "Always",
+    "Never",
+    "When required",
+    "Only in war"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-186",
+   "q": "The role of fighter aircraft is:",
+   "options": [
+    "Transport",
+    "Combat",
+    "Medical",
+    "Supply"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-187",
+   "q": "Bombers are used for:",
+   "options": [
+    "Rescue",
+    "Bombing",
+    "Transport",
+    "Training"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-188",
+   "q": "Transport aircraft are used for:",
+   "options": [
+    "Combat",
+    "Airlift",
+    "Bombing",
+    "Attack"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-189",
+   "q": "Attack helicopters are used for:",
+   "options": [
+    "Civil work",
+    "Combat",
+    "Tourism",
+    "Survey"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-190",
+   "q": "Transport helicopters are used for:",
+   "options": [
+    "Combat",
+    "Transport",
+    "Bombing",
+    "Mining"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-191",
+   "q": "Reconnaissance assets include:",
+   "options": [
+    "Aircraft",
+    "Helicopters",
+    "Drones",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-192",
+   "q": "UAV stands for:",
+   "options": [
+    "Unarmed Vehicle",
+    "Unmanned Aerial Vehicle",
+    "Universal Air Vehicle",
+    "Utility Vehicle"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-193",
+   "q": "Radars are used for:",
+   "options": [
+    "Cooking",
+    "Detection",
+    "Farming",
+    "Driving"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-194",
+   "q": "Air Headquarters is located at:",
+   "options": [
+    "Mumbai",
+    "Delhi",
+    "Chennai",
+    "Shillong"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-195",
+   "q": "The Chief of Air Staff (CAS) holds a:",
+   "options": [
+    "3-star rank",
+    "4-star rank",
+    "2-star rank",
+    "5-star rank"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-196",
+   "q": "CAS stands for:",
+   "options": [
+    "Chief of Army Staff",
+    "Chief of Air Staff",
+    "Chief of Naval Staff",
+    "Command Air System"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-197",
+   "q": "Air HQ has how many branches?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-198",
+   "q": "The Air Staff Branch deals with:",
+   "options": [
+    "Operations",
+    "Food",
+    "Health",
+    "Accounts"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-199",
+   "q": "The Administrative Branch deals with:",
+   "options": [
+    "Personnel",
+    "Combat",
+    "Radar",
+    "Missiles"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-200",
+   "q": "The Maintenance Branch deals with:",
+   "options": [
+    "War",
+    "Equipment upkeep",
+    "Training",
+    "Transport"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-201",
+   "q": "The total number of IAF commands is:",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-202",
+   "q": "IAF commands are headed by an:",
+   "options": [
+    "General",
+    "Air Marshal",
+    "Admiral",
+    "Captain"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-203",
+   "q": "Western Air Command HQ is at:",
+   "options": [
+    "Delhi",
+    "Mumbai",
+    "Goa",
+    "Shillong"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-204",
+   "q": "Eastern Air Command HQ is at:",
+   "options": [
+    "Delhi",
+    "Shillong",
+    "Kochi",
+    "Nagpur"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-205",
+   "q": "Central Air Command HQ is at:",
+   "options": [
+    "Lucknow",
+    "Prayagraj",
+    "Delhi",
+    "Chennai"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-206",
+   "q": "Southern Air Command HQ is at:",
+   "options": [
+    "Kochi",
+    "Bengaluru",
+    "Thiruvananthapuram",
+    "Chennai"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-207",
+   "q": "South Western Air Command (SWAC) HQ is at:",
+   "options": [
+    "Delhi",
+    "Gandhinagar",
+    "Mumbai",
+    "Nagpur"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-208",
+   "q": "IAF Training Command HQ is at:",
+   "options": [
+    "Nagpur",
+    "Bengaluru",
+    "Delhi",
+    "Shillong"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-209",
+   "q": "IAF Maintenance Command HQ is at:",
+   "options": [
+    "Mumbai",
+    "Nagpur",
+    "Delhi",
+    "Kochi"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-210",
+   "q": "IAF fighter squadrons use:",
+   "options": [
+    "Su-30MKI",
+    "Rafale",
+    "Tejas",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-211",
+   "q": "An example of an IAF transport aircraft is:",
+   "options": [
+    "C-17 Globemaster",
+    "Rafale",
+    "Tejas",
+    "Mirage"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "AF1-212",
+   "q": "An example of an IAF helicopter is:",
+   "options": [
+    "Chinook",
+    "Mi-17",
+    "Apache",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-213",
+   "q": "The Garud Commando Force is:",
+   "options": [
+    "Naval",
+    "Army",
+    "IAF special force",
+    "Police"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-214",
+   "q": "IAF Air Defence Units protect against:",
+   "options": [
+    "Tanks",
+    "Aircraft",
+    "Missiles",
+    "Both aircraft and missiles"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-215",
+   "q": "SAMAR is a:",
+   "options": [
+    "Long-range missile",
+    "Short-range air defence system",
+    "Tank",
+    "Radar"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-216",
+   "q": "SPYDER is a:",
+   "options": [
+    "Aircraft",
+    "Missile system",
+    "Tank",
+    "Radar"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-217",
+   "q": "The Air Force Academy is located at:",
+   "options": [
+    "Hakimpet",
+    "Dundigal",
+    "Delhi",
+    "Nagpur"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-218",
+   "q": "The Flying Training Establishment mentioned in the syllabus is located at:",
+   "options": [
+    "Dundigal",
+    "Hakimpet",
+    "Nagpur",
+    "Delhi"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-219",
+   "q": "The Indian Army ensures national security, unity and:",
+   "options": [
+    "Trade",
+    "Peace",
+    "Revenue",
+    "Diplomacy"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-220",
+   "q": "Which of the following is a command of the Indian Navy?",
+   "options": [
+    "Central",
+    "South Western",
+    "Southern",
+    "Training"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "AF1-221",
+   "q": "The Indian Navy includes the:",
+   "options": [
+    "Garud Force",
+    "Naval Air Arm",
+    "Border Wing",
+    "Missile Corps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "AF1-222",
+   "q": "Which of the following is NOT an Indian Air Force command?",
+   "options": [
+    "Western",
+    "Eastern",
+    "Central",
+    "Northern"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "AF1-223",
+   "q": "Which of the following is NOT a command of the Indian Navy?",
+   "options": [
+    "Western Naval Command",
+    "Eastern Naval Command",
+    "Northern Naval Command",
+    "Southern Naval Command"
+   ],
+   "answer": "C",
+   "status": "options-added"
+  },
+  {
+   "id": "AF1-224",
+   "q": "Which of the following is NOT a component of the Indian Army?",
+   "options": [
+    "Infantry",
+    "Armoured Corps",
+    "Artillery",
+    "Marine Corps"
+   ],
+   "answer": "D",
+   "status": "options-added"
+  },
+  {
+   "id": "AF1-225",
+   "q": "Which aircraft is NOT part of the Indian Navy Air Arm?",
+   "options": [
+    "MiG-29K",
+    "Sea King",
+    "SU-30MKI",
+    "Chetak"
+   ],
+   "answer": "C",
+   "status": "options-added"
+  },
+  {
+   "id": "AF1-226",
+   "q": "What is the main function of the IAF Maintenance Command?",
+   "options": [
+    "Flying training",
+    "Air defence",
+    "Maintenance and logistics support",
+    "Recruitment"
+   ],
+   "answer": "C",
+   "status": "options-added"
+  },
+  {
+   "id": "AF1-227",
+   "q": "Which fleets does the Indian Navy have?",
+   "options": [
+    "Western and Eastern Fleet",
+    "Northern and Southern Fleet",
+    "Arabian and Pacific Fleet",
+    "Central and Western Fleet"
+   ],
+   "answer": "A",
+   "status": "options-added"
+  },
+  {
+   "id": "AF1-228",
+   "q": "Which missile system targets low-flying aircraft using R-73 & R-27 missiles?",
+   "options": [
+    "SAMAR",
+    "SPYDER",
+    "Akash",
+    "BrahMos"
+   ],
+   "answer": "A",
+   "status": "options-added"
+  }
+ ]
+}
