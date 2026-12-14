@@ -1,0 +1,801 @@
+{
+ "code": "FC1",
+ "subject": "Field Craft & Battle Craft",
+ "chapter": "FC/BC I Introduction to Field Craft & Battle Craft",
+ "certificate": "Both",
+ "source": "2 FC  BC/FCBC-1.pdf",
+ "questions": [
+  {
+   "id": "FC1-001",
+   "q": "Ground refers to:",
+   "options": [
+    "Air space",
+    "Area available for accomplishing the task",
+    "Enemy territory only",
+    "Water body"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-002",
+   "q": "In GRAD, “G” stands for:",
+   "options": [
+    "Ground",
+    "Group",
+    "Gun",
+    "Guard"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-003",
+   "q": "In GRAD, “R” stands for:",
+   "options": [
+    "Route",
+    "Range",
+    "Rifle",
+    "Rescue"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-004",
+   "q": "In GRAD, “A” stands for:",
+   "options": [
+    "Attack",
+    "Assistance",
+    "Aid",
+    "Area"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-005",
+   "q": "In GRAD, “D” stands for:",
+   "options": [
+    "Distance",
+    "Description",
+    "Direction",
+    "Danger"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-006",
+   "q": "Field signals are used by:",
+   "options": [
+    "Pilots",
+    "Team commander",
+    "Civilians",
+    "Engineers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-007",
+   "q": "Formation means:",
+   "options": [
+    "Type of weapon",
+    "Way adopted by infantry section to advance",
+    "Map reading",
+    "Camouflage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-008",
+   "q": "Fire control orders are given to:",
+   "options": [
+    "Cook food",
+    "Engage designated targets",
+    "Build camps",
+    "Conduct training"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-009",
+   "q": "Camouflage and concealment means:",
+   "options": [
+    "Open attack",
+    "Hiding and surprising the enemy",
+    "Retreating",
+    "Running from battlefield"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-010",
+   "q": "Field Craft is the skill of:",
+   "options": [
+    "Flying aircraft",
+    "Using ground and weapon to one’s advantage",
+    "Driving tanks",
+    "Operating radios"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-011",
+   "q": "Battle Craft is:",
+   "options": [
+    "Individual action only",
+    "Tactical drills for battlefield operations",
+    "Medical support",
+    "Navigation system"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-012",
+   "q": "FC can be practiced:",
+   "options": [
+    "Only collectively",
+    "Singularly or collectively",
+    "Only by officers",
+    "Only during war"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-013",
+   "q": "BC is generally:",
+   "options": [
+    "Collective action",
+    "Civilian task",
+    "Air force activity",
+    "Naval activity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-014",
+   "q": "Visual training develops ability to:",
+   "options": [
+    "Cook food",
+    "Identify targets quickly and accurately",
+    "Repair vehicles",
+    "Read books"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-015",
+   "q": "Camouflage uses:",
+   "options": [
+    "Artificial and natural materials",
+    "Only paint",
+    "Only trees",
+    "Only mud"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-016",
+   "q": "Judging distance helps in:",
+   "options": [
+    "Effective engagement",
+    "Cooking",
+    "Writing reports",
+    "Communication"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-017",
+   "q": "Movement techniques use:",
+   "options": [
+    "Terrain and cover",
+    "Waterways only",
+    "Aircraft",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-018",
+   "q": "Field signals use:",
+   "options": [
+    "Hand and arm signals",
+    "Radio only",
+    "Whistles only",
+    "Sirens only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-019",
+   "q": "Recognition of targets ensures:",
+   "options": [
+    "Confusion",
+    "Clear understanding without error",
+    "Delayed action",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-020",
+   "q": "Which is a movement without arms?",
+   "options": [
+    "Leopard crawl",
+    "Monkey run",
+    "Roll",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-021",
+   "q": "Which is a movement with arms?",
+   "options": [
+    "Ghost walk",
+    "Cat walk",
+    "Kitten crawl",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-022",
+   "q": "Field signals are used when:",
+   "options": [
+    "Loud communication needed",
+    "Silence is required",
+    "Music is played",
+    "Vehicles move"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-023",
+   "q": "A section consists of approximately:",
+   "options": [
+    "5 personnel",
+    "10 personnel",
+    "20 personnel",
+    "50 personnel"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-024",
+   "q": "Fire and move is also called:",
+   "options": [
+    "Fire and maneuver",
+    "Fire and stop",
+    "Fire and retreat",
+    "Fire and hide"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-025",
+   "q": "Fire discipline ensures:",
+   "options": [
+    "Confusion",
+    "Precise and timely action",
+    "Delay",
+    "Random firing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-026",
+   "q": "Section battle drill includes:",
+   "options": [
+    "Preparation",
+    "Reacting to enemy fire",
+    "Regrouping",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-027",
+   "q": "Distance judging depends on:",
+   "options": [
+    "Nature of ground",
+    "Weather",
+    "Ambient light",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-028",
+   "q": "Soldiers should judge distance up to about:",
+   "options": [
+    "100 m",
+    "300 m",
+    "1000 m",
+    "2000 m"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-029",
+   "q": "Judging distance helps determine:",
+   "options": [
+    "When to open fire",
+    "Which weapon to use",
+    "Target indication",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-030",
+   "q": "Number of methods of judging distance are:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-031",
+   "q": "Which is not a method of judging distance?",
+   "options": [
+    "Appearance method",
+    "Halving method",
+    "Compass method",
+    "Bracketing method"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-032",
+   "q": "Unit of measure method is also called:",
+   "options": [
+    "200 meter method",
+    "100 meter method",
+    "500 meter method",
+    "Key range method"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-033",
+   "q": "Appearance method is best under:",
+   "options": [
+    "Service conditions",
+    "Rainy season only",
+    "Air operations",
+    "Naval operations"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-034",
+   "q": "At 200 meters:",
+   "options": [
+    "Face becomes blurred",
+    "All body parts are distinct",
+    "Head appears as dot",
+    "Body tapers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-035",
+   "q": "At 300 meters:",
+   "options": [
+    "Face becomes blurred",
+    "Head appears as dot",
+    "Details are clear",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-036",
+   "q": "At 400 meters:",
+   "options": [
+    "Face is difficult to distinguish",
+    "Body invisible",
+    "Movement unseen",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-037",
+   "q": "At 600 meters:",
+   "options": [
+    "Head appears as a dot",
+    "Face clear",
+    "Equipment visible",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-038",
+   "q": "Section average method uses:",
+   "options": [
+    "One soldier’s answer",
+    "Average answer of section",
+    "Compass",
+    "Binoculars only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-039",
+   "q": "Key range method depends on:",
+   "options": [
+    "Known range of object",
+    "Guesswork",
+    "Sound",
+    "Maps only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-040",
+   "q": "Halving method means:",
+   "options": [
+    "Doubling known half distance",
+    "Dividing total distance by four",
+    "Using compass",
+    "Estimating randomly"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-041",
+   "q": "Bracketing method uses:",
+   "options": [
+    "Maximum and minimum estimates",
+    "Only maximum estimate",
+    "Only minimum estimate",
+    "Exact measurement"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-042",
+   "q": "Thumb method works on ratio of:",
+   "options": [
+    "5 times",
+    "10 times",
+    "15 times",
+    "20 times"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-043",
+   "q": "Night observation should begin after low light adaptation of:",
+   "options": [
+    "5 minutes",
+    "10 minutes",
+    "20–30 minutes",
+    "1 hour"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-044",
+   "q": "Distance is overestimated when:",
+   "options": [
+    "Light is bright",
+    "Sun behind observer",
+    "Light is bad",
+    "Object large"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-045",
+   "q": "Number of types of ground are:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-046",
+   "q": "Broken ground is:",
+   "options": [
+    "Even ground",
+    "Uneven ground with nullahs and bumps",
+    "Waterlogged area",
+    "Snow area"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-047",
+   "q": "Broken ground is suitable for:",
+   "options": [
+    "Infantry movement",
+    "Tank parking",
+    "Airfield",
+    "Naval base"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-048",
+   "q": "Flat and open ground is:",
+   "options": [
+    "Uneven",
+    "Covered heavily",
+    "Even with little cover",
+    "Rocky"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-049",
+   "q": "Open ground is dangerous because:",
+   "options": [
+    "Enemy can observe and fire easily",
+    "Difficult to walk",
+    "Flooded",
+    "No sunlight"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-050",
+   "q": "High ground facilitates:",
+   "options": [
+    "Observation and domination",
+    "Concealment only",
+    "Flooding",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-051",
+   "q": "Dead ground cannot be covered by:",
+   "options": [
+    "High trajectory weapons",
+    "Flat trajectory weapons",
+    "Mortars",
+    "Artillery"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-052",
+   "q": "Landmark should be:",
+   "options": [
+    "Temporary",
+    "Prominent",
+    "Hidden",
+    "Small"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-053",
+   "q": "Landmark should also be:",
+   "options": [
+    "Movable",
+    "Static",
+    "Invisible",
+    "Underground"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-054",
+   "q": "Practical training includes:",
+   "options": [
+    "Movement with arms",
+    "Judging distance",
+    "Night practice",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-055",
+   "q": "Knowledge of ground is important for:",
+   "options": [
+    "Success in war",
+    "Cooking",
+    "Sports",
+    "Entertainment"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-056",
+   "q": "Natural resources play vital role in:",
+   "options": [
+    "FC & BC drills",
+    "Painting",
+    "Banking",
+    "Farming"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-057",
+   "q": "Field Craft includes:",
+   "options": [
+    "Visual training",
+    "Camouflage",
+    "Judging distance",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-058",
+   "q": "Battle Craft includes:",
+   "options": [
+    "Field signals",
+    "Fire control orders",
+    "Section battle drills",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-059",
+   "q": "Accuracy in judging distance requires:",
+   "options": [
+    "Luck",
+    "Guessing",
+    "Immense practice",
+    "None"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC1-060",
+   "q": "Field signals are effective for:",
+   "options": [
+    "Correct target identification",
+    "Entertainment",
+    "Cooking",
+    "Navigation only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-061",
+   "q": "Things are seen because of:",
+   "options": [
+    "Shape",
+    "Shadow",
+    "Speed",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-062",
+   "q": "Which is not a visibility factor?",
+   "options": [
+    "Shine",
+    "Smell",
+    "Surface",
+    "Compass"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC1-063",
+   "q": "Fire discipline maximizes:",
+   "options": [
+    "Confusion",
+    "Safety",
+    "Delay",
+    "Retreat"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-064",
+   "q": "Section formations are used when section:",
+   "options": [
+    "Contacts enemy",
+    "Sleeps",
+    "Eats",
+    "Marches peacefully"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC1-065",
+   "q": "Fire control orders are given in:",
+   "options": [
+    "Random sequence",
+    "Specific sequence",
+    "Reverse sequence",
+    "No sequence"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC1-066",
+   "q": "Battle drills help to:",
+   "options": [
+    "Save time",
+    "Ensure rapid action",
+    "Avoid confusion",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  }
+ ]
+}

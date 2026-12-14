@@ -57,6 +57,46 @@
    ]
   },
   {
+   "name": "Field Craft & Battle Craft",
+   "chapters": [
+    {
+     "code": "FC1",
+     "title": "FC/BC I Introduction to Field Craft & Battle Craft",
+     "file": "data/fc1.json"
+    },
+    {
+     "code": "FC2",
+     "title": "FC/BC II Indication of Landmarks & Targets",
+     "file": "data/fc2.json"
+    },
+    {
+     "code": "FC3",
+     "title": "FC/BC III Observation, Camouflage & Concealment",
+     "file": "data/fc3.json"
+    },
+    {
+     "code": "FC4",
+     "title": "FC/BC IV Knots, Lashings & Stretchers",
+     "file": "data/fc4.json"
+    },
+    {
+     "code": "FC5",
+     "title": "FC/BC V Field Signals",
+     "file": "data/fc5.json"
+    },
+    {
+     "code": "FC6",
+     "title": "FC/BC VI Fire & Move, Fire Control Orders & Movement",
+     "file": "data/fc6.json"
+    },
+    {
+     "code": "FC7",
+     "title": "FC/BC VII Section Formations, Battle Drill & Patrols",
+     "file": "data/fc7.json"
+    }
+   ]
+  },
+  {
    "name": "Military Communication",
    "chapters": [
     {

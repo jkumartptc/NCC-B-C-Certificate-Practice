@@ -1,0 +1,861 @@
+{
+ "code": "FC7",
+ "subject": "Field Craft & Battle Craft",
+ "chapter": "FC/BC VII Section Formations, Battle Drill & Patrols",
+ "certificate": "Both",
+ "source": "2 FC  BC/FCBC-7.pdf",
+ "questions": [
+  {
+   "id": "FC7-001",
+   "q": "Which factor determines the type of section formation adopted?",
+   "options": [
+    "Weather only",
+    "Task only",
+    "Degree of control, ground, fire production, and task",
+    "Uniform pattern"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-002",
+   "q": "Which formation is best for movement along narrow paths?",
+   "options": [
+    "Diamond",
+    "File",
+    "Single File",
+    "Arrow Head"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-003",
+   "q": "In Single File formation, each soldier follows:",
+   "options": [
+    "The commander",
+    "The scout",
+    "The person in front",
+    "The LMG gunner"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-004",
+   "q": "Single File formation is good for:",
+   "options": [
+    "Fire production",
+    "Control",
+    "Bayonet fighting",
+    "Frontal assault"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-005",
+   "q": "Single File formation is vulnerable to:",
+   "options": [
+    "Enfilade fire",
+    "Rear fire",
+    "Frontal fire",
+    "Air attack"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-006",
+   "q": "Which formation is useful for moving along broad roads and wide nullahs?",
+   "options": [
+    "Arrow Head",
+    "File",
+    "Diamond",
+    "Extended Line"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-007",
+   "q": "File formation provides good:",
+   "options": [
+    "Fire production",
+    "Protection from frontal fire",
+    "Control",
+    "Bayonet fighting"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-008",
+   "q": "File formation is vulnerable to:",
+   "options": [
+    "Frontal fire",
+    "Rear attack",
+    "Artillery fire",
+    "Air attack"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-009",
+   "q": "Arrow Head formation is also known as:",
+   "options": [
+    "Box formation",
+    "V formation",
+    "Circle formation",
+    "Square formation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-010",
+   "q": "Arrow Head formation is best for:",
+   "options": [
+    "Night movement",
+    "Bayonet charge",
+    "Crossing open ground",
+    "Moving in jungle"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-011",
+   "q": "Which formation has good depth and fire production?",
+   "options": [
+    "Single File",
+    "Arrow Head",
+    "File",
+    "Column"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-012",
+   "q": "Main disadvantage of Arrow Head formation is:",
+   "options": [
+    "Vulnerable to frontal fire",
+    "No depth",
+    "Difficult control",
+    "Weak observation"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-013",
+   "q": "Spear Head formation maximizes:",
+   "options": [
+    "Offensive and defensive capability",
+    "Camouflage",
+    "Speed only",
+    "Night vision"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-014",
+   "q": "In Spear Head formation, the LMG group is:",
+   "options": [
+    "Immediately committed",
+    "Not committed immediately",
+    "Placed at the rear only",
+    "Split into two groups"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-015",
+   "q": "Spear Head formation is less vulnerable to:",
+   "options": [
+    "Frontal fire",
+    "Air attack",
+    "Enfilade fire",
+    "Grenades"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-016",
+   "q": "Main disadvantage of Spear Head formation is:",
+   "options": [
+    "Lack of observation",
+    "Difficult control",
+    "No protection",
+    "Weak scouting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-017",
+   "q": "Diamond formation is especially useful while crossing open country at:",
+   "options": [
+    "Noon",
+    "Dawn",
+    "Night",
+    "Evening"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-018",
+   "q": "Diamond formation provides:",
+   "options": [
+    "Good all-round observation",
+    "Poor control",
+    "No depth",
+    "Weak fire production"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-019",
+   "q": "Diamond formation is vulnerable to:",
+   "options": [
+    "Rear attack",
+    "Frontal fire",
+    "Enfilade fire",
+    "Artillery fire"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-020",
+   "q": "Which formation is used in the final assault?",
+   "options": [
+    "File",
+    "Arrow Head",
+    "Extended Line",
+    "Diamond"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-021",
+   "q": "Extended Line formation is best for:",
+   "options": [
+    "Fire production from hip",
+    "Silent movement",
+    "Control",
+    "Night crossing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-022",
+   "q": "Extended Line formation is very vulnerable to:",
+   "options": [
+    "Frontal fire",
+    "Enfilade fire",
+    "Rear fire",
+    "Air attack"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-023",
+   "q": "Extended Line formation has:",
+   "options": [
+    "Great depth",
+    "No depth",
+    "Double depth",
+    "Flexible depth"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-024",
+   "q": "Which formation is easiest to control?",
+   "options": [
+    "Diamond",
+    "Arrow Head",
+    "Single File",
+    "Extended Line"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-025",
+   "q": "Which formation gives all-round fire production?",
+   "options": [
+    "Diamond",
+    "File",
+    "Single File",
+    "Extended Line"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-026",
+   "q": "Which formation is not good for frontal fire production?",
+   "options": [
+    "Diamond",
+    "Extended Line",
+    "Arrow Head",
+    "Spear Head"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-027",
+   "q": "The smallest sub-unit of an Infantry Battalion is:",
+   "options": [
+    "Platoon",
+    "Company",
+    "Section",
+    "Brigade"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-028",
+   "q": "A section generally consists of:",
+   "options": [
+    "5 persons",
+    "8 persons",
+    "10 persons",
+    "15 persons"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-029",
+   "q": "A section is divided into:",
+   "options": [
+    "Scout and Assault group",
+    "Rifle group and Support group",
+    "Gun and Tank group",
+    "Assault and Reserve group"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-030",
+   "q": "Which factor affects section formation?",
+   "options": [
+    "Ground type",
+    "Fire requirement",
+    "Task",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC7-031",
+   "q": "The Section Commander constantly looks for:",
+   "options": [
+    "Food supplies",
+    "New reference points",
+    "Water points",
+    "Vehicles"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-032",
+   "q": "Anticipatory orders are given for:",
+   "options": [
+    "Recreation",
+    "Emergency cover positions",
+    "Food distribution",
+    "Weapon cleaning"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-033",
+   "q": "Men should not go to ground until:",
+   "options": [
+    "They feel tired",
+    "Enemy stops firing",
+    "Effective enemy fire or “Take Cover” order",
+    "Scouts signal"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-034",
+   "q": "On receiving “Take Cover,” soldiers should:",
+   "options": [
+    "Stand still",
+    "Run to nearest cover",
+    "Retreat immediately",
+    "Shout loudly"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-035",
+   "q": "After diving into cover, soldiers should:",
+   "options": [
+    "Sleep",
+    "Crawl away slightly",
+    "Stay exposed",
+    "Reload only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-036",
+   "q": "After taking cover, soldiers must:",
+   "options": [
+    "Observe enemy",
+    "Cook food",
+    "Dig trenches",
+    "Return to camp"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-037",
+   "q": "Soldiers fire after:",
+   "options": [
+    "Waiting for permission always",
+    "Spotting the enemy",
+    "Hearing whistle",
+    "Scout approval"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-038",
+   "q": "Minimum distance between soldiers in open ground during day is generally:",
+   "options": [
+    "1 meter",
+    "2 meters",
+    "5 meters",
+    "10 meters"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-039",
+   "q": "“Dash-Down-Crawl-Observe-Sights-Fire” is related to:",
+   "options": [
+    "Patrol duties",
+    "Battle drill",
+    "Camp routine",
+    "Weapon cleaning"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-040",
+   "q": "Which order is associated with battle drill action?",
+   "options": [
+    "Halt",
+    "Retreat",
+    "Take Cover",
+    "Assemble"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-041",
+   "q": "Scouts are considered the:",
+   "options": [
+    "Backbone of army",
+    "Eyes and ears of section",
+    "Reserve force",
+    "Assault force"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-042",
+   "q": "Scouts always work in:",
+   "options": [
+    "Groups of four",
+    "Pairs",
+    "Alone",
+    "Platoons"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-043",
+   "q": "Scouts advance from:",
+   "options": [
+    "Camp to camp",
+    "Bound to bound",
+    "Hill to hill",
+    "River to river"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-044",
+   "q": "Scouts move ahead of the:",
+   "options": [
+    "Battalion",
+    "Company",
+    "Leading section",
+    "Tank column"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-045",
+   "q": "A scout must always remain:",
+   "options": [
+    "Relaxed",
+    "Alert",
+    "Silent only",
+    "Stationary"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-046",
+   "q": "Section organization facilitates:",
+   "options": [
+    "Recreation",
+    "Fire and move tactics",
+    "Cooking",
+    "Parade"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-047",
+   "q": "Training and efficiency of a section is judged by:",
+   "options": [
+    "Vehicles",
+    "Scouts’ work",
+    "Uniforms",
+    "Food quality"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-048",
+   "q": "There are mainly how many types of patrols?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-049",
+   "q": "Types of patrols are:",
+   "options": [
+    "Attack and defence patrols",
+    "Recce and Protective patrols",
+    "River and hill patrols",
+    "Day and night patrols"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-050",
+   "q": "Main aim of a reconnaissance patrol is to:",
+   "options": [
+    "Attack enemy camp",
+    "Gain information secretly",
+    "Capture weapons",
+    "Build defence"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-051",
+   "q": "Recce patrols avoid:",
+   "options": [
+    "Information gathering",
+    "Silent movement",
+    "Getting involved in fights",
+    "Observation"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-052",
+   "q": "Recce patrol strength should generally be:",
+   "options": [
+    "Very large",
+    "Small",
+    "Battalion size",
+    "Tank supported"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-053",
+   "q": "Recce patrol is usually led by:",
+   "options": [
+    "Driver",
+    "Civilian",
+    "Officer or JCO",
+    "Cook"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-054",
+   "q": "Escort in recce patrol usually consists of:",
+   "options": [
+    "10 men",
+    "20 men",
+    "1 or 2 men",
+    "50 men"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-055",
+   "q": "Ideal weapons for recce patrol are:",
+   "options": [
+    "Heavy artillery",
+    "Tanks",
+    "Close quarter battle weapons",
+    "Mortars"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-056",
+   "q": "Protective patrols are meant to:",
+   "options": [
+    "Conduct sports",
+    "Deny enemy approaches",
+    "Repair roads",
+    "Carry supplies"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-057",
+   "q": "Protective patrols must be prepared to:",
+   "options": [
+    "Retreat only",
+    "Fight",
+    "Sleep outdoors",
+    "Build bunkers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-058",
+   "q": "Strength of protective patrol depends on:",
+   "options": [
+    "Weather",
+    "Rank structure",
+    "Task",
+    "Uniforms"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-059",
+   "q": "Technical patrols include representatives of:",
+   "options": [
+    "Civil police",
+    "Technical arms",
+    "Medical stores",
+    "Transport units"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-060",
+   "q": "Patrol success depends upon:",
+   "options": [
+    "Good preparation",
+    "Leadership",
+    "Determination",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FC7-061",
+   "q": "Patrol speed and safety depend mainly on:",
+   "options": [
+    "Scouts",
+    "Tanks",
+    "Artillery",
+    "Aircraft"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-062",
+   "q": "Scouts should make intelligent use of:",
+   "options": [
+    "Weapons only",
+    "Ground",
+    "Vehicles",
+    "Maps only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-063",
+   "q": "Section Commander’s position should ensure:",
+   "options": [
+    "Food supply",
+    "Good command and control",
+    "Fast retreat",
+    "Extra ammunition"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-064",
+   "q": "In jungle fighting, rifle groups may be:",
+   "options": [
+    "Dismissed",
+    "Split into parts",
+    "Sent back",
+    "Combined with artillery"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-065",
+   "q": "Which formation is vulnerable to frontal fire but not enfilade fire?",
+   "options": [
+    "Diamond",
+    "File",
+    "Single File",
+    "Arrow Head"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-066",
+   "q": "Which formation delays fire production?",
+   "options": [
+    "Extended Line",
+    "Spear Head",
+    "Diamond",
+    "Single File"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-067",
+   "q": "Which formation is not good for fire production?",
+   "options": [
+    "File",
+    "Arrow Head",
+    "Diamond",
+    "Extended Line"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FC7-068",
+   "q": "Fire and move is the basis of:",
+   "options": [
+    "Administration",
+    "Infantry tactics",
+    "Cooking",
+    "Signalling"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-069",
+   "q": "Good warning and high morale contribute to:",
+   "options": [
+    "Patrol failure",
+    "Patrol success",
+    "Slow movement",
+    "Confusion"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FC7-070",
+   "q": "The LMG group positioning is responsibility of:",
+   "options": [
+    "Scout",
+    "Rifleman",
+    "Section Commander",
+    "Platoon Havildar"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FC7-071",
+   "q": "Successful use of section formations relies on:",
+   "options": [
+    "Teamwork and trust",
+    "Luck",
+    "Weather",
+    "Speed only"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}
