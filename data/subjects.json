@@ -97,6 +97,76 @@
    ]
   },
   {
+   "name": "Map Reading",
+   "chapters": [
+    {
+     "code": "MR1",
+     "title": "MR I Intro to Maps, Conventional Signs, Scales & Grid System",
+     "file": "data/mr1.json"
+    },
+    {
+     "code": "MR2",
+     "title": "MR II Topographical Forms & Technical Terms",
+     "file": "data/mr2.json"
+    },
+    {
+     "code": "MR3",
+     "title": "MR III Cardinal Points & Types of North",
+     "file": "data/mr3.json"
+    },
+    {
+     "code": "MR4",
+     "title": "MR IV Types of Compass & Acquiring Bearing",
+     "file": "data/mr4.json"
+    },
+    {
+     "code": "MR5",
+     "title": "MR V Service Protractor & Its Uses",
+     "file": "data/mr5.json"
+    },
+    {
+     "code": "MR6",
+     "title": "MR VI Setting a Map & Finding Own Position",
+     "file": "data/mr6.json"
+    },
+    {
+     "code": "MR7",
+     "title": "MR VII Resection Method with Compass",
+     "file": "data/mr7.json"
+    },
+    {
+     "code": "MR8",
+     "title": "MR VIII Map to Ground & Ground to Map",
+     "file": "data/mr8.json"
+    },
+    {
+     "code": "MR9",
+     "title": "MR IX Navigation by Compass",
+     "file": "data/mr9.json"
+    },
+    {
+     "code": "MR10",
+     "title": "MR X Map Reading & Compass Navigation",
+     "file": "data/mr10.json"
+    },
+    {
+     "code": "MR11",
+     "title": "MR XI Global Positioning System",
+     "file": "data/mr11.json"
+    },
+    {
+     "code": "MR12",
+     "title": "MR XII Google Maps & Other Applications",
+     "file": "data/mr12.json"
+    },
+    {
+     "code": "MR13",
+     "title": "MR XIII Introduction to Satellite Imagery",
+     "file": "data/mr13.json"
+    }
+   ]
+  },
+  {
    "name": "Military Communication",
    "chapters": [
     {

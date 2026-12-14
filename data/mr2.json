@@ -1,0 +1,633 @@
+{
+ "code": "MR2",
+ "subject": "Map Reading",
+ "chapter": "MR II Topographical Forms & Technical Terms",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-2.pdf",
+ "questions": [
+  {
+   "id": "MR2-001",
+   "q": "What is topography?",
+   "options": [
+    "Study of planets",
+    "Study of natural and man-made features on Earth",
+    "Study of climate only",
+    "Study of oceans"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-002",
+   "q": "Topographical forms are:",
+   "options": [
+    "Weather patterns",
+    "Ocean currents",
+    "Earth surface structures and shapes",
+    "Cloud formations"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-003",
+   "q": "Why are conventional signs important?",
+   "options": [
+    "To confuse users",
+    "To decorate maps",
+    "To identify features easily",
+    "To reduce map size"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-004",
+   "q": "A basin is:",
+   "options": [
+    "A mountain peak",
+    "A depressed area drained by rivers",
+    "A desert",
+    "A volcano"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-005",
+   "q": "Crest refers to:",
+   "options": [
+    "River bed",
+    "Highest part of mountain range",
+    "Plain area",
+    "Valley floor"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-006",
+   "q": "A knoll is:",
+   "options": [
+    "Small isolated hill",
+    "Large plateau",
+    "Deep ocean trench",
+    "River delta"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR2-007",
+   "q": "A plateau is:",
+   "options": [
+    "Flat elevated land",
+    "Deep valley",
+    "River basin",
+    "Coastal plain"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR2-008",
+   "q": "A ridge is:",
+   "options": [
+    "Flat land",
+    "Long narrow elevated land",
+    "Water body",
+    "Desert"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-009",
+   "q": "A spur is:",
+   "options": [
+    "Low land",
+    "High ground descending from hills",
+    "River mouth",
+    "Lake bed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-010",
+   "q": "A watershed is:",
+   "options": [
+    "Ocean boundary",
+    "High land separating river systems",
+    "Desert area",
+    "Coastal region"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-011",
+   "q": "A defile is:",
+   "options": [
+    "Wide plain",
+    "Narrow passage through hills",
+    "River delta",
+    "Plateau"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-012",
+   "q": "A bridge is called artificial defile because:",
+   "options": [
+    "It is natural",
+    "It blocks rivers",
+    "It narrows movement like a defile",
+    "It is underground"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-013",
+   "q": "Escarpment is:",
+   "options": [
+    "Gentle slope",
+    "Steep slope",
+    "Flat land",
+    "River bed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-014",
+   "q": "Bench Mark is:",
+   "options": [
+    "River level",
+    "Permanent height reference point",
+    "Road marker",
+    "Forest boundary"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-015",
+   "q": "Bench Mark on map is shown as:",
+   "options": [
+    "BM with height",
+    "Triangle",
+    "Circle",
+    "Cross"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR2-016",
+   "q": "Spot height is:",
+   "options": [
+    "River depth",
+    "Exact height of a point",
+    "Forest area",
+    "Road level"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-017",
+   "q": "Spot height is represented by:",
+   "options": [
+    "Red line",
+    "Black dot with number",
+    "Triangle",
+    "Square"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-018",
+   "q": "Relief means:",
+   "options": [
+    "Water flow",
+    "Variation in land height",
+    "Soil type",
+    "Climate change"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-019",
+   "q": "Relief is shown by:",
+   "options": [
+    "Only colours",
+    "Contours and shading",
+    "Text only",
+    "Symbols only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-020",
+   "q": "Relief formula is:",
+   "options": [
+    "High + Low",
+    "High × Low",
+    "High − Low",
+    "Low ÷ High"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-021",
+   "q": "Relief of 5000 ft and 1000 ft valley is:",
+   "options": [
+    "3000 ft",
+    "4000 ft",
+    "5000 ft",
+    "6000 ft"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-022",
+   "q": "Contour lines join:",
+   "options": [
+    "Rivers",
+    "Equal height points",
+    "Roads",
+    "Forests"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-023",
+   "q": "Walking on contour means:",
+   "options": [
+    "Going uphill",
+    "Going downhill",
+    "No height change",
+    "Jumping"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-024",
+   "q": "Contours show:",
+   "options": [
+    "Weather",
+    "Height and slope",
+    "Population",
+    "Roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-025",
+   "q": "Colour of contour lines is usually:",
+   "options": [
+    "Blue",
+    "Green",
+    "Brown",
+    "Red"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-026",
+   "q": "Index contour is:",
+   "options": [
+    "River line",
+    "Every fifth contour line",
+    "Road line",
+    "Boundary line"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-027",
+   "q": "Contour lines:",
+   "options": [
+    "Cross each other",
+    "Never cross each other",
+    "Meet at points",
+    "Form circles always"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-028",
+   "q": "Close contour lines indicate:",
+   "options": [
+    "Gentle slope",
+    "Steep slope",
+    "Flat land",
+    "Water body"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-029",
+   "q": "Wide contour spacing indicates:",
+   "options": [
+    "Steep slope",
+    "Gentle slope",
+    "Mountain peak",
+    "Valley only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-030",
+   "q": "Slope means:",
+   "options": [
+    "Rainfall",
+    "Rise or fall of land",
+    "River flow",
+    "Soil type"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-031",
+   "q": "Irregular slopes are:",
+   "options": [
+    "Flat only",
+    "Convex and concave",
+    "River slopes",
+    "Ocean slopes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-032",
+   "q": "Convex slope is:",
+   "options": [
+    "Inward curve",
+    "Outward bulging slope",
+    "Flat land",
+    "Water slope"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-033",
+   "q": "Concave slope is:",
+   "options": [
+    "Outward curve",
+    "Inward curve",
+    "Flat land",
+    "Peak only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-034",
+   "q": "Gradient means:",
+   "options": [
+    "Height of mountain",
+    "Slope of hill",
+    "River speed",
+    "Soil type"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-035",
+   "q": "Gradient formula is:",
+   "options": [
+    "VI + HE",
+    "VI × HE",
+    "VI / HE",
+    "HE / VI"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-036",
+   "q": "VI stands for:",
+   "options": [
+    "Vertical Interval",
+    "Very Important",
+    "Valley Index",
+    "Volume Input"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR2-037",
+   "q": "HE stands for:",
+   "options": [
+    "High Elevation",
+    "Horizontal Equivalent",
+    "Height Example",
+    "Hill Edge"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-038",
+   "q": "Gradient is expressed as:",
+   "options": [
+    "Temperature",
+    "Ratio or percentage",
+    "Colour",
+    "Symbol"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-039",
+   "q": "1:5 gradient means:",
+   "options": [
+    "1 rise in 1 run",
+    "1 rise in 5 horizontal units",
+    "5 rise in 1 run",
+    "No rise"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-040",
+   "q": "Gradient percentage formula is:",
+   "options": [
+    "(VI × HD) × 100",
+    "(VI / HD) × 100",
+    "(HD / VI) × 100",
+    "VI + HD"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-041",
+   "q": "100m rise and 500m run gradient % is:",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR2-042",
+   "q": "First step in gradient calculation:",
+   "options": [
+    "Measure map",
+    "Find vertical difference",
+    "Draw map",
+    "Colour map"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-043",
+   "q": "Second step is:",
+   "options": [
+    "Measure horizontal distance",
+    "Add values",
+    "Delete data",
+    "Draw river"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR2-044",
+   "q": "Third step is:",
+   "options": [
+    "Ignore formula",
+    "Apply gradient formula",
+    "Guess answer",
+    "Draw slope"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-045",
+   "q": "VI = 300m, HD = 12000m gradient is:",
+   "options": [
+    "1:30",
+    "1:40",
+    "1:50",
+    "1:60"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-046",
+   "q": "Gradients help in:",
+   "options": [
+    "Painting maps",
+    "Route planning",
+    "Cooking",
+    "Farming only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-047",
+   "q": "Steep gradients are:",
+   "options": [
+    "Easy",
+    "Difficult",
+    "Invisible",
+    "Flat"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-048",
+   "q": "Contours help in:",
+   "options": [
+    "Weather prediction only",
+    "Terrain analysis",
+    "Cooking",
+    "Painting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-049",
+   "q": "Topographical knowledge helps in:",
+   "options": [
+    "Cooking",
+    "Military planning",
+    "Music",
+    "Shopping"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-050",
+   "q": "Relief helps in:",
+   "options": [
+    "Navigation",
+    "Decoration",
+    "Writing",
+    "Drawing only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR2-051",
+   "q": "Contours represent:",
+   "options": [
+    "Population",
+    "Height and shape",
+    "Rivers only",
+    "Roads only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR2-052",
+   "q": "Gradient is important for:",
+   "options": [
+    "Cooking",
+    "Route difficulty",
+    "Music",
+    "Painting"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

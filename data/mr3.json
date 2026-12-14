@@ -1,0 +1,669 @@
+{
+ "code": "MR3",
+ "subject": "Map Reading",
+ "chapter": "MR III Cardinal Points & Types of North",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-3.pdf",
+ "questions": [
+  {
+   "id": "MR3-001",
+   "q": "Why is knowing directions important?",
+   "options": [
+    "For decoration",
+    "To reach correct destination",
+    "For drawing only",
+    "For guessing location"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-002",
+   "q": "Why is direction knowledge important in military training?",
+   "options": [
+    "For sports",
+    "For cooking",
+    "For map reading and navigation",
+    "For writing exams"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-003",
+   "q": "Which direction is most important in military map reading?",
+   "options": [
+    "East",
+    "South",
+    "North",
+    "West"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-004",
+   "q": "Why is north direction important?",
+   "options": [
+    "It is shortest route",
+    "It is reference for navigation",
+    "It is always visible",
+    "It changes daily"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-005",
+   "q": "Why is map difficult without north direction?",
+   "options": [
+    "Because maps are colorful",
+    "Because directions depend on north",
+    "Because maps are large",
+    "Because maps are old"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-006",
+   "q": "Directions are divided into?",
+   "options": [
+    "2 types",
+    "3 types",
+    "4 types",
+    "5 types"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "MR3-007",
+   "q": "Cardinal directions are?",
+   "options": [
+    "NE, SE, SW, NW",
+    "North, South, East, West",
+    "Up, Down, Left, Right",
+    "Front, Back, Side, Diagonal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-008",
+   "q": "Degree of North is?",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "MR3-009",
+   "q": "Degree of East is?",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR3-010",
+   "q": "Degree of South is?",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-011",
+   "q": "Degree of West is?",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-012",
+   "q": "Intermediate directions are?",
+   "options": [
+    "Main directions",
+    "Between cardinal directions",
+    "Random directions",
+    "Only north directions"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-013",
+   "q": "Which is NOT an intermediate direction?",
+   "options": [
+    "NE",
+    "SE",
+    "SW",
+    "North"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "MR3-014",
+   "q": "Intermediate directions are formed by?",
+   "options": [
+    "Doubling directions",
+    "Dividing cardinal directions equally",
+    "Random selection",
+    "Compass error"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-015",
+   "q": "Sub-intermediate directions are?",
+   "options": [
+    "Main directions",
+    "Minor directions between cardinal and intermediate",
+    "Random lines",
+    "Only north lines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-016",
+   "q": "Number of sub-intermediate directions?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-017",
+   "q": "Angle of each sub-intermediate direction?",
+   "options": [
+    "15°",
+    "22.5°",
+    "30°",
+    "45°"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-018",
+   "q": "Sub-intermediate directions are named by?",
+   "options": [
+    "Random order",
+    "Only east direction",
+    "Cardinal + intermediate direction",
+    "Compass only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-019",
+   "q": "Types of north are?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-020",
+   "q": "True North is?",
+   "options": [
+    "Magnetic direction",
+    "Geographic North Pole direction",
+    "Random north",
+    "Compass north"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-021",
+   "q": "True North is?",
+   "options": [
+    "Changing",
+    "Fixed",
+    "Moving",
+    "Invisible"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-022",
+   "q": "True North is shown by?",
+   "options": [
+    "Blue lines",
+    "Solid black lines",
+    "Dotted lines",
+    "Green lines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-023",
+   "q": "Grid North is based on?",
+   "options": [
+    "Compass",
+    "Map grid lines",
+    "Sun",
+    "Stars"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-024",
+   "q": "Grid North differs from True North because?",
+   "options": [
+    "Earth is flat",
+    "Map projection causes distortion",
+    "Compass error",
+    "Weather changes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-025",
+   "q": "Magnetic North is shown by?",
+   "options": [
+    "Sun",
+    "Compass needle",
+    "Map lines",
+    "Stars"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-026",
+   "q": "Magnetic North changes because?",
+   "options": [
+    "Sun movement",
+    "Earth’s magnetic field changes",
+    "Maps rotate",
+    "Wind"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-027",
+   "q": "Bearing is?",
+   "options": [
+    "Distance",
+    "Angle clockwise from north",
+    "Speed",
+    "Height"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-028",
+   "q": "Bearings are measured in?",
+   "options": [
+    "Anticlockwise",
+    "Clockwise",
+    "Random direction",
+    "Both ways"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-029",
+   "q": "Bearings are based on?",
+   "options": [
+    "Sun only",
+    "North reference",
+    "South reference",
+    "Wind direction"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-030",
+   "q": "True Bearing is measured from?",
+   "options": [
+    "Magnetic North",
+    "Grid North",
+    "True North",
+    "South"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-031",
+   "q": "Magnetic Bearing is measured from?",
+   "options": [
+    "Grid North",
+    "Magnetic North",
+    "True North",
+    "West"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-032",
+   "q": "Grid Bearing is measured from?",
+   "options": [
+    "Magnetic North",
+    "Grid North",
+    "True North",
+    "East"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-033",
+   "q": "Forward Bearing is?",
+   "options": [
+    "Reverse direction",
+    "Bearing from observer to object",
+    "Random angle",
+    "Distance"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-034",
+   "q": "Back Bearing is?",
+   "options": [
+    "Same as forward",
+    "Reverse bearing",
+    "Distance",
+    "Altitude"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-035",
+   "q": "Formula of Back Bearing?",
+   "options": [
+    "FB ÷ 2",
+    "FB ± 180°",
+    "FB × 2",
+    "FB + 90°"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-036",
+   "q": "If FB < 180°, we?",
+   "options": [
+    "Subtract 180°",
+    "Add 180°",
+    "Multiply",
+    "Ignore"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-037",
+   "q": "If FB > 180°, we?",
+   "options": [
+    "Add 180°",
+    "Subtract 180°",
+    "Multiply",
+    "Divide"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-038",
+   "q": "Angle of convergence is between?",
+   "options": [
+    "East-West",
+    "True North and Grid North",
+    "Sun and Moon",
+    "Wind directions"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-039",
+   "q": "Magnetic variation is between?",
+   "options": [
+    "Grid and Magnetic North",
+    "True and Magnetic North",
+    "East and West",
+    "Sun and Earth"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-040",
+   "q": "Magnetic variation changes?",
+   "options": [
+    "Never",
+    "Yearly",
+    "Hourly",
+    "Daily fixed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-041",
+   "q": "Best method to find north?",
+   "options": [
+    "Shadow",
+    "Compass",
+    "Map only",
+    "Guessing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-042",
+   "q": "Pole Star indicates?",
+   "options": [
+    "South",
+    "East",
+    "North",
+    "West"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-043",
+   "q": "Sun rises in?",
+   "options": [
+    "West",
+    "East",
+    "North",
+    "South"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-044",
+   "q": "Sun sets in?",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-045",
+   "q": "Shadow method is called?",
+   "options": [
+    "Compass method",
+    "Sundial method",
+    "Map method",
+    "Grid method"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-046",
+   "q": "Compass is reliable because?",
+   "options": [
+    "It is digital",
+    "Needle points north",
+    "It shows map",
+    "It shows time"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-047",
+   "q": "Pole Star is useful in?",
+   "options": [
+    "Southern Hemisphere",
+    "Northern Hemisphere",
+    "Equator only",
+    "Ocean only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-048",
+   "q": "North is fundamental because?",
+   "options": [
+    "It is colorful",
+    "All directions depend on it",
+    "It is longest",
+    "It changes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-049",
+   "q": "Cardinal directions are?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR3-050",
+   "q": "Minor directions are?",
+   "options": [
+    "Sub-intermediate",
+    "Cardinal",
+    "Grid",
+    "Magnetic"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR3-051",
+   "q": "Bearing is used for?",
+   "options": [
+    "Cooking",
+    "Navigation",
+    "Drawing",
+    "Painting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-052",
+   "q": "Compass is used for?",
+   "options": [
+    "Measuring time",
+    "Finding direction",
+    "Writing",
+    "Lighting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-053",
+   "q": "Sun dial uses?",
+   "options": [
+    "Wind",
+    "Shadow",
+    "Water",
+    "Fire"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-054",
+   "q": "North direction is important in?",
+   "options": [
+    "Cooking",
+    "Map reading",
+    "Painting",
+    "Driving only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR3-055",
+   "q": "Bearings are measured in?",
+   "options": [
+    "Degrees",
+    "Liters",
+    "Meters",
+    "Seconds"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

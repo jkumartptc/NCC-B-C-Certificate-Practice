@@ -1,0 +1,561 @@
+{
+ "code": "MR13",
+ "subject": "Map Reading",
+ "chapter": "MR XIII Introduction to Satellite Imagery",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-13.pdf",
+ "questions": [
+  {
+   "id": "MR13-001",
+   "q": "What is a satellite system?",
+   "options": [
+    "A type of rocket engine",
+    "A network of satellites, ground stations and related technologies working together",
+    "A weather balloon system",
+    "A single communication tower"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-002",
+   "q": "What are satellites?",
+   "options": [
+    "Natural clouds in space",
+    "Space debris only",
+    "Artificial objects placed in orbit around Earth or other celestial bodies",
+    "Airplanes flying high"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-003",
+   "q": "Who launched the world’s first artificial satellite?",
+   "options": [
+    "USA",
+    "India",
+    "Soviet Union",
+    "China"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-004",
+   "q": "What was the name of the first artificial satellite?",
+   "options": [
+    "Explorer 1",
+    "Sputnik 1",
+    "Aryabhata",
+    "Telstar"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-005",
+   "q": "When was Sputnik 1 launched?",
+   "options": [
+    "1947",
+    "1957",
+    "1967",
+    "1977"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-006",
+   "q": "Which organization launched Echo 1?",
+   "options": [
+    "ISRO",
+    "NASA",
+    "ESA",
+    "Roscosmos"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-007",
+   "q": "What was Telstar 1?",
+   "options": [
+    "Weather satellite",
+    "Navigation satellite",
+    "First active communication satellite",
+    "Spy satellite"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-008",
+   "q": "Which country launched Aryabhata?",
+   "options": [
+    "Russia",
+    "USA",
+    "India",
+    "Japan"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-009",
+   "q": "When was Aryabhata launched?",
+   "options": [
+    "April 19, 1975",
+    "April 19, 1965",
+    "April 19, 1985",
+    "April 19, 1995"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR13-010",
+   "q": "What was India’s first satellite?",
+   "options": [
+    "INSAT-1",
+    "Aryabhata",
+    "Rohini",
+    "Cartosat"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-011",
+   "q": "What does SLV stand for?",
+   "options": [
+    "Satellite Launch Vehicle",
+    "Space Launch Vector",
+    "Satellite Level Vehicle",
+    "Solar Launch Vehicle"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR13-012",
+   "q": "Which was the first satellite launched by India using SLV-3?",
+   "options": [
+    "Aryabhata",
+    "INSAT",
+    "Rohini-1",
+    "Cartosat-1"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-013",
+   "q": "What does PSLV stand for?",
+   "options": [
+    "Polar Satellite Launch Vehicle",
+    "Primary Satellite Launch Vehicle",
+    "Planetary Space Launch Vehicle",
+    "Polar Space Landing Vehicle"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR13-014",
+   "q": "India’s first interplanetary mission is called:",
+   "options": [
+    "Chandrayaan",
+    "Mangalyaan",
+    "Gaganyaan",
+    "Astrosat"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-015",
+   "q": "In which year was Mangalyaan launched?",
+   "options": [
+    "2009",
+    "2011",
+    "2013",
+    "2015"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-016",
+   "q": "What world record did India set in 2017?",
+   "options": [
+    "Fastest rocket launch",
+    "Longest spacewalk",
+    "Launching 104 satellites in one mission",
+    "Landing on Mars"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-017",
+   "q": "What are the two main types of satellites based on orbit?",
+   "options": [
+    "Lunar and solar satellites",
+    "Communication and weather satellites",
+    "Geostationary and polar-orbiting satellites",
+    "Military and civilian satellites"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-018",
+   "q": "What is a geostationary satellite?",
+   "options": [
+    "A satellite that falls back to Earth",
+    "A satellite fixed relative to a point on Earth",
+    "A satellite in deep space",
+    "A weather balloon"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-019",
+   "q": "At what altitude do geostationary satellites orbit?",
+   "options": [
+    "500 km",
+    "2,000 km",
+    "10,000 km",
+    "35,786 km"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "MR13-020",
+   "q": "What is a polar-orbiting satellite?",
+   "options": [
+    "A satellite that stays above the equator",
+    "A satellite that passes over Earth’s poles in low orbit",
+    "A satellite used only for TV",
+    "A satellite on the Moon"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-021",
+   "q": "What is the altitude range of polar-orbiting satellites?",
+   "options": [
+    "50–100 km",
+    "200–500 km",
+    "500–1,500 km",
+    "5,000–10,000 km"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-022",
+   "q": "Which satellites provide global coverage?",
+   "options": [
+    "Geostationary satellites",
+    "Polar-orbiting satellites",
+    "Communication satellites only",
+    "Weather balloons"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-023",
+   "q": "Which satellites are mainly used for communication and weather monitoring?",
+   "options": [
+    "Polar satellites",
+    "Geostationary satellites",
+    "Lunar satellites",
+    "Deep space probes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-024",
+   "q": "Which satellites provide higher resolution images?",
+   "options": [
+    "Geostationary satellites",
+    "Polar-orbiting satellites",
+    "Communication satellites",
+    "Navigation satellites"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-025",
+   "q": "What is Earth Observation (EO)?",
+   "options": [
+    "Studying stars only",
+    "Collecting data and images of Earth using satellites",
+    "Measuring ocean depth only",
+    "Tracking astronauts"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-026",
+   "q": "How is satellite imagery useful in agriculture?",
+   "options": [
+    "Building roads",
+    "Monitoring crops, soil and water usage",
+    "Designing satellites",
+    "Forecasting earthquakes only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-027",
+   "q": "What is precision agriculture?",
+   "options": [
+    "Traditional farming only",
+    "Farming without tools",
+    "Use of technology like satellite data for efficient farming",
+    "Hunting-based agriculture"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-028",
+   "q": "How does satellite imagery help in disaster management?",
+   "options": [
+    "Builds houses",
+    "Deletes disaster data",
+    "Assesses damage and supports relief operations",
+    "Stops disasters"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-029",
+   "q": "Why is satellite imagery important for defence?",
+   "options": [
+    "Cooking food",
+    "Entertainment",
+    "Surveillance and intelligence gathering",
+    "Weather cooking"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-030",
+   "q": "How do satellites help in weather forecasting?",
+   "options": [
+    "By sending emails",
+    "By capturing atmospheric data and weather patterns",
+    "By measuring soil only",
+    "By planting trees"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-031",
+   "q": "How are satellites useful in transportation?",
+   "options": [
+    "Building roads only",
+    "Navigation and mapping transport networks",
+    "Flying airplanes",
+    "Digging tunnels"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-032",
+   "q": "What does LEO stand for?",
+   "options": [
+    "Low Earth Orbit",
+    "Large Earth Orbit",
+    "Lunar External Orbit",
+    "Low Energy Orbit"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR13-033",
+   "q": "What is the altitude range of LEO?",
+   "options": [
+    "10–100 km",
+    "200–2,000 km",
+    "5,000–10,000 km",
+    "20,000–30,000 km"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-034",
+   "q": "What does MEO stand for?",
+   "options": [
+    "Medium Earth Orbit",
+    "Massive Earth Orbit",
+    "Moon Earth Orbit",
+    "Military Earth Orbit"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR13-035",
+   "q": "What does GEO stand for?",
+   "options": [
+    "General Earth Orbit",
+    "Geostationary Orbit",
+    "Global Earth Orbit",
+    "Ground Earth Orbit"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-036",
+   "q": "Which orbit is mainly used for navigation satellites?",
+   "options": [
+    "LEO",
+    "GEO",
+    "MEO",
+    "Polar orbit"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-037",
+   "q": "Which orbit is used for communication satellites?",
+   "options": [
+    "LEO",
+    "MEO",
+    "GEO",
+    "Polar orbit"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-038",
+   "q": "Which Indian satellite is used for agricultural imagery?",
+   "options": [
+    "INSAT",
+    "Cartosat-3",
+    "Aryabhata",
+    "GSAT"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-039",
+   "q": "What is special about Cartosat-3?",
+   "options": [
+    "It is the oldest satellite",
+    "It provides very high-resolution imagery (up to 25 cm)",
+    "It only sends signals",
+    "It is a navigation satellite"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-040",
+   "q": "What are the main functions of satellite systems?",
+   "options": [
+    "Cooking and heating",
+    "Communication, navigation, Earth observation and research",
+    "Only photography",
+    "Only space tourism"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-041",
+   "q": "Which satellite enabled transatlantic TV broadcasts?",
+   "options": [
+    "Aryabhata",
+    "Sputnik 1",
+    "Telstar 1",
+    "INSAT"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-042",
+   "q": "Why are satellites important in modern life?",
+   "options": [
+    "Only for space science",
+    "Communication, navigation, weather forecasting and defence",
+    "Only for entertainment",
+    "Only for astronomy"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-043",
+   "q": "Which country helped India launch Aryabhata?",
+   "options": [
+    "USA",
+    "UK",
+    "Soviet Union",
+    "France"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR13-044",
+   "q": "What does EO stand for?",
+   "options": [
+    "Earth Orbit",
+    "Earth Observation",
+    "External Orbit",
+    "Energy Output"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-045",
+   "q": "Why do polar satellites provide better image resolution?",
+   "options": [
+    "They are larger",
+    "They orbit closer to Earth",
+    "They are stationary",
+    "They are newer"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR13-046",
+   "q": "What is the importance of satellite imagery?",
+   "options": [
+    "Entertainment only",
+    "Accurate and updated information about Earth’s surface",
+    "Only for maps",
+    "Only for space travel"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

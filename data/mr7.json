@@ -1,0 +1,465 @@
+{
+ "code": "MR7",
+ "subject": "Map Reading",
+ "chapter": "MR VII Resection Method with Compass",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-7.pdf",
+ "questions": [
+  {
+   "id": "MR7-001",
+   "q": "What is back bearing?",
+   "options": [
+    "Same direction as forward bearing",
+    "Opposite direction of forward bearing",
+    "Random direction",
+    "360° direction"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-002",
+   "q": "How is a back bearing calculated?",
+   "options": [
+    "Add 90°",
+    "Subtract 90°",
+    "Add or subtract 180°",
+    "Multiply by 2"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-003",
+   "q": "What should be done if the bearing exceeds 360°?",
+   "options": [
+    "Add 360°",
+    "Ignore it",
+    "Subtract 360°",
+    "Divide by 2"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-004",
+   "q": "What is the back bearing of 75°?",
+   "options": [
+    "105°",
+    "255°",
+    "285°",
+    "180°"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-005",
+   "q": "What is the back bearing of 225°?",
+   "options": [
+    "45°",
+    "90°",
+    "135°",
+    "315°"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR7-006",
+   "q": "What is the resection method?",
+   "options": [
+    "Measuring distance",
+    "Finding direction only",
+    "Finding position using landmarks",
+    "Drawing contour lines"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-007",
+   "q": "Which instrument is mainly used in resection?",
+   "options": [
+    "Telescope",
+    "Compass",
+    "Barometer",
+    "Thermometer"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-008",
+   "q": "Purpose of resection?",
+   "options": [
+    "Measure height",
+    "Find own position",
+    "Measure temperature",
+    "Draw maps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-009",
+   "q": "How many landmarks are preferred in resection?",
+   "options": [
+    "One",
+    "Two",
+    "At least two, preferably three",
+    "Five only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-010",
+   "q": "What type of landmarks are used?",
+   "options": [
+    "Hidden landmarks",
+    "Artificial only",
+    "Prominent and visible landmarks",
+    "Underground landmarks"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-011",
+   "q": "What is forward bearing?",
+   "options": [
+    "Bearing from object to observer",
+    "Bearing from observer to object",
+    "Reverse direction",
+    "Random direction"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-012",
+   "q": "What is grid bearing?",
+   "options": [
+    "Bearing relative to magnetic north",
+    "Bearing relative to grid north",
+    "Bearing using compass only",
+    "Bearing using sun"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-013",
+   "q": "Why is magnetic variation important?",
+   "options": [
+    "To increase speed",
+    "To convert magnetic bearing to grid bearing",
+    "To draw maps",
+    "To measure height"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-014",
+   "q": "What is triangulation in resection?",
+   "options": [
+    "Measuring distance",
+    "Drawing circles",
+    "Intersection of bearings",
+    "Measuring temperature"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-015",
+   "q": "Intersection point of back bearings indicates?",
+   "options": [
+    "Map error",
+    "Observer’s location",
+    "North direction",
+    "Height"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-016",
+   "q": "What happens when three back bearings are plotted?",
+   "options": [
+    "They form a line",
+    "They form a triangle",
+    "They disappear",
+    "They form a circle"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-017",
+   "q": "Ideal angle between landmarks?",
+   "options": [
+    "0°–10°",
+    "10°–20°",
+    "30°–100°",
+    "150°–180°"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-018",
+   "q": "Why should landmarks not be too close in angle?",
+   "options": [
+    "To reduce map size",
+    "To improve accuracy",
+    "To confuse navigation",
+    "To increase distance"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-019",
+   "q": "Use of service protractor?",
+   "options": [
+    "Measure temperature",
+    "Plot bearings on map",
+    "Draw rivers",
+    "Measure height"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-020",
+   "q": "Two uses of back bearing?",
+   "options": [
+    "Cooking and walking",
+    "Retracing path and checking position",
+    "Drawing maps only",
+    "Measuring height"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-021",
+   "q": "What is contour line?",
+   "options": [
+    "Line joining equal temperature",
+    "Line joining equal height",
+    "Road line",
+    "River line"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-022",
+   "q": "Contour pattern of a hill?",
+   "options": [
+    "Straight lines",
+    "Parallel lines",
+    "Concentric circles",
+    "Random lines"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-023",
+   "q": "Contour pattern of a valley?",
+   "options": [
+    "U or V-shaped",
+    "Circle",
+    "Square",
+    "Zigzag"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR7-024",
+   "q": "What is used to orient a map?",
+   "options": [
+    "Ruler",
+    "Compass",
+    "Pencil",
+    "Protractor"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-025",
+   "q": "First step in resection?",
+   "options": [
+    "Drawing map",
+    "Identifying landmarks",
+    "Measuring height",
+    "Folding map"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-026",
+   "q": "Meaning of OP?",
+   "options": [
+    "Original point",
+    "Own position",
+    "Outer point",
+    "Observation path"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-027",
+   "q": "Where is resection used?",
+   "options": [
+    "Cooking",
+    "Navigation and search & rescue",
+    "Farming",
+    "Driving cars"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-028",
+   "q": "Benefit of three landmarks?",
+   "options": [
+    "Reduces accuracy",
+    "Increases accuracy",
+    "Slows process",
+    "No effect"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-029",
+   "q": "Back bearing of 120°?",
+   "options": [
+    "240°",
+    "300°",
+    "60°",
+    "180°"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-030",
+   "q": "Back bearing of 310°?",
+   "options": [
+    "130°",
+    "210°",
+    "90°",
+    "45°"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR7-031",
+   "q": "Purpose of contour intervals?",
+   "options": [
+    "Show distance",
+    "Show elevation difference",
+    "Show direction",
+    "Show roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-032",
+   "q": "Magnetic bearing means?",
+   "options": [
+    "Bearing using stars",
+    "Bearing using magnetic north",
+    "Bearing using maps only",
+    "Bearing using sun"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-033",
+   "q": "Importance of compass navigation?",
+   "options": [
+    "Entertainment",
+    "Maintaining direction",
+    "Cooking",
+    "Drawing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-034",
+   "q": "Main advantage of resection?",
+   "options": [
+    "Requires distance measurement",
+    "Finds position without distance measurement",
+    "Only for rivers",
+    "Only for mountains"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-035",
+   "q": "Features on topographic map?",
+   "options": [
+    "Only roads",
+    "Only cities",
+    "Hills, valleys, ridges, etc.",
+    "Only water"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR7-036",
+   "q": "Ridge on contour map looks like?",
+   "options": [
+    "Circular lines",
+    "Elongated projections",
+    "Random dots",
+    "Straight roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-037",
+   "q": "What is a saddle?",
+   "options": [
+    "High mountain peak",
+    "Low area between two highs",
+    "River mouth",
+    "Forest"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR7-038",
+   "q": "Conclusion of resection method?",
+   "options": [
+    "Useless method",
+    "Accurate position finding technique",
+    "Only for drawing",
+    "Only for height"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

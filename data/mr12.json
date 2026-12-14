@@ -1,0 +1,609 @@
+{
+ "code": "MR12",
+ "subject": "Map Reading",
+ "chapter": "MR XII Google Maps & Other Applications",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-12.pdf",
+ "questions": [
+  {
+   "id": "MR12-001",
+   "q": "Google Maps is a:",
+   "options": [
+    "Social media platform",
+    "Web-based mapping and navigation platform",
+    "Gaming app",
+    "Music app"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-002",
+   "q": "Google Maps was launched in:",
+   "options": [
+    "2000",
+    "2003",
+    "2005",
+    "2008"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR12-003",
+   "q": "Google Maps provides:",
+   "options": [
+    "Only games",
+    "Geographic information and navigation",
+    "Only videos",
+    "Only emails"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-004",
+   "q": "One important feature of Google Maps is:",
+   "options": [
+    "Messaging",
+    "Satellite imagery",
+    "Editing tools",
+    "Shopping"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-005",
+   "q": "Satellite imagery means:",
+   "options": [
+    "Audio recording",
+    "High-resolution Earth images from satellites",
+    "Video streaming",
+    "GPS device"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-006",
+   "q": "Aerial photography provides:",
+   "options": [
+    "Underground maps",
+    "Bird’s-eye views of landscapes",
+    "Weather reports",
+    "Music videos"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-007",
+   "q": "Aerial photography is used in:",
+   "options": [
+    "Gaming",
+    "Tourism and real estate planning",
+    "Cooking",
+    "Education only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-008",
+   "q": "Street maps show:",
+   "options": [
+    "Oceans only",
+    "Roads and pathways",
+    "Stars",
+    "Weather"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-009",
+   "q": "Panoramic Street View is:",
+   "options": [
+    "3D printing",
+    "360-degree street-level view",
+    "Audio map",
+    "Satellite signal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-010",
+   "q": "Street View helps users:",
+   "options": [
+    "Edit videos",
+    "Explore places virtually",
+    "Download music",
+    "Send emails"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-011",
+   "q": "Traffic conditions in Google Maps are shown using:",
+   "options": [
+    "Symbols only",
+    "Color-coded overlays",
+    "Numbers only",
+    "Audio signals"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-012",
+   "q": "Red color in traffic indicates:",
+   "options": [
+    "Smooth traffic",
+    "Heavy congestion",
+    "No traffic",
+    "One-way road"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-013",
+   "q": "Green color indicates:",
+   "options": [
+    "Heavy traffic",
+    "Road closure",
+    "Smooth traffic flow",
+    "Accident zone"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR12-014",
+   "q": "Real-time navigation means:",
+   "options": [
+    "Offline maps only",
+    "Live directions while traveling",
+    "Static maps",
+    "Printed maps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-015",
+   "q": "Turn-by-turn navigation gives:",
+   "options": [
+    "Weather updates",
+    "Step-by-step directions",
+    "Music guidance",
+    "Photos"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-016",
+   "q": "Google Maps supports:",
+   "options": [
+    "Only driving",
+    "Driving, walking, cycling, public transport",
+    "Only cycling",
+    "Only walking"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-017",
+   "q": "Offline maps are:",
+   "options": [
+    "Printed maps",
+    "Downloaded maps without internet",
+    "Satellite signals",
+    "Live videos"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-018",
+   "q": "Offline maps are useful in:",
+   "options": [
+    "Cities only",
+    "Poor internet areas",
+    "Gaming zones",
+    "Airports only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-019",
+   "q": "Multi-stop routing allows:",
+   "options": [
+    "One destination only",
+    "Multiple destinations in one trip",
+    "No navigation",
+    "Only walking routes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-020",
+   "q": "Location sharing means:",
+   "options": [
+    "Sharing photos",
+    "Sharing live location",
+    "Sharing videos",
+    "Sharing contacts"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-021",
+   "q": "Google Maps helps travelers by:",
+   "options": [
+    "Gaming features",
+    "Navigation and traffic updates",
+    "Editing tools",
+    "Messaging"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-022",
+   "q": "Voice navigation provides:",
+   "options": [
+    "Written text only",
+    "Spoken directions",
+    "Images",
+    "Videos"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-023",
+   "q": "Google Maps helps tourists by:",
+   "options": [
+    "Playing music",
+    "Discovering places and reviews",
+    "Editing photos",
+    "Coding"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-024",
+   "q": "Urban planning uses Google Maps for:",
+   "options": [
+    "Music production",
+    "Infrastructure visualization",
+    "Gaming",
+    "Social media"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-025",
+   "q": "Google Maps helps businesses in:",
+   "options": [
+    "Gaming",
+    "Logistics and routing",
+    "Painting",
+    "Writing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-026",
+   "q": "One advantage of Google Maps is:",
+   "options": [
+    "Offline music",
+    "Real-time traffic updates",
+    "Video calls",
+    "Editing tools"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-027",
+   "q": "One disadvantage is:",
+   "options": [
+    "Free usage",
+    "Internet dependency",
+    "High accuracy",
+    "Easy navigation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-028",
+   "q": "Google Maps consumes more battery due to:",
+   "options": [
+    "Music playback",
+    "Continuous GPS use",
+    "Video editing",
+    "Typing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-029",
+   "q": "Accuracy issues mean:",
+   "options": [
+    "Perfect navigation always",
+    "Incorrect directions sometimes",
+    "No maps available",
+    "No GPS"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-030",
+   "q": "Data usage refers to:",
+   "options": [
+    "Storage memory",
+    "Internet consumption",
+    "Battery saving",
+    "Offline mode"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-031",
+   "q": "Over-reliance on GPS means:",
+   "options": [
+    "Using maps wisely",
+    "Depending too much on navigation tools",
+    "Avoiding maps",
+    "Using paper maps only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-032",
+   "q": "NavIC is:",
+   "options": [
+    "US GPS system",
+    "Indian navigation system",
+    "European app",
+    "Chinese satellite TV"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-033",
+   "q": "NavIC was developed by:",
+   "options": [
+    "NASA",
+    "ISRO",
+    "Google",
+    "ESA"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-034",
+   "q": "NavIC accuracy is about:",
+   "options": [
+    "50 meters",
+    "10 km",
+    "5 meters",
+    "100 meters"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR12-035",
+   "q": "Mappls is a:",
+   "options": [
+    "Social media app",
+    "Navigation app",
+    "Game",
+    "Email service"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-036",
+   "q": "Mappls provides:",
+   "options": [
+    "Music streaming",
+    "Navigation and traffic updates",
+    "Gaming",
+    "Video editing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-037",
+   "q": "Waze is:",
+   "options": [
+    "Weather app",
+    "Community-driven navigation app",
+    "Banking app",
+    "Shopping app"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-038",
+   "q": "Waze was acquired by:",
+   "options": [
+    "Microsoft",
+    "Google",
+    "Apple",
+    "Amazon"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-039",
+   "q": "Waze users share:",
+   "options": [
+    "Games",
+    "Traffic and road conditions",
+    "Movies",
+    "Emails"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-040",
+   "q": "Google Earth is:",
+   "options": [
+    "Music app",
+    "Virtual mapping service",
+    "Game engine",
+    "Email tool"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-041",
+   "q": "Google Earth allows users to explore:",
+   "options": [
+    "Only roads",
+    "Maps, terrain and 3D buildings",
+    "Only photos",
+    "Only videos"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-042",
+   "q": "Google Earth helps in:",
+   "options": [
+    "Cooking",
+    "Education and navigation",
+    "Gaming only",
+    "Messaging"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-043",
+   "q": "Historical imagery means:",
+   "options": [
+    "Live videos",
+    "Old satellite images",
+    "Music clips",
+    "Weather charts"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-044",
+   "q": "Google Earth identifies:",
+   "options": [
+    "Music trends",
+    "Environmental changes",
+    "Games",
+    "Emails"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-045",
+   "q": "Main purpose of Google Maps is:",
+   "options": [
+    "Gaming",
+    "Easy navigation",
+    "Editing photos",
+    "Social media"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-046",
+   "q": "Google Maps is a:",
+   "options": [
+    "Hardware device",
+    "Web-based platform",
+    "Operating system",
+    "Antivirus"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-047",
+   "q": "Google Earth is developed by:",
+   "options": [
+    "Microsoft",
+    "Google",
+    "Apple",
+    "NASA"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-048",
+   "q": "Terrain mapping shows:",
+   "options": [
+    "Music notes",
+    "Mountains and rivers",
+    "Emails",
+    "Games"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-049",
+   "q": "Landmark-based navigation uses:",
+   "options": [
+    "Random signals",
+    "Important nearby places",
+    "Only GPS",
+    "Weather data"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR12-050",
+   "q": "Google Maps is important today because:",
+   "options": [
+    "It entertains users",
+    "It provides efficient navigation",
+    "It plays music",
+    "It edits videos"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

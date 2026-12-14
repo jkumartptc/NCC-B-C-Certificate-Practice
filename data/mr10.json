@@ -1,0 +1,285 @@
+{
+ "code": "MR10",
+ "subject": "Map Reading",
+ "chapter": "MR X Map Reading & Compass Navigation",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-10.pdf",
+ "questions": [
+  {
+   "id": "MR10-001",
+   "q": "What are conventional symbols on a map?",
+   "options": [
+    "Random drawings",
+    "Standard signs for features like roads and rivers",
+    "Colours only",
+    "Numbers only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-002",
+   "q": "What does map scale show?",
+   "options": [
+    "Map colour",
+    "Distance between cities",
+    "Relationship between map distance and ground distance",
+    "Height of mountains"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR10-003",
+   "q": "Why should a map be oriented?",
+   "options": [
+    "To make it colourful",
+    "To align with north and real ground features",
+    "To fold it properly",
+    "To draw symbols"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-004",
+   "q": "Which instrument is used to orient a map?",
+   "options": [
+    "Ruler",
+    "Telescope",
+    "Magnetic compass",
+    "Protractor"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR10-005",
+   "q": "What are landmarks?",
+   "options": [
+    "Clouds",
+    "Small objects",
+    "Prominent features like rivers and hills",
+    "Stars"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR10-006",
+   "q": "How is distance measured on a map?",
+   "options": [
+    "Compass",
+    "Scale",
+    "Ruler only",
+    "Protractor"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-007",
+   "q": "What is a magnetic compass?",
+   "options": [
+    "A measuring tape",
+    "An instrument to find direction using Earth’s magnetic field",
+    "A map",
+    "A telescope"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-008",
+   "q": "Why should the compass be kept level?",
+   "options": [
+    "For decoration",
+    "To let needle move freely",
+    "To increase speed",
+    "To mark points"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-009",
+   "q": "What does following a bearing mean?",
+   "options": [
+    "Drawing map",
+    "Moving in a compass direction",
+    "Measuring distance",
+    "Folding map"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-010",
+   "q": "What is declination?",
+   "options": [
+    "Map colour difference",
+    "Difference between grid north and magnetic north",
+    "Distance error",
+    "Compass size"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-011",
+   "q": "Why is declination adjustment needed?",
+   "options": [
+    "To draw maps",
+    "To convert between grid and magnetic bearings",
+    "To fold maps",
+    "To measure height"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-012",
+   "q": "How is own position found on a map?",
+   "options": [
+    "By guessing",
+    "Using landmarks only",
+    "By taking bearings and plotting",
+    "By measuring height"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR10-013",
+   "q": "What is plotting bearings?",
+   "options": [
+    "Drawing lines on map using bearings",
+    "Writing notes",
+    "Folding map",
+    "Measuring speed"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR10-014",
+   "q": "What indicates position during resection?",
+   "options": [
+    "Circle",
+    "Intersection of bearing lines",
+    "Compass",
+    "Scale"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-015",
+   "q": "Which pencil is used on maps?",
+   "options": [
+    "Ink pen",
+    "Chinagraph pencil",
+    "Marker pen",
+    "Colour pencil"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-016",
+   "q": "What is the first step in map reading?",
+   "options": [
+    "Measuring distance",
+    "Understanding symbols and features",
+    "Drawing map",
+    "Using compass"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-017",
+   "q": "What is at the top of most maps?",
+   "options": [
+    "South",
+    "West",
+    "North",
+    "East"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR10-018",
+   "q": "What is the main purpose of bearings?",
+   "options": [
+    "Colouring map",
+    "Determining direction accurately",
+    "Measuring time",
+    "Drawing symbols"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-019",
+   "q": "What helps identify your route on a map?",
+   "options": [
+    "Weather",
+    "Landmarks",
+    "Compass size",
+    "Paper type"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-020",
+   "q": "What is GB full form?",
+   "options": [
+    "Global Bearing",
+    "Grid Bearing",
+    "Ground Base",
+    "General Bearing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR10-021",
+   "q": "What is MB full form?",
+   "options": [
+    "Magnetic Bearing",
+    "Map Bearing",
+    "Main Bearing",
+    "Marked Bearing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR10-022",
+   "q": "What is GBB full form?",
+   "options": [
+    "Grid Back Bearing",
+    "General Back Bearing",
+    "Ground Bearing Base",
+    "Global Back Bearing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR10-023",
+   "q": "What is the purpose of exercise charts in map reading?",
+   "options": [
+    "Drawing pictures",
+    "Practicing navigation and bearings",
+    "Measuring weight",
+    "Writing essays"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

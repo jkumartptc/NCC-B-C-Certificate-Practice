@@ -1,0 +1,1029 @@
+{
+ "code": "MR1",
+ "subject": "Map Reading",
+ "chapter": "MR I Intro to Maps, Conventional Signs, Scales & Grid System",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-1.pdf",
+ "questions": [
+  {
+   "id": "MR1-001",
+   "q": "What is map reading?",
+   "options": [
+    "Drawing pictures",
+    "Making charts",
+    "Understanding and interpreting maps",
+    "Measuring land only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-002",
+   "q": "Why is map reading important in services training?",
+   "options": [
+    "For entertainment",
+    "For navigation and planning operations",
+    "For drawing maps",
+    "For printing maps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-003",
+   "q": "How does map reading help in civil life?",
+   "options": [
+    "Sports training",
+    "Cooking",
+    "Navigation and locating places",
+    "Writing exams"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-004",
+   "q": "Why is a map called a true friend of a soldier?",
+   "options": [
+    "It is colorful",
+    "It helps in navigation and operations",
+    "It is cheap",
+    "It is large"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-005",
+   "q": "What is a map?",
+   "options": [
+    "A photograph",
+    "A sketch",
+    "Representation of earth features on paper using symbols",
+    "A diagram only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-006",
+   "q": "First limitation of a map is:",
+   "options": [
+    "Too colorful",
+    "Outdated information",
+    "Too big",
+    "Not useful"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-007",
+   "q": "Why do map details become outdated?",
+   "options": [
+    "Printing issues",
+    "Weather changes only",
+    "Natural and man-made changes",
+    "Scale problems"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-008",
+   "q": "Second limitation of maps is:",
+   "options": [
+    "They are expensive",
+    "They are two-dimensional",
+    "They are digital",
+    "They are large"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-009",
+   "q": "Why can maps not depict all features accurately?",
+   "options": [
+    "Earth is round",
+    "Earth is three-dimensional",
+    "Maps are digital",
+    "Maps are old"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-010",
+   "q": "Physical Map shows:",
+   "options": [
+    "Political boundaries",
+    "Natural features",
+    "Population",
+    "Roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-011",
+   "q": "Political Map shows:",
+   "options": [
+    "Mountains",
+    "Rivers",
+    "Boundaries of countries and states",
+    "Forests"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-012",
+   "q": "Geographical Map shows:",
+   "options": [
+    "Only cities",
+    "Physical and political features",
+    "Only rivers",
+    "Only roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-013",
+   "q": "Statistical Map shows:",
+   "options": [
+    "Weather",
+    "Population and data",
+    "Mountains",
+    "Forests"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-014",
+   "q": "Relief Map shows:",
+   "options": [
+    "Railways",
+    "Elevation of land",
+    "Cities",
+    "Borders"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-015",
+   "q": "Rail/Road Map shows:",
+   "options": [
+    "Population",
+    "Transport routes",
+    "Mountains",
+    "Climate"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-016",
+   "q": "Topographic Map shows:",
+   "options": [
+    "Only roads",
+    "Detailed natural and man-made features with elevation",
+    "Only cities",
+    "Only rivers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-017",
+   "q": "Army mainly uses:",
+   "options": [
+    "Physical maps",
+    "Political maps",
+    "Topographic maps",
+    "Road maps"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-018",
+   "q": "Cartography is:",
+   "options": [
+    "Map reading",
+    "Map making science",
+    "Navigation",
+    "Surveying only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-019",
+   "q": "Topographical maps in India are prepared by:",
+   "options": [
+    "ISRO",
+    "Survey of India",
+    "Army",
+    "Railway"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-020",
+   "q": "Conventional signs are:",
+   "options": [
+    "Colors",
+    "Standard map symbols",
+    "Letters",
+    "Numbers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-021",
+   "q": "Importance of conventional signs:",
+   "options": [
+    "Beautify maps",
+    "Language-independent understanding",
+    "Increase size",
+    "Reduce cost"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-022",
+   "q": "Conventional signs approved by:",
+   "options": [
+    "Army",
+    "Survey of India",
+    "Government only",
+    "Schools"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-023",
+   "q": "Metalled road means:",
+   "options": [
+    "Mud path",
+    "Paved road",
+    "Forest path",
+    "River path"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-024",
+   "q": "Unmetalled road is:",
+   "options": [
+    "Concrete road",
+    "Gravel or mud road",
+    "Railway",
+    "Highway"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-025",
+   "q": "Cart track is:",
+   "options": [
+    "Highway",
+    "Narrow animal path",
+    "Railway",
+    "River"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-026",
+   "q": "Level crossing is:",
+   "options": [
+    "Bridge",
+    "Railway-road intersection",
+    "Tunnel",
+    "Canal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-027",
+   "q": "Ford is:",
+   "options": [
+    "Deep river",
+    "Shallow crossing point",
+    "Bridge",
+    "Dam"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-028",
+   "q": "Canal is:",
+   "options": [
+    "Natural river",
+    "Man-made water channel",
+    "Lake",
+    "Ocean"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-029",
+   "q": "Perennial tanks contain water:",
+   "options": [
+    "Seasonally",
+    "Year-round",
+    "Never",
+    "Only rainy season"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-030",
+   "q": "Swamp is:",
+   "options": [
+    "Dry land",
+    "Wet muddy area",
+    "Mountain",
+    "Desert"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-031",
+   "q": "Cliff is:",
+   "options": [
+    "Flat land",
+    "Steep slope",
+    "River",
+    "Forest"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-032",
+   "q": "Blue represents:",
+   "options": [
+    "Forest",
+    "Water bodies",
+    "Roads",
+    "Sand"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-033",
+   "q": "Yellow represents:",
+   "options": [
+    "Cultivated land",
+    "Rivers",
+    "Cities",
+    "Hills"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-034",
+   "q": "Green represents:",
+   "options": [
+    "Forest",
+    "Desert",
+    "Roads",
+    "Sea"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-035",
+   "q": "White represents:",
+   "options": [
+    "Water",
+    "Barren land",
+    "Forest",
+    "Roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-036",
+   "q": "Brown represents:",
+   "options": [
+    "Contours and sand",
+    "Water",
+    "Forest",
+    "Roads"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-037",
+   "q": "Black represents:",
+   "options": [
+    "Forest",
+    "Names and dry areas",
+    "Water",
+    "Mountains"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-038",
+   "q": "Red represents:",
+   "options": [
+    "Rivers",
+    "Human-made features",
+    "Forest",
+    "Desert"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-039",
+   "q": "Why are map zones created?",
+   "options": [
+    "For beauty",
+    "To reduce errors",
+    "For printing",
+    "For coloring"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-040",
+   "q": "Indian subcontinent has:",
+   "options": [
+    "5 zones",
+    "7 zones",
+    "9 zones",
+    "10 zones"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-041",
+   "q": "South of 15°N is:",
+   "options": [
+    "Zone I",
+    "Zone IVA",
+    "Zone IIB",
+    "Zone III"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-042",
+   "q": "Bangladesh is in:",
+   "options": [
+    "Zone IIB",
+    "Zone IVA",
+    "Zone IB",
+    "Zone V"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-043",
+   "q": "Tibet is in:",
+   "options": [
+    "Zone IB",
+    "Zone IVA",
+    "Zone IIB",
+    "Zone II"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-044",
+   "q": "Advantage of zones:",
+   "options": [
+    "Decoration",
+    "Easy and accurate location",
+    "Cost saving",
+    "Printing speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-045",
+   "q": "Scale is:",
+   "options": [
+    "Map color",
+    "Ratio of map distance to ground distance",
+    "Map shape",
+    "Map size"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-046",
+   "q": "1:50,000 means:",
+   "options": [
+    "1 cm = 50 m",
+    "1 unit = 50,000 units on ground",
+    "1 km = 50 km",
+    "1 inch = 1 km"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-047",
+   "q": "Methods of scale:",
+   "options": [
+    "Color scale only",
+    "Words, RF, bar scale",
+    "Symbols only",
+    "Numbers only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-048",
+   "q": "RF stands for:",
+   "options": [
+    "Real Figure",
+    "Representative Fraction",
+    "Relative Format",
+    "Road Factor"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-049",
+   "q": "Bar scale is:",
+   "options": [
+    "Text scale",
+    "Graphical scale",
+    "Number scale",
+    "Symbol scale"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-050",
+   "q": "Scale line is found at:",
+   "options": [
+    "Top",
+    "Bottom center",
+    "Left side",
+    "Right side"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-051",
+   "q": "Primaries are:",
+   "options": [
+    "Small divisions",
+    "Large divisions",
+    "Colors",
+    "Symbols"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-052",
+   "q": "Secondaries are:",
+   "options": [
+    "Large divisions",
+    "Small divisions",
+    "Lines",
+    "Colors"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-053",
+   "q": "Survey of India uses:",
+   "options": [
+    "Gandhi Datum",
+    "Everest Datum",
+    "Sea Datum",
+    "Local Datum"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-054",
+   "q": "Map scale range is:",
+   "options": [
+    "1:100–1:1000",
+    "1:50,000–1:2,50,000",
+    "1:10–1:100",
+    "1:1,000–1:10,000"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-055",
+   "q": "1:50,000 map covers:",
+   "options": [
+    "10×10 km",
+    "27.6×27.6 km",
+    "50×50 km",
+    "100×100 km"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-056",
+   "q": "Contour interval is:",
+   "options": [
+    "10 m",
+    "15 m",
+    "20 m",
+    "25 m"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-057",
+   "q": "Grid system is:",
+   "options": [
+    "Colors",
+    "Lines forming squares",
+    "Symbols",
+    "Roads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-058",
+   "q": "Eastings are:",
+   "options": [
+    "Horizontal lines",
+    "Vertical lines",
+    "Diagonal lines",
+    "Curved lines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-059",
+   "q": "Northings are:",
+   "options": [
+    "Vertical lines",
+    "Horizontal lines",
+    "Diagonal lines",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-060",
+   "q": "Grid lines color is:",
+   "options": [
+    "Blue",
+    "Green",
+    "Purple/red",
+    "Black"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-061",
+   "q": "Eastings are also called:",
+   "options": [
+    "Padi Rekha",
+    "Khadi Rekha",
+    "Grid base",
+    "North line"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-062",
+   "q": "Northings are also called:",
+   "options": [
+    "Khadi Rekha",
+    "Padi Rekha",
+    "Base line",
+    "East line"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-063",
+   "q": "4-figure GR shows:",
+   "options": [
+    "10 km area",
+    "1 km × 1 km area",
+    "100 m area",
+    "50 km area"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-064",
+   "q": "6-figure GR shows:",
+   "options": [
+    "1 km area",
+    "100 m × 100 m",
+    "10 km area",
+    "50 km area"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-065",
+   "q": "Common GR used is:",
+   "options": [
+    "4-figure",
+    "6-figure",
+    "8-figure",
+    "10-figure"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-066",
+   "q": "8-figure GR represents:",
+   "options": [
+    "1 km",
+    "10 m × 10 m",
+    "100 m × 100 m",
+    "50 m"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-067",
+   "q": "10-figure GR represents:",
+   "options": [
+    "10 km",
+    "1 m × 1 m",
+    "100 m",
+    "1 km"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-068",
+   "q": "GR is read from:",
+   "options": [
+    "North-east",
+    "South-west",
+    "North-west",
+    "South-east"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-069",
+   "q": "Order of GR is:",
+   "options": [
+    "Northing then Easting",
+    "Easting then Northing",
+    "Random",
+    "Both together"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-070",
+   "q": "Eastings are read:",
+   "options": [
+    "East to west",
+    "West to east",
+    "North to south",
+    "South to north"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-071",
+   "q": "Northings are read:",
+   "options": [
+    "South to north",
+    "North to south",
+    "East to west",
+    "West to east"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-072",
+   "q": "10-figure GR is less used because:",
+   "options": [
+    "Easy",
+    "Difficult to plot accurately",
+    "Cheap",
+    "Fast"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-073",
+   "q": "Million map scale is:",
+   "options": [
+    "1:50,000",
+    "1:10,00,000",
+    "1:1,000",
+    "1:100"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-074",
+   "q": "Degree map scale is:",
+   "options": [
+    "1:2,50,000",
+    "1:50,000",
+    "1:10,000",
+    "1:1,00,000"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-075",
+   "q": "Half inch map scale is:",
+   "options": [
+    "1:1,00,000",
+    "1:50,000",
+    "1:10,000",
+    "1:2,50,000"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR1-076",
+   "q": "NCC uses mainly:",
+   "options": [
+    "1:1,00,000",
+    "1:50,000",
+    "1:10,000",
+    "1:2,50,000"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-077",
+   "q": "1° × 1° grids from 4° × 4° are:",
+   "options": [
+    "8",
+    "12",
+    "16",
+    "20"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-078",
+   "q": "Subdivisions of ½° sheet are:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR1-079",
+   "q": "Importance of maps:",
+   "options": [
+    "Decoration",
+    "Understanding unknown areas",
+    "Drawing art",
+    "Printing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-080",
+   "q": "Conventional symbols help in:",
+   "options": [
+    "Confusion",
+    "Easy understanding",
+    "Coloring",
+    "Printing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-081",
+   "q": "Grid system is important for:",
+   "options": [
+    "Decoration",
+    "Accurate location",
+    "Color coding",
+    "Printing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-082",
+   "q": "Map reading helps in:",
+   "options": [
+    "Cooking",
+    "Navigation",
+    "Painting",
+    "Singing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-083",
+   "q": "GR stands for:",
+   "options": [
+    "Grid Region",
+    "Grid Reference",
+    "Ground Ratio",
+    "Global Route"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-084",
+   "q": "Scale helps calculate:",
+   "options": [
+    "Time",
+    "Distance",
+    "Height",
+    "Color"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR1-085",
+   "q": "Topographical maps are important in Army because:",
+   "options": [
+    "Decoration",
+    "Terrain understanding and planning",
+    "Drawing",
+    "Printing"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

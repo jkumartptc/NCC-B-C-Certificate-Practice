@@ -1,0 +1,393 @@
+{
+ "code": "MR5",
+ "subject": "Map Reading",
+ "chapter": "MR V Service Protractor & Its Uses",
+ "certificate": "Both",
+ "source": "4 Map Reading/MR-5.pdf",
+ "questions": [
+  {
+   "id": "MR5-001",
+   "q": "What is a Service Protractor?",
+   "options": [
+    "A device used for drawing circles",
+    "An instrument used for plotting and measuring grid bearings and distances on a map",
+    "A tool for measuring temperature",
+    "A compass only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-002",
+   "q": "Why is the Service Protractor important in map reading?",
+   "options": [
+    "It replaces the map",
+    "It measures only distances",
+    "It converts magnetic bearings into grid bearings",
+    "It draws rivers"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-003",
+   "q": "What materials are used to make a Service Protractor?",
+   "options": [
+    "Plastic and wood",
+    "Rubber and steel",
+    "Cardboard, metal, or ivory",
+    "Glass only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-004",
+   "q": "What are the dimensions of a Service Protractor?",
+   "options": [
+    "12 inches × 6 inches",
+    "6 inches × 2 inches",
+    "10 inches × 10 inches",
+    "8 inches × 4 inches"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-005",
+   "q": "How many faces does a Service Protractor have?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-006",
+   "q": "What is marked on the front face of the Service Protractor?",
+   "options": [
+    "Only distance scales",
+    "180° degrees",
+    "360° degrees around three edges",
+    "Only north direction"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-007",
+   "q": "What is the use of the scales on the Service Protractor?",
+   "options": [
+    "To measure temperature",
+    "To measure distances on maps",
+    "To measure weight",
+    "To draw symbols"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-008",
+   "q": "What are the primary divisions in the Service Protractor?",
+   "options": [
+    "Inches and centimetres",
+    "Kilometre and mile scales",
+    "Degrees and radians",
+    "Hours and minutes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-009",
+   "q": "What are the secondary divisions in the Service Protractor?",
+   "options": [
+    "10 km and 20 km",
+    "1 mile and 2 miles",
+    "100 metres and ¼ mile",
+    "5 cm and 10 cm"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-010",
+   "q": "What scales are available on the back face?",
+   "options": [
+    "Fahrenheit and Celsius",
+    "Degrees only",
+    "Centimetre, inch, and diagonal scales",
+    "Map symbols only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-011",
+   "q": "Which map scales are commonly provided on the Service Protractor?",
+   "options": [
+    "1/10,000 only",
+    "1/25,000, 1/50,000, 1/100,000, 1/200,000, 1/250,000",
+    "1/5,000 only",
+    "1/1,000,000 only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-012",
+   "q": "What is a grid bearing?",
+   "options": [
+    "Direction from magnetic north",
+    "Direction measured clockwise from grid north",
+    "Distance between two points",
+    "Angle of slope"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-013",
+   "q": "What is a magnetic bearing?",
+   "options": [
+    "Direction measured from true north",
+    "Direction measured clockwise from magnetic north",
+    "Direction from grid north",
+    "Direction from south pole"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-014",
+   "q": "What is the first step before using a Service Protractor?",
+   "options": [
+    "Draw a circle",
+    "Measure distance first",
+    "Determine whether the object is east or west of the source",
+    "Find elevation"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-015",
+   "q": "How is the Service Protractor placed for an object in the east?",
+   "options": [
+    "Random placement",
+    "Zero edge at source, degree edge towards east",
+    "Degree edge towards west",
+    "Upside down placement"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-016",
+   "q": "How is the Service Protractor placed for an object in the west?",
+   "options": [
+    "Zero edge at source, degree edge towards west",
+    "Degree edge towards east",
+    "No specific placement",
+    "Placed vertically"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MR5-017",
+   "q": "Which bearing is read for objects in the east?",
+   "options": [
+    "180°–360°",
+    "Outer bearing 0°–180°",
+    "270° only",
+    "Random bearing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-018",
+   "q": "Which bearing is read for objects in the west?",
+   "options": [
+    "0°–90°",
+    "90°–180°",
+    "Inner bearing 181°–360°",
+    "0°–180°"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-019",
+   "q": "Why should the Service Protractor be kept parallel to easting grid lines?",
+   "options": [
+    "To increase speed",
+    "To ensure accurate bearing measurement",
+    "To reduce size",
+    "To draw circles"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-020",
+   "q": "What is the use of the diagonal scale?",
+   "options": [
+    "Measuring angles",
+    "Finding six-figure grid references",
+    "Drawing circles",
+    "Measuring time"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-021",
+   "q": "What is the use of the Service Protractor in navigation?",
+   "options": [
+    "Measuring weight",
+    "Plotting and reading bearings accurately",
+    "Cooking food",
+    "Measuring temperature"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-022",
+   "q": "Can the Service Protractor measure distance?",
+   "options": [
+    "No",
+    "Yes",
+    "Only height",
+    "Only angles"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-023",
+   "q": "What does the Service Protractor help in drawing?",
+   "options": [
+    "Circles only",
+    "Parallel lines on maps",
+    "Mountains",
+    "Rivers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-024",
+   "q": "What degree range can be measured?",
+   "options": [
+    "0°–90°",
+    "0°–180°",
+    "0°–270°",
+    "0°–360°"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "MR5-025",
+   "q": "What is the difference between grid north and magnetic north called?",
+   "options": [
+    "Declination",
+    "Altitude",
+    "Magnetic variation",
+    "Latitude"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-026",
+   "q": "How is magnetic bearing converted into grid bearing?",
+   "options": [
+    "By dividing",
+    "By multiplying",
+    "By adding or subtracting magnetic variation",
+    "By squaring"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-027",
+   "q": "How is the grid bearing plotted on the map?",
+   "options": [
+    "By drawing circles",
+    "By marking degree and drawing a line from source",
+    "By shading area",
+    "By writing numbers only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-028",
+   "q": "What is the purpose of the arrow or zero edge?",
+   "options": [
+    "Decoration",
+    "Alignment with source object",
+    "Measuring weight",
+    "Drawing symbols"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-029",
+   "q": "What type of lines should it be aligned with?",
+   "options": [
+    "Latitude lines",
+    "Longitude lines",
+    "Easting grid lines",
+    "Random lines"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MR5-030",
+   "q": "What unit scales are available?",
+   "options": [
+    "Time and speed",
+    "Miles, kilometres, metres, centimetres, inches",
+    "Litres and grams",
+    "Celsius and Fahrenheit"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-031",
+   "q": "What is the role in military navigation?",
+   "options": [
+    "Cooking",
+    "Accurate location and plotting",
+    "Communication",
+    "Driving vehicles"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MR5-032",
+   "q": "Why is it essential?",
+   "options": [
+    "For decoration",
+    "For entertainment",
+    "Accurate conversion and plotting of bearings and distances",
+    "For drawing cartoons"
+   ],
+   "answer": "C",
+   "status": "original"
+  }
+ ]
+}
