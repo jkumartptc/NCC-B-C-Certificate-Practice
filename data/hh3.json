@@ -1,0 +1,1881 @@
+{
+ "code": "HH3",
+ "subject": "Physical & Mental Wellness",
+ "chapter": "HH III Infectious Diseases & Prevention",
+ "certificate": "Both",
+ "source": "11 Physical and Mental Wellness HH/HH CH 3/",
+ "questions": [
+  {
+   "id": "HH3-001",
+   "q": "Introduction to Infectious Diseases  A disease is an abnormal condition affecting part or all of the body.  Pathology is the study of diseases and their causes.  Infectious diseases are caused by microorganisms such as bacteria, viruses, fungi, and parasites.  These diseases can spread directly or indirectly through contaminated food, water, air, or insects.  “Infection” means having a disease; “to infect” means contaminating with germs. 2. Meaning of Pathogens  Pathogens are disease-producing microorganisms.  Types of pathogens: o Bacteria – Tuberculosis o Viruses – Influenza, HIV/AIDS o Fungi – Athlete’s foot o Parasites – Malaria 3. Causes of Infectious Diseases  Entry of pathogens into the body.  Spread inside the body and damage to cells.  Immune system reaction causes symptoms.  Some infections are mild; others are serious. 4. Modes of Transmission  Direct Contact – Touching, sexual contact, bodily fluids  Airborne Spread – Inhalation of droplets (COVID-19, TB)  Vector-Borne – Insects like mosquitoes (Malaria)  Contaminated Food/Water – Cholera, Hepatitis A 5. Contagious vs Non-Contagious  Contagious diseases spread through direct contact.  Malaria is infectious but not contagious.  COVID-19 is highly contagious. 6. Classification of Communicable Diseases  Excremental Diseases – Typhus, dysentery, diarrhoea  Droplet Infection – Cold, influenza, meningitis, TB  Contact Diseases – Syphilis, gonorrhoea  Insect-Borne Diseases – Malaria  Waterborne Diseases – Cholera, jaundice  Animal-Borne Diseases – Rabies, plague, anthrax 7. Common Infectious Diseases & Features Influenza  Symptoms: Fever, sore throat, body aches  Complications: Pneumonia Tuberculosis  Symptoms: Persistent cough, weight loss  Complications: Lung damage HIV/AIDS  Weak immune system  Opportunistic infections Malaria  Fever, chills  Severe anaemia COVID-19  Fever, cough, loss of taste/smell  Pneumonia, long COVID Hepatitis (A, B, C)  Jaundice, abdominal pain  Liver damage 8. High Risk Groups  Weakened immune system  Children, pregnant women, elderly  Unvaccinated individuals  Medical professionals  Travellers to mosquito-prone areas 9. Prevention & Public Health Importance  Hygiene  Quarantine  Vaccination  Timely medical intervention  Safe water & waste disposal 10. Important Facts  Mosquitoes cause high number of deaths annually.  Smallpox eradicated through vaccination.  First vaccine developed by Edward Jenner (1796).  HIV/AIDS affects millions globally.  Quarantine dates back to the 14th century. ✅ MCQs WITH ANSWERS Q1. Pathology is the study of:",
+   "options": [
+    "Medicines",
+    "Diseases and their causes",
+    "Vaccines",
+    "Human organs"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-002",
+   "q": "Infectious diseases are caused by:",
+   "options": [
+    "Nutritional deficiency",
+    "Microorganisms",
+    "Hormonal imbalance",
+    "Injury"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-003",
+   "q": "Which of the following is a parasite?",
+   "options": [
+    "Influenza",
+    "Malaria",
+    "Tuberculosis",
+    "Athlete’s foot"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-004",
+   "q": "Which disease is infectious but NOT contagious?",
+   "options": [
+    "COVID-19",
+    "Influenza",
+    "Malaria",
+    "Tuberculosis"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-005",
+   "q": "Airborne transmission occurs through:",
+   "options": [
+    "Water",
+    "Food",
+    "Inhalation of droplets",
+    "Mosquito bite"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-006",
+   "q": "Cholera spreads mainly through:",
+   "options": [
+    "Direct contact",
+    "Contaminated water",
+    "Airborne droplets",
+    "Insect bite"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-007",
+   "q": "HIV/AIDS primarily weakens the:",
+   "options": [
+    "Digestive system",
+    "Immune system",
+    "Respiratory system",
+    "Nervous system"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-008",
+   "q": "Tuberculosis mainly affects the:",
+   "options": [
+    "Brain",
+    "Liver",
+    "Lungs",
+    "Skin"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-009",
+   "q": "Hepatitis mainly damages the:",
+   "options": [
+    "Heart",
+    "Liver",
+    "Kidneys",
+    "Lungs"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-010",
+   "q": "Diseases spread by coughing and sneezing are called:",
+   "options": [
+    "Contact diseases",
+    "Droplet infections",
+    "Vector-borne diseases",
+    "Excremental diseases"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-011",
+   "q": "Which of the following is an animal-borne disease?",
+   "options": [
+    "Rabies",
+    "Cholera",
+    "Influenza",
+    "Hepatitis A"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-012",
+   "q": "Edward Jenner developed the first vaccine for:",
+   "options": [
+    "Polio",
+    "Tuberculosis",
+    "Smallpox",
+    "Malaria"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-013",
+   "q": "Which group is at higher risk of infectious diseases?",
+   "options": [
+    "Healthy vaccinated adults",
+    "Medical professionals",
+    "Athletes",
+    "Office workers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-014",
+   "q": "Pathogenic means:",
+   "options": [
+    "Non-harmful",
+    "Disease-producing",
+    "Airborne",
+    "Contagious"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-015",
+   "q": "Waterborne diseases spread through:",
+   "options": [
+    "Insect bites",
+    "Contaminated water",
+    "Air",
+    "Direct contact"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-016",
+   "q": "A disease is defined as:",
+   "options": [
+    "A normal body condition",
+    "An abnormal condition affecting the body",
+    "A temporary weakness",
+    "A minor injury"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-017",
+   "q": "Pathology is the study of:",
+   "options": [
+    "Medicines",
+    "Vaccines",
+    "Diseases and their causes",
+    "Microbes only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-018",
+   "q": "Which of the following is NOT a pathogen?",
+   "options": [
+    "Bacteria",
+    "Virus",
+    "Fungi",
+    "Vitamin"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH3-019",
+   "q": "Which of the following is caused by bacteria?",
+   "options": [
+    "Tuberculosis",
+    "Malaria",
+    "Influenza",
+    "HIV"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-020",
+   "q": "Influenza is caused by:",
+   "options": [
+    "Bacteria",
+    "Virus",
+    "Parasite",
+    "Fungus"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-021",
+   "q": "Malaria is caused by:",
+   "options": [
+    "Virus",
+    "Bacteria",
+    "Parasite",
+    "Fungus"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-022",
+   "q": "Athlete’s foot is caused by:",
+   "options": [
+    "Virus",
+    "Parasite",
+    "Fungi",
+    "Bacteria"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-023",
+   "q": "Infectious diseases spread through:",
+   "options": [
+    "Contaminated food",
+    "Water",
+    "Air",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH3-024",
+   "q": "Direct contact transmission includes:",
+   "options": [
+    "Mosquito bite",
+    "Touching infected bodily fluids",
+    "Drinking water",
+    "Eating food"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-025",
+   "q": "Airborne diseases spread through:",
+   "options": [
+    "Insects",
+    "Water",
+    "Inhalation of droplets",
+    "Soil"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-026",
+   "q": "Which disease spreads by mosquitoes?",
+   "options": [
+    "COVID-19",
+    "Malaria",
+    "Tuberculosis",
+    "Influenza"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-027",
+   "q": "Cholera spreads through:",
+   "options": [
+    "Air",
+    "Direct contact",
+    "Contaminated water",
+    "Mosquitoes"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-028",
+   "q": "Malaria is infectious but not:",
+   "options": [
+    "Severe",
+    "Preventable",
+    "Contagious",
+    "Treatable"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-029",
+   "q": "COVID-19 spreads mainly through:",
+   "options": [
+    "Animal bites",
+    "Droplets and surfaces",
+    "Soil",
+    "Milk"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-030",
+   "q": "A persistent cough and weight loss are symptoms of:",
+   "options": [
+    "Malaria",
+    "Tuberculosis",
+    "Hepatitis",
+    "Influenza"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-031",
+   "q": "Hepatitis mainly affects the:",
+   "options": [
+    "Heart",
+    "Liver",
+    "Brain",
+    "Kidney"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-032",
+   "q": "Jaundice is commonly associated with:",
+   "options": [
+    "Hepatitis",
+    "Influenza",
+    "Malaria",
+    "TB"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-033",
+   "q": "Fever and chills are common symptoms of:",
+   "options": [
+    "Malaria",
+    "Rabies",
+    "Anthrax",
+    "Plague"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-034",
+   "q": "Excremental diseases spread through:",
+   "options": [
+    "Air",
+    "Mosquito bites",
+    "Human excreta",
+    "Animals"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-035",
+   "q": "Droplet infections are spread through:",
+   "options": [
+    "Urine",
+    "Faeces",
+    "Coughing and sneezing",
+    "Milk"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-036",
+   "q": "Syphilis and gonorrhoea are:",
+   "options": [
+    "Waterborne diseases",
+    "Contact diseases",
+    "Airborne diseases",
+    "Insect-borne diseases"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-037",
+   "q": "Rabies is an example of:",
+   "options": [
+    "Waterborne disease",
+    "Animal-borne disease",
+    "Droplet infection",
+    "Excremental disease"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-038",
+   "q": "Cholera is classified as:",
+   "options": [
+    "Insect-borne",
+    "Airborne",
+    "Waterborne",
+    "Contact disease"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-039",
+   "q": "People at higher risk include:",
+   "options": [
+    "Vaccinated individuals",
+    "Medical professionals",
+    "Healthy athletes",
+    "Office workers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-040",
+   "q": "Weakened immune systems increase risk of:",
+   "options": [
+    "Injuries",
+    "Infectious diseases",
+    "Fractures",
+    "Allergies"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-041",
+   "q": "Quarantine helps in:",
+   "options": [
+    "Spreading infection",
+    "Controlling outbreaks",
+    "Increasing disease",
+    "Vaccination"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-042",
+   "q": "Vaccination helps to:",
+   "options": [
+    "Spread germs",
+    "Prevent infectious diseases",
+    "Cause infection",
+    "Increase symptoms"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-043",
+   "q": "Smallpox was eradicated through:",
+   "options": [
+    "Quarantine",
+    "Antibiotics",
+    "Vaccination",
+    "Isolation only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-044",
+   "q": "The first vaccine was developed by:",
+   "options": [
+    "Louis Pasteur",
+    "Edward Jenner",
+    "Robert Koch",
+    "Fleming"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-045",
+   "q": "The first vaccine was for:",
+   "options": [
+    "Polio",
+    "Tuberculosis",
+    "Smallpox",
+    "Malaria"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-046",
+   "q": "HIV/AIDS affects:",
+   "options": [
+    "Only children",
+    "Only elderly",
+    "Millions globally",
+    "Only men"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-047",
+   "q": "Pneumonia can be a complication of:",
+   "options": [
+    "Influenza",
+    "Rabies",
+    "Anthrax",
+    "Worms"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-048",
+   "q": "Long COVID is a complication of:",
+   "options": [
+    "Malaria",
+    "TB",
+    "COVID-19",
+    "Hepatitis"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-049",
+   "q": "Severe anaemia can result from:",
+   "options": [
+    "Influenza",
+    "Malaria",
+    "TB",
+    "Rabies"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-050",
+   "q": "Typhus fever spreads through:",
+   "options": [
+    "Excreta contamination",
+    "Air",
+    "Mosquito bite",
+    "Animal bite"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-051",
+   "q": "Meningitis is classified under:",
+   "options": [
+    "Droplet infection",
+    "Waterborne disease",
+    "Insect-borne",
+    "Animal-borne"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-052",
+   "q": "Vector-borne diseases are transmitted by:",
+   "options": [
+    "Water",
+    "Air",
+    "Insects",
+    "Soil"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-053",
+   "q": "Mosquitoes are major carriers of:",
+   "options": [
+    "Malaria",
+    "TB",
+    "Hepatitis",
+    "Syphilis"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-054",
+   "q": "Disposal of waste helps prevent:",
+   "options": [
+    "Waterborne diseases",
+    "Airborne diseases",
+    "Contact diseases",
+    "Genetic diseases"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-055",
+   "q": "Loss of taste and smell is a symptom of:",
+   "options": [
+    "TB",
+    "Malaria",
+    "COVID-19",
+    "Hepatitis"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-056",
+   "q": "Dysentery spreads mainly through:",
+   "options": [
+    "Water contamination",
+    "Air",
+    "Insect bite",
+    "Direct contact"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-057",
+   "q": "A weakened immune system may result from:",
+   "options": [
+    "Exercise",
+    "Cancer treatment",
+    "Vaccination",
+    "Balanced diet"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-058",
+   "q": "Zoonotic diseases are transmitted from:",
+   "options": [
+    "Air",
+    "Water",
+    "Animals",
+    "Soil"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-059",
+   "q": "Parasites multiply in the:",
+   "options": [
+    "Soil",
+    "Blood of host",
+    "Air",
+    "Water"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-060",
+   "q": "Influenza causes:",
+   "options": [
+    "Liver damage",
+    "Fever and body aches",
+    "Severe anaemia",
+    "Skin infection"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-061",
+   "q": "Infectious diseases disrupt:",
+   "options": [
+    "Normal bodily functions",
+    "Weather patterns",
+    "Soil quality",
+    "Gravity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-062",
+   "q": "Hands should be washed:",
+   "options": [
+    "Once daily",
+    "Before meals and after restroom use",
+    "Only after gardening",
+    "Only before sleep"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-063",
+   "q": "Meat should be frozen at:",
+   "options": [
+    "0°C",
+    "–10°C",
+    "–18°C",
+    "–5°C"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-064",
+   "q": "Raw seafood should be:",
+   "options": [
+    "Encouraged",
+    "Avoided",
+    "Frozen only",
+    "Boiled lightly"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-065",
+   "q": "Untreated water may cause:",
+   "options": [
+    "Nutritional deficiency",
+    "Infectious diseases",
+    "Fractures",
+    "Allergies"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-066",
+   "q": "Unpasteurised milk consumption is:",
+   "options": [
+    "Recommended",
+    "Safe",
+    "Not recommended",
+    "Nutritious only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-067",
+   "q": "Covering nose while sneezing prevents:",
+   "options": [
+    "Insect bites",
+    "Droplet infection",
+    "Water contamination",
+    "Food spoilage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-068",
+   "q": "Frequently touched surfaces must be:",
+   "options": [
+    "Ignored",
+    "Painted",
+    "Disinfected",
+    "Replaced"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-069",
+   "q": "Mosquito spreads:",
+   "options": [
+    "Cholera",
+    "Malaria",
+    "Typhoid",
+    "TB"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-070",
+   "q": "Sand fly spreads:",
+   "options": [
+    "Dengue",
+    "Kala Azar",
+    "Typhoid",
+    "TB"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-071",
+   "q": "Lice transmit:",
+   "options": [
+    "Cholera",
+    "Typhus",
+    "Malaria",
+    "Hepatitis"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-072",
+   "q": "Quarantine applies to:",
+   "options": [
+    "Infected persons only",
+    "Exposed but asymptomatic persons",
+    "Healthy individuals",
+    "Animals"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-073",
+   "q": "Isolation separates:",
+   "options": [
+    "Exposed persons",
+    "Infected persons",
+    "Doctors",
+    "Visitors"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-074",
+   "q": "Boiling milk prevents:",
+   "options": [
+    "Vector diseases",
+    "Waterborne diseases",
+    "Excremental diseases",
+    "Milk-borne infection"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH3-075",
+   "q": "Masks help prevent:",
+   "options": [
+    "Contact diseases",
+    "Droplet infections",
+    "Food poisoning",
+    "Insect bites"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-076",
+   "q": "Prevent overcrowding to control:",
+   "options": [
+    "Waterborne diseases",
+    "Droplet infections",
+    "Contact diseases",
+    "Insect-borne diseases"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-077",
+   "q": "Early diagnosis helps prevent:",
+   "options": [
+    "Recovery",
+    "Spread of disease",
+    "Nutrition",
+    "Fever"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-078",
+   "q": "Breeding sites of mosquitoes should be:",
+   "options": [
+    "Protected",
+    "Eliminated",
+    "Watered",
+    "Covered lightly"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-079",
+   "q": "Malathion is used for:",
+   "options": [
+    "Drinking",
+    "Food preservation",
+    "Killing larvae",
+    "Vaccination"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-080",
+   "q": "Malathion should be:",
+   "options": [
+    "Tasted",
+    "Touched freely",
+    "Used cautiously",
+    "Drunk diluted"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-081",
+   "q": "One healthy caregiver should:",
+   "options": [
+    "Frequently change",
+    "Care for patient",
+    "Avoid patient",
+    "Share food"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-082",
+   "q": "Patient utensils must be:",
+   "options": [
+    "Shared",
+    "Washed separately",
+    "Discarded",
+    "Ignored"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-083",
+   "q": "Garbage removal helps:",
+   "options": [
+    "Increase insects",
+    "Destroy germs",
+    "Spread infection",
+    "Create moisture"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-084",
+   "q": "Sunlight acts as:",
+   "options": [
+    "Vaccine",
+    "Natural disinfectant",
+    "Antibiotic",
+    "Germ source"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-085",
+   "q": "Autoclaving uses:",
+   "options": [
+    "Cold",
+    "Steam under pressure",
+    "Radiation",
+    "Oil"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-086",
+   "q": "Boiling is an example of:",
+   "options": [
+    "Chemical method",
+    "Physical method",
+    "Natural method",
+    "Biological method"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-087",
+   "q": "Radiation method includes:",
+   "options": [
+    "Heat",
+    "X-rays",
+    "Oil",
+    "Soap"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-088",
+   "q": "Phenol is a:",
+   "options": [
+    "Physical agent",
+    "Chemical disinfectant",
+    "Natural disinfectant",
+    "Radiation method"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-089",
+   "q": "Covered water containers prevent:",
+   "options": [
+    "Nutrient loss",
+    "Contamination",
+    "Taste change",
+    "Cooling"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-090",
+   "q": "Stale food should:",
+   "options": [
+    "Be served",
+    "Be avoided",
+    "Be reheated",
+    "Be frozen"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-091",
+   "q": "Proper disposal of excreta helps prevent:",
+   "options": [
+    "Air pollution",
+    "Waterborne diseases",
+    "Genetic diseases",
+    "Fractures"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-092",
+   "q": "Adequate ventilation helps prevent:",
+   "options": [
+    "Contact diseases",
+    "Droplet infections",
+    "Food poisoning",
+    "Vector diseases"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-093",
+   "q": "Spitting in public places increases the risk of:",
+   "options": [
+    "Waterborne diseases",
+    "Droplet infections",
+    "Genetic disorders",
+    "Nutritional deficiency"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-094",
+   "q": "Use of mosquito nets helps prevent:",
+   "options": [
+    "Cholera",
+    "Malaria",
+    "Hepatitis",
+    "Tuberculosis"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-095",
+   "q": "Filling and draining stagnant water prevents breeding of:",
+   "options": [
+    "Flies",
+    "Mosquitoes",
+    "Lice",
+    "Fleas"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-096",
+   "q": "Relapsing fever can be transmitted by:",
+   "options": [
+    "Mosquito",
+    "Tick",
+    "Fly",
+    "Dog bite"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-097",
+   "q": "Plague is transmitted by:",
+   "options": [
+    "Fleas",
+    "Mosquitoes",
+    "Sand flies",
+    "Lice"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-098",
+   "q": "Control of rodents helps prevent:",
+   "options": [
+    "Dengue",
+    "Plague",
+    "Influenza",
+    "Hepatitis"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-099",
+   "q": "After visiting wooded areas, one should:",
+   "options": [
+    "Wash clothes only",
+    "Check for ticks",
+    "Drink boiled water",
+    "Avoid sunlight"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-100",
+   "q": "When caring for a contagious patient, the caregiver must:",
+   "options": [
+    "Share utensils",
+    "Use masks and gloves",
+    "Avoid handwashing",
+    "Invite visitors"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-101",
+   "q": "Patient clothing should be:",
+   "options": [
+    "Washed with others",
+    "Burned immediately",
+    "Washed separately",
+    "Shared"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-102",
+   "q": "Frequently touched surfaces such as doorknobs should be:",
+   "options": [
+    "Painted",
+    "Disinfected",
+    "Ignored",
+    "Replaced daily"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-103",
+   "q": "Garbage removal helps in:",
+   "options": [
+    "Increasing pests",
+    "Destroying germs",
+    "Spreading disease",
+    "Storing waste"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-104",
+   "q": "Cleaning and covering drains prevents:",
+   "options": [
+    "Rodent breeding",
+    "Vector breeding",
+    "Food spoilage",
+    "Droplet infection"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-105",
+   "q": "Sunlight kills microorganisms because they:",
+   "options": [
+    "Thrive in moisture and darkness",
+    "Need oxygen",
+    "Need heat",
+    "Need cold"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-106",
+   "q": "Steam under pressure is used in:",
+   "options": [
+    "Radiation",
+    "Filtration",
+    "Autoclaving",
+    "Pasteurisation"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-107",
+   "q": "Freezing may:",
+   "options": [
+    "Destroy all bacteria permanently",
+    "Inactivate some bacteria",
+    "Increase bacteria",
+    "Replace sterilisation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-108",
+   "q": "Hydrogen peroxide is an example of:",
+   "options": [
+    "Physical disinfectant",
+    "Chemical disinfectant",
+    "Natural disinfectant",
+    "Radiation method"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-109",
+   "q": "Balanced, hygienically prepared food should be served:",
+   "options": [
+    "Cold",
+    "Stale",
+    "Hot and fresh",
+    "Exposed to flies"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-110",
+   "q": "Food exposed to flies should be:",
+   "options": [
+    "Served immediately",
+    "Reheated and served",
+    "Avoided",
+    "Frozen"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-111",
+   "q": "Limiting visitors during contagious illness helps to:",
+   "options": [
+    "Increase immunity",
+    "Prevent spread of infection",
+    "Improve appetite",
+    "Reduce ventilation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-112",
+   "q": "A vaccine stimulates the production of:",
+   "options": [
+    "Hormones",
+    "Antibodies",
+    "Enzymes",
+    "Toxins"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-113",
+   "q": "Vaccines provide:",
+   "options": [
+    "Infection",
+    "Temporary weakness",
+    "Immunity",
+    "Allergy"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-114",
+   "q": "A vaccine contains:",
+   "options": [
+    "Fully active pathogen",
+    "Harmless form of pathogen",
+    "Toxin only",
+    "Antibiotics"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-115",
+   "q": "The immune system produces _____ after vaccination.",
+   "options": [
+    "Bacteria",
+    "Viruses",
+    "Antibodies",
+    "Parasites"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-116",
+   "q": "MMR protects against:",
+   "options": [
+    "Measles, Malaria, Rabies",
+    "Measles, Mumps, Rubella",
+    "Mumps, Malaria, Rubella",
+    "Measles, Meningitis, Rabies"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-117",
+   "q": "DPT vaccine protects against:",
+   "options": [
+    "Dengue, Polio, Typhoid",
+    "Diphtheria, Pertussis, Tetanus",
+    "Dysentery, Plague, TB",
+    "Diarrhoea, Polio, TB"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-118",
+   "q": "IPV and OPV are vaccines for:",
+   "options": [
+    "Hepatitis",
+    "Rabies",
+    "Polio",
+    "Tetanus"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-119",
+   "q": "HPV vaccine protects against:",
+   "options": [
+    "Hepatitis",
+    "Human Papillomavirus",
+    "HIV",
+    "Malaria"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-120",
+   "q": "Rabipur injection prevents:",
+   "options": [
+    "Rabies",
+    "Typhoid",
+    "Hepatitis",
+    "Polio"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-121",
+   "q": "Injection TAB prevents:",
+   "options": [
+    "Tetanus",
+    "Typhoid",
+    "TB",
+    "Typhus"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-122",
+   "q": "Hepatitis B vaccine prevents:",
+   "options": [
+    "Hepatitis B",
+    "Hepatitis A",
+    "Polio",
+    "Malaria"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-123",
+   "q": "Injection T.T prevents:",
+   "options": [
+    "Typhoid",
+    "Tuberculosis",
+    "Tetanus",
+    "Typhus"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-124",
+   "q": "Oral polio drops are administered:",
+   "options": [
+    "Through injection",
+    "Orally",
+    "Intravenously",
+    "Topically"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-125",
+   "q": "Vaccinations are provided free at:",
+   "options": [
+    "Private clinics only",
+    "Restaurants",
+    "Primary Health Centres",
+    "Schools only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-126",
+   "q": "Infectious diseases are caused by:",
+   "options": [
+    "Hormones",
+    "Bacteria, viruses, fungi, parasites",
+    "Minerals",
+    "Vitamins"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-127",
+   "q": "Diseases spread via:",
+   "options": [
+    "Contact",
+    "Airborne particles",
+    "Vectors",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH3-128",
+   "q": "Vaccines reduce:",
+   "options": [
+    "Infection speed only",
+    "Morbidity and mortality",
+    "Temperature",
+    "Pollution"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-129",
+   "q": "Effective disease control requires:",
+   "options": [
+    "Ignoring symptoms",
+    "Identifying causative organism",
+    "Avoiding diagnosis",
+    "Increasing exposure"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-130",
+   "q": "Legal regulations require:",
+   "options": [
+    "Hiding diseases",
+    "Reporting communicable diseases",
+    "Selling vaccines",
+    "Avoiding hospitals"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-131",
+   "q": "Immunity means:",
+   "options": [
+    "Weakness",
+    "Resistance to disease",
+    "Infection",
+    "Fever"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-132",
+   "q": "Vaccines are part of:",
+   "options": [
+    "Nutrition program",
+    "Government health programs",
+    "Sports programs",
+    "Military program"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-133",
+   "q": "Polio vaccine reduces:",
+   "options": [
+    "Malaria",
+    "Paralysis risk",
+    "TB",
+    "Hepatitis"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-134",
+   "q": "HPV vaccine helps reduce:",
+   "options": [
+    "Malaria",
+    "Viral infections",
+    "HPV-related diseases",
+    "TB"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-135",
+   "q": "The harmless pathogen in vaccines:",
+   "options": [
+    "Causes full disease",
+    "Stimulates immunity",
+    "Kills immune cells",
+    "Causes fever always"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-136",
+   "q": "Vaccination is a:",
+   "options": [
+    "Treatment",
+    "Preventive measure",
+    "Symptom",
+    "Complication"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-137",
+   "q": "Infectious diseases pose a:",
+   "options": [
+    "Minor challenge",
+    "Major global health challenge",
+    "Personal issue only",
+    "Temporary concern"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-138",
+   "q": "Studying infectious diseases is:",
+   "options": [
+    "Only biological",
+    "Only social",
+    "Both biological and social",
+    "Neither"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-139",
+   "q": "Protecting others from exposure is part of:",
+   "options": [
+    "Disease spread",
+    "Disease control",
+    "Food preparation",
+    "Immunity loss"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-140",
+   "q": "Vaccines protect against:",
+   "options": [
+    "Only bacteria",
+    "Only viruses",
+    "One or several diseases",
+    "Injuries"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-141",
+   "q": "Antibodies help:",
+   "options": [
+    "Spread infection",
+    "Fight pathogens",
+    "Increase germs",
+    "Cause fever"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-142",
+   "q": "What is the study of diseases called?",
+   "options": [
+    "Immunology",
+    "Pathology",
+    "Virology",
+    "Bacteriology"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-143",
+   "q": "Which of the following is NOT a type of pathogen?",
+   "options": [
+    "Bacteria",
+    "Viruses",
+    "Minerals",
+    "Fungi"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-144",
+   "q": "How are infectious diseases primarily transmitted?",
+   "options": [
+    "Direct contact",
+    "Airborne spread",
+    "Contaminated food or water",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH3-145",
+   "q": "Which of the following diseases is caused by a virus?",
+   "options": [
+    "Tuberculosis",
+    "Malaria",
+    "Influenza",
+    "Athlete’s foot"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-146",
+   "q": "What is the primary mode of transmission for malaria?",
+   "options": [
+    "Airborne",
+    "Direct contact",
+    "Mosquito bites",
+    "Contaminated Water"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-147",
+   "q": "Which of the following diseases has been eradicated due to vaccinations?",
+   "options": [
+    "HIV/AIDS",
+    "Smallpox",
+    "Tuberculosis",
+    "Malaria"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-148",
+   "q": "What is an excremental disease?",
+   "options": [
+    "A disease spread by air droplets",
+    "A disease spread by contaminated food, water, or human waste",
+    "A disease spread through insect bites",
+    "A disease that spreads via direct skin contact"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-149",
+   "q": "Which of the following is NOT a preventive measure for infectious diseases?",
+   "options": [
+    "Frequent handwashing",
+    "Consuming unpasteurized milk",
+    "Using mosquito repellents",
+    "Getting vaccinated"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-150",
+   "q": "How does quarantine help control infectious diseases?",
+   "options": [
+    "It isolates infected individuals",
+    "It limits movement of those exposed to a disease",
+    "It provides medical treatment",
+    "It strengthens the immune system"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-151",
+   "q": "Which of the following vaccines prevents cervical cancer?",
+   "options": [
+    "DPT",
+    "MMR",
+    "HPV",
+    "Polio"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-152",
+   "q": "Which of the following is an example of a waterborne disease?",
+   "options": [
+    "Tuberculosis",
+    "Cholera",
+    "Influenza",
+    "Syphilis"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH3-153",
+   "q": "What is the main function of a vaccine?",
+   "options": [
+    "To cure a disease",
+    "To kill all bacteria in the body",
+    "To stimulate the immune system to produce antibodies",
+    "To act as a pain reliever"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-154",
+   "q": "What type of pathogen causes athlete’s foot?",
+   "options": [
+    "Bacteria",
+    "Virus",
+    "Fungi",
+    "Parasite"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH3-155",
+   "q": "Which measure is effective in preventing droplet infections?",
+   "options": [
+    "Wearing masks",
+    "Washing fruits and vegetables",
+    "Using mosquito nets",
+    "Avoiding dairy products"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH3-156",
+   "q": "Which of the following statements is True?",
+   "options": [
+    "All infectious diseases are contagious",
+    "Vaccinations can help prevent certain infectious diseases",
+    "Insect-borne diseases are transmitted through direct contact",
+    "Quarantine is only needed for bacterial infections"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

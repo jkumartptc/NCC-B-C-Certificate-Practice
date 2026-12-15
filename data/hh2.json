@@ -1,0 +1,633 @@
+{
+ "code": "HH2",
+ "subject": "Physical & Mental Wellness",
+ "chapter": "HH II Hygiene and Sanitation",
+ "certificate": "Both",
+ "source": "11 Physical and Mental Wellness HH/HH CH 2/",
+ "questions": [
+  {
+   "id": "HH2-001",
+   "q": "Hygiene includes trimming hair and nails. (True) 2. Sanitation has nothing to do with public health. (False) 3. Open defecation can lead to infections. (True) 4. Individual hygiene alone is enough to maintain societal hygiene. (False) 5. Proper sanitation improves quality of life. (True) C. Fill in the Blanks 1. Hygiene practices help prevent the spread of __________. 2. Roundworm infections are caused due to infected __________. 3. Safe drinking water is an essential part of __________. 4. Overcrowded areas without sanitation create __________ conditions. 5. WHO stands for __________. (Answers: diseases, faeces, sanitation, unhygienic, World Health Organization) ✅ PART II – SUBJECTIVE TYPE QUESTIONS Short Answer Questions (2–3 Marks) 1. Define hygiene. 2. What is sanitation? 3. Mention any three practices of personal hygiene. 4. Why is open defecation harmful? 5. What is societal hygiene? 6. How does proper sanitation prevent diseases? 7. Mention two effects of poor sanitation. Medium Answer Questions (5 Marks) 1. Explain the importance of hygiene in daily life. 2. Differentiate between hygiene and sanitation. 3. Discuss the role of community participation in maintaining hygiene. 4. Explain how poor sanitation affects slum dwellers. Long Answer Questions (8–10 Marks) 1. Discuss the importance of hygiene and sanitation for NCC cadets. 2. Explain in detail how hygiene and sanitation prevent the spread of diseases. 3. Describe the impact of overcrowding and lack of sanitation facilities on society. 4. Write a detailed note on societal hygiene and community responsibility. ✅ PART I – OBJECTIVE TYPE QUESTIONS (WITH ANSWERS)",
+   "options": [
+    "Multiple Choice Questions (MCQs) Q1. Hygiene refers to:",
+    "Playing games",
+    "Practices that maintain health and prevent diseases",
+    "Only bathing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-002",
+   "q": "According to WHO, hygiene helps to:",
+   "options": [
+    "Increase wealth",
+    "Prevent the spread of diseases",
+    "Increase population",
+    "Improve fashion"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-003",
+   "q": "Personal hygiene includes:",
+   "options": [
+    "Trimming nails",
+    "Handwashing",
+    "Bathing regularly",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH2-004",
+   "q": "Sanitation mainly deals with:",
+   "options": [
+    "Personal grooming",
+    "Environmental cleanliness and waste management",
+    "Exercise",
+    "Entertainment"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-005",
+   "q": "Poor sanitation can lead to:",
+   "options": [
+    "Good health",
+    "Roundworm infection",
+    "Strong immunity",
+    "Better appetite"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-006",
+   "q": "Open defecation can cause infections like:",
+   "options": [
+    "E. coli",
+    "Malaria",
+    "Diabetes",
+    "Asthma"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH2-007",
+   "q": "Safe drinking water is part of:",
+   "options": [
+    "Hygiene",
+    "Sanitation",
+    "Fashion",
+    "Recreation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-008",
+   "q": "Overcrowded areas with garbage accumulation create:",
+   "options": [
+    "Healthy environments",
+    "Hygienic surroundings",
+    "Unhygienic conditions",
+    "Better living standards"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-009",
+   "q": "Hygiene is important for:",
+   "options": [
+    "Physical health only",
+    "Psychological and social well-being",
+    "Social status",
+    "Entertainment"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-010",
+   "q": "Community participation is necessary for:",
+   "options": [
+    "Maintaining societal hygiene",
+    "Avoiding studies",
+    "Sports competition",
+    "Political activities"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH2-011",
+   "q": "Personal hygiene involves:",
+   "options": [
+    "Keeping only clothes clean",
+    "Keeping body, clothing and surroundings clean",
+    "Only bathing",
+    "Only brushing teeth"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-012",
+   "q": "Brushing teeth should be done at least:",
+   "options": [
+    "Once daily",
+    "Twice daily",
+    "Once weekly",
+    "After every meal only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-013",
+   "q": "Handwashing is especially important:",
+   "options": [
+    "After using the restroom",
+    "Before meals",
+    "After coughing or sneezing",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH2-014",
+   "q": "Nail care helps to:",
+   "options": [
+    "Improve fashion",
+    "Prevent dirt accumulation and infections",
+    "Increase nail length",
+    "Decorate nails"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-015",
+   "q": "Poor oral hygiene may cause:",
+   "options": [
+    "Cavities",
+    "Gum disease",
+    "Bad breath",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH2-016",
+   "q": "Gingivitis is:",
+   "options": [
+    "Tooth decay",
+    "Inflammation of gums",
+    "Viral fever",
+    "Stomach infection"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-017",
+   "q": "Periodontitis affects:",
+   "options": [
+    "Only tongue",
+    "Gums and supporting bone of teeth",
+    "Lips only",
+    "Stomach"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-018",
+   "q": "Food safety primarily involves:",
+   "options": [
+    "Eating fast food",
+    "Proper handling and storage of food",
+    "Cooking once a week",
+    "Avoiding vegetables"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-019",
+   "q": "Cross-contamination can be prevented by:",
+   "options": [
+    "Using same cutting board for all foods",
+    "Mixing raw and cooked food",
+    "Using separate cutting boards",
+    "Avoiding refrigeration"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-020",
+   "q": "Food should be reheated to at least:",
+   "options": [
+    "40°F",
+    "100°F",
+    "165°F (74°C)",
+    "10°C"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-021",
+   "q": "Safe refrigeration temperature is:",
+   "options": [
+    "Above 50°F",
+    "Below 40°F (4°C)",
+    "Room temperature",
+    "100°F"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-022",
+   "q": "Athlete’s foot is a type of:",
+   "options": [
+    "Viral infection",
+    "Fungal infection",
+    "Dental disease",
+    "Respiratory disease"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-023",
+   "q": "UTIs can occur due to:",
+   "options": [
+    "Good hygiene",
+    "Proper cleaning",
+    "Improper hygiene",
+    "Balanced diet"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-024",
+   "q": "Oral thrush is caused by:",
+   "options": [
+    "Bacteria",
+    "Fungal infection",
+    "Virus only",
+    "Pollution"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-025",
+   "q": "Washing fruits and vegetables helps to:",
+   "options": [
+    "Improve taste",
+    "Remove contaminants",
+    "Increase size",
+    "Change colour"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-026",
+   "q": "Consequences of not washing hands regularly 2. Compare personal hygiene in rural vs urban areas 3. Explain chain of disease transmission due to poor hygiene Conclusion and Key Takeaways  Hygiene prevents disease and improves morale  Camp sanitation is collective responsibility  Food safety protects public health  Recce must ensure sanitation standards  Living areas, water points, and cookhouses are priority areas  Good hygiene boosts physical and mental health QUESTION BANK WITH ANSWERS PART III – CAMP SANITATION & HYGIENE ✅ PART I – OBJECTIVE TYPE QUESTIONS (WITH ANSWERS) 🔹 A. Multiple Choice Questions (MCQs) Q1. Recce for selection of camp site is conducted approximately:",
+   "options": [
+    "One week before camp",
+    "One month before camp",
+    "Four months before camp",
+    "One year before camp"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-027",
+   "q": "An ideal camp site should be:",
+   "options": [
+    "Near crowded markets",
+    "Away from populated areas",
+    "Near industrial waste zones",
+    "In flood-prone areas"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-028",
+   "q": "The advance party arrives at the camp site:",
+   "options": [
+    "One day before camp",
+    "Four days before camp",
+    "After camp starts",
+    "Two weeks before camp"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-029",
+   "q": "Food samples in camp must be preserved for:",
+   "options": [
+    "12 hours",
+    "24 hours",
+    "36 hours",
+    "48 hours"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-030",
+   "q": "Soakage pits for cookhouse should be:",
+   "options": [
+    "3 feet deep",
+    "6 feet deep",
+    "2 feet deep",
+    "1 foot deep"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-031",
+   "q": "Camp water must be certified potable by:",
+   "options": [
+    "Camp Commander",
+    "Senior Cadet",
+    "Local Medical Authority",
+    "Cookhouse staff"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-032",
+   "q": "Deep Trench Latrines (DTLs) are at least:",
+   "options": [
+    "2 feet deep",
+    "4 feet deep",
+    "8 feet deep",
+    "10 feet deep"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-033",
+   "q": "Shallow trench latrines are suitable for camps lasting:",
+   "options": [
+    "More than one month",
+    "Less than one week",
+    "Permanent camps",
+    "One year"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-034",
+   "q": "Funnel type urinals are constructed over:",
+   "options": [
+    "Water tank",
+    "Soakage pit",
+    "Open drain",
+    "Sand pit"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-035",
+   "q": "Latrines in camps are smoked:",
+   "options": [
+    "Weekly",
+    "Monthly",
+    "Every morning",
+    "Only once"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-036",
+   "q": "Excessive use of oil, salt and sugar in camp food should be:",
+   "options": [
+    "Encouraged",
+    "Increased",
+    "Avoided",
+    "Ignored"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-037",
+   "q": "Proper camp hygiene helps to maintain:",
+   "options": [
+    "Disease spread",
+    "Low morale",
+    "Discipline and efficiency",
+    "Food wastage"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-038",
+   "q": "What is the primary purpose of personal hygiene?",
+   "options": [
+    "To look attractive",
+    "To prevent diseases and infections",
+    "To follow societal norms",
+    "To reduce the need for medical check-ups"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-039",
+   "q": "Which of the following is NOT a key aspect of oral hygiene?",
+   "options": [
+    "Brushing twice daily",
+    "Flossing regularly",
+    "Using a tongue scraper",
+    "Drinking sugary beverages frequently"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH2-040",
+   "q": "Which of these diseases is caused by poor sanitation?",
+   "options": [
+    "Diabetes",
+    "Tuberculosis",
+    "Typhoid",
+    "Hypertension"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-041",
+   "q": "Which practice prevents foodborne diseases?",
+   "options": [
+    "Eating expired food",
+    "Washing hands before handling food",
+    "Cooking food at a low temperature",
+    "Mixing raw and cooked food"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-042",
+   "q": "Which organization defines hygiene as “conditions and practices that help maintain health and prevent the spread of diseases”?",
+   "options": [
+    "UNICEF",
+    "WHO",
+    "FDA",
+    "FAO"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-043",
+   "q": "What is the first step in maintaining proper hand hygiene?",
+   "options": [
+    "Drying hands with a towel",
+    "Using hand sanitizer",
+    "Washing hands with soap and water",
+    "Rinsing hands with plain water"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-044",
+   "q": "Which of the following is a direct benefit of oral hygiene?",
+   "options": [
+    "Reducing body odour",
+    "Preventing tooth decay and gum disease",
+    "Preventing acne",
+    "Improving digestion"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-045",
+   "q": "What is a major cause of foodborne diseases?",
+   "options": [
+    "Proper food storage",
+    "Washing hands before eating",
+    "Cross-contamination of food",
+    "Cooking food thoroughly"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-046",
+   "q": "Which of the following is NOT a proper waste disposal practice in camp sanitation?",
+   "options": [
+    "Using covered bins for waste",
+    "Burning plastic waste in open areas",
+    "Proper sewage treatment",
+    "Disposing of food waste systematically"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-047",
+   "q": "What is the purpose of conducting a recce for selecting a camp site?",
+   "options": [
+    "To ensure accessibility, sanitation, and safety",
+    "To provide a place for entertainment",
+    "To avoid interactions with locals",
+    "To establish trade with nearby areas"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH2-048",
+   "q": "What is the recommended method to clean drinking water in a camp?",
+   "options": [
+    "Storing it in an open container",
+    "Boiling or treating with chlorine",
+    "Keeping it near waste disposal sites",
+    "Using only river water"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-049",
+   "q": "What is a critical practice to ensure good camp hygiene?",
+   "options": [
+    "Cooking food only once a day",
+    "Not cleaning the cookhouse regularly",
+    "Keeping living spaces dry and ventilated",
+    "Ignoring proper waste disposal"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH2-050",
+   "q": "What should be done after using the toilet to maintain hygiene?",
+   "options": [
+    "Spray perfume",
+    "Wash hands with soap and water",
+    "Avoid drinking water",
+    "Use a cloth to wipe hands"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-051",
+   "q": "Which of the following best describes sanitation?",
+   "options": [
+    "A set of habits for personal grooming",
+    "Ensuring safe disposal of waste and clean surroundings",
+    "Only washing hands regularly",
+    "Brushing teeth twice a day"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH2-052",
+   "q": "Which practice should be avoided to maintain food hygiene?",
+   "options": [
+    "Storing food at safe temperatures",
+    "Using separate cutting boards",
+    "Eating food past its expiration date",
+    "Washing hands before preparing food"
+   ],
+   "answer": "C",
+   "status": "original"
+  }
+ ]
+}

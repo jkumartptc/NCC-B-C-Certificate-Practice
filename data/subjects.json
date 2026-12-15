@@ -320,6 +320,56 @@
      "file": "data/me3.json"
     }
    ]
+  },
+  {
+   "name": "Physical & Mental Wellness",
+   "chapters": [
+    {
+     "code": "HH1",
+     "title": "HH I Physical Fitness: Significance & Role in Daily Life",
+     "file": "data/hh1.json"
+    },
+    {
+     "code": "HH2",
+     "title": "HH II Hygiene and Sanitation",
+     "file": "data/hh2.json"
+    },
+    {
+     "code": "HH3",
+     "title": "HH III Infectious Diseases & Prevention",
+     "file": "data/hh3.json"
+    },
+    {
+     "code": "HH4",
+     "title": "HH IV Essential First Aid & Life-Threatening Emergencies",
+     "file": "data/hh4.json"
+    },
+    {
+     "code": "HH5",
+     "title": "HH V Types and Treatment of Wounds",
+     "file": "data/hh5.json"
+    },
+    {
+     "code": "HH6",
+     "title": "HH VI Mental Wellness",
+     "file": "data/hh6.json"
+    },
+    {
+     "code": "HH7",
+     "title": "HH VII Stress Management",
+     "file": "data/hh7.json"
+    },
+    {
+     "code": "HH8",
+     "title": "HH VIII Diet and Nutrition",
+     "file": "data/hh8.json"
+    },
+    {
+     "code": "HH9",
+     "title": "HH IX Yoga",
+     "file": "data/hh9.json"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,909 @@
+{
+ "code": "HH8",
+ "subject": "Physical & Mental Wellness",
+ "chapter": "HH VIII Diet and Nutrition",
+ "certificate": "Both",
+ "source": "11 Physical and Mental Wellness HH/HH CH 8/",
+ "questions": [
+  {
+   "id": "HH8-001",
+   "q": "Water  3–4 litres daily  Hydration  Temperature regulation  Nutrient transport  Waste removal 6. Significance of Balanced Diet  Prevents diseases  Boosts immunity  Improves mental health  Maintains energy  Supports weight management  Promotes longevity ✅ 30 MCQs WITH ANSWERS (WITH CHOICES) Q1. Nutrition refers to:",
+   "options": [
+    "Eating food",
+    "Absorption and utilization of nutrients",
+    "Cooking methods",
+    "Diet planning"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-002",
+   "q": "Diet means:",
+   "options": [
+    "Only vegetables",
+    "Type and quantity of food consumed daily",
+    "Avoiding food",
+    "Weight loss plan only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-003",
+   "q": "A balanced diet includes:",
+   "options": [
+    "Only carbohydrates",
+    "Only proteins",
+    "All nutrients in right proportions",
+    "Only vitamins"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-004",
+   "q": "The main source of energy is:",
+   "options": [
+    "Protein",
+    "Fat",
+    "Carbohydrates",
+    "Vitamins"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-005",
+   "q": "Glucose is derived from:",
+   "options": [
+    "Proteins",
+    "Carbohydrates",
+    "Minerals",
+    "Fiber"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-006",
+   "q": "Complex carbohydrates provide:",
+   "options": [
+    "Quick energy",
+    "Sustained energy",
+    "No energy",
+    "Only fiber"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-007",
+   "q": "Proteins are known as:",
+   "options": [
+    "Energy boosters",
+    "Building blocks",
+    "Fat regulators",
+    "Minerals"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-008",
+   "q": "Complete proteins are mostly from:",
+   "options": [
+    "Plant sources",
+    "Animal sources",
+    "Fruits",
+    "Grains"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-009",
+   "q": "Unsaturated fats are considered:",
+   "options": [
+    "Harmful",
+    "Healthy",
+    "Artificial",
+    "Toxic"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-010",
+   "q": "Trans fats are:",
+   "options": [
+    "Healthy",
+    "Natural",
+    "Unhealthy",
+    "Essential"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-011",
+   "q": "Vitamin A supports:",
+   "options": [
+    "Bone health",
+    "Vision",
+    "Digestion",
+    "Energy"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-012",
+   "q": "Vitamin C is found in:",
+   "options": [
+    "Red meat",
+    "Citrus fruits",
+    "Butter",
+    "Rice"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-013",
+   "q": "Calcium is essential for:",
+   "options": [
+    "Brain",
+    "Bones",
+    "Skin",
+    "Liver"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-014",
+   "q": "Iron deficiency leads to:",
+   "options": [
+    "Strong bones",
+    "Anemia",
+    "High cholesterol",
+    "Obesity"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-015",
+   "q": "Fiber helps in:",
+   "options": [
+    "Muscle growth",
+    "Digestion",
+    "Vision",
+    "Sleep"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-016",
+   "q": "Water is needed for:",
+   "options": [
+    "Energy only",
+    "Hydration and waste removal",
+    "Muscle growth",
+    "Fat production"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-017",
+   "q": "Daily water requirement is approximately:",
+   "options": [
+    "1 litre",
+    "2 litres",
+    "3–4 litres",
+    "6 litres"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-018",
+   "q": "Balanced diet reduces risk of:",
+   "options": [
+    "Chronic diseases",
+    "Growth",
+    "Immunity",
+    "Energy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-019",
+   "q": "Fats help absorb:",
+   "options": [
+    "Water-soluble vitamins",
+    "Fat-soluble vitamins",
+    "Minerals",
+    "Carbohydrates"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-020",
+   "q": "Vitamin D can be obtained from:",
+   "options": [
+    "Sunlight",
+    "Sugar",
+    "Rice",
+    "Salt"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-021",
+   "q": "Magnesium supports:",
+   "options": [
+    "Nerve and muscle function",
+    "Vision",
+    "Digestion",
+    "Hydration"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-022",
+   "q": "A diet plan may be designed for:",
+   "options": [
+    "Health",
+    "Weight management",
+    "Medical reasons",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH8-023",
+   "q": "Potassium is found in:",
+   "options": [
+    "Bananas",
+    "Butter",
+    "Sugar",
+    "Salt"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-024",
+   "q": "Proteins also:",
+   "options": [
+    "Produce hormones",
+    "Produce glucose",
+    "Produce vitamins",
+    "Produce minerals"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-025",
+   "q": "Saturated fats are found in:",
+   "options": [
+    "Olive oil",
+    "Fatty meat",
+    "Fruits",
+    "Vegetables"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-026",
+   "q": "A balanced diet improves:",
+   "options": [
+    "Mood regulation",
+    "Immunity",
+    "Energy levels",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH8-027",
+   "q": "Carbohydrates spare proteins from:",
+   "options": [
+    "Growth",
+    "Repair",
+    "Being used for energy",
+    "Immunity"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-028",
+   "q": "Fiber lowers:",
+   "options": [
+    "Blood pressure",
+    "Cholesterol",
+    "Vision",
+    "Weight instantly"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-029",
+   "q": "Nutrition helps in:",
+   "options": [
+    "Disease prevention",
+    "Cell repair",
+    "Energy production",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH8-030",
+   "q": "Longevity is promoted by:",
+   "options": [
+    "Junk food",
+    "Balanced diet",
+    "Sugar",
+    "Processed food"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-031",
+   "q": "Meaning of Dietary Guidelines  Designed to promote overall health.  Prevent chronic diseases.  Maintain healthy weight.  Guide types and amounts of food to eat. 2. Core Dietary Guidelines",
+   "options": [
+    "Eat a Variety of Foods  Include all food groups.  Ensure nutrient diversity.",
+    "Hydrate Adequately  Drink sufficient water.  Include electrolyte-rich foods (bananas, dates, coconut water).",
+    "Limit Processed and Junk Foods  Avoid high sugar, salt, unhealthy fats. 3. Meal Frequency & Timings  Space meals properly.  Balanced breakfast (complex carbs + lean protein + healthy fats).  Post-workout meal within 30–60 minutes. 4. Practical Tips for Balanced Diet  Portion control.  Focus on whole foods.  Eat regular meals.  Read food labels.  Plan meals weekly.  Cook at home.  Limit processed foods. 5. Foods to Focus On  Whole grains  Lean proteins  Fruits & vegetables (5 servings daily)  Low-fat dairy  Healthy fats 6. Foods to Limit  Sugary drinks  Fast food  Saturated & trans fats 7. Food Label Components  Serving size  Calories  Nutrients (fats, carbs, proteins)  % Daily Value (%DV)  Ingredients list 8. Meal Planning  Weekly planning.  Reduces stress and waste.  Supports fitness goals.  Saves money. 9. NCC Camp Nutritional Guidelines  2,800–3,500 calories/day  Carbs: 50–60%  Protein: 15–20%  Fats: 20–30%  Water: 3–4 litres minimum 10. Healthy Cooking Methods  Use healthy oils.  Grill, steam, bake.  Avoid deep frying.  Use herbs instead of salt. ✅ 30 MCQs WITH ANSWERS (WITH CHOICES) Q1. Dietary guidelines aim to:",
+    "Promote disease"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-032",
+   "q": "A balanced meal must include:",
+   "options": [
+    "Only carbohydrates",
+    "All food groups",
+    "Only proteins",
+    "Only fats"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-033",
+   "q": "Electrolyte-rich foods include:",
+   "options": [
+    "Chips",
+    "Bananas",
+    "Soda",
+    "Candy"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-034",
+   "q": "Processed foods are usually high in:",
+   "options": [
+    "Fiber",
+    "Vitamins",
+    "Sugar and unhealthy fats",
+    "Water"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-035",
+   "q": "Balanced breakfast should include:",
+   "options": [
+    "Only sugar",
+    "Complex carbs, lean protein & healthy fats",
+    "Only fats",
+    "Only protein"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-036",
+   "q": "Post-workout meal should be consumed within:",
+   "options": [
+    "5 minutes",
+    "30–60 minutes",
+    "2 hours",
+    "5 hours"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-037",
+   "q": "Portion control helps prevent:",
+   "options": [
+    "Energy",
+    "Overeating",
+    "Hydration",
+    "Immunity"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-038",
+   "q": "Whole foods are:",
+   "options": [
+    "Highly processed",
+    "More nutritious",
+    "Artificial",
+    "Sugary"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-039",
+   "q": "Fruits and vegetables recommendation is:",
+   "options": [
+    "1 serving",
+    "2 servings",
+    "5 servings",
+    "10 servings"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-040",
+   "q": "Sugary drinks should be:",
+   "options": [
+    "Increased",
+    "Limited",
+    "Consumed daily",
+    "Used for hydration"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-041",
+   "q": "Food labels help consumers:",
+   "options": [
+    "Guess nutrients",
+    "Make informed choices",
+    "Avoid water",
+    "Increase sugar"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-042",
+   "q": "%DV indicates:",
+   "options": [
+    "Taste level",
+    "Nutrient contribution to daily intake",
+    "Price",
+    "Color"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-043",
+   "q": "20% DV means:",
+   "options": [
+    "Low nutrient",
+    "Moderate nutrient",
+    "High nutrient",
+    "No nutrient"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-044",
+   "q": "Ingredients are listed in order of:",
+   "options": [
+    "Taste",
+    "Weight",
+    "Color",
+    "Calories"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-045",
+   "q": "NCC camp calories recommended:",
+   "options": [
+    "1500",
+    "2000",
+    "2800–3500",
+    "4000"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-046",
+   "q": "Carbohydrates during camp should be:",
+   "options": [
+    "10%",
+    "20%",
+    "50–60%",
+    "80%"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-047",
+   "q": "Protein requirement in camp is:",
+   "options": [
+    "5%",
+    "15–20%",
+    "40%",
+    "60%"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-048",
+   "q": "Hydration requirement is:",
+   "options": [
+    "1 litre",
+    "2 litres",
+    "3–4 litres",
+    "6 litres"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-049",
+   "q": "Healthy oils include:",
+   "options": [
+    "Butter",
+    "Lard",
+    "Olive oil",
+    "Margarine"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-050",
+   "q": "Deep frying should be:",
+   "options": [
+    "Preferred",
+    "Avoided",
+    "Increased",
+    "Encouraged"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-051",
+   "q": "Herbs and spices help:",
+   "options": [
+    "Increase salt intake",
+    "Enhance flavor naturally",
+    "Add sugar",
+    "Increase calories"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-052",
+   "q": "Meal planning reduces:",
+   "options": [
+    "Stress",
+    "Nutrients",
+    "Immunity",
+    "Energy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-053",
+   "q": "Balanced diet prevents:",
+   "options": [
+    "Chronic diseases",
+    "Growth",
+    "Immunity",
+    "Performance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-054",
+   "q": "Reading labels helps control:",
+   "options": [
+    "Nutrition intake",
+    "Taste",
+    "Packaging",
+    "Color"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-055",
+   "q": "Fiber should be:",
+   "options": [
+    "Avoided",
+    "Included",
+    "Reduced",
+    "Ignored"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-056",
+   "q": "Fast foods are usually high in:",
+   "options": [
+    "Fiber",
+    "Salt and unhealthy fats",
+    "Water",
+    "Vitamins"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-057",
+   "q": "Planning meals helps meet:",
+   "options": [
+    "Nutritional goals",
+    "Fashion trends",
+    "Marketing needs",
+    "Media demands"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-058",
+   "q": "Low-fat dairy includes:",
+   "options": [
+    "Butter",
+    "Cream",
+    "Milk and yogurt",
+    "Lard"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-059",
+   "q": "Cooking at home allows:",
+   "options": [
+    "Less control",
+    "Control over ingredients",
+    "More salt",
+    "More junk"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-060",
+   "q": "Balanced diet improves:",
+   "options": [
+    "Physical and mental health",
+    "Only weight",
+    "Only sleep",
+    "Only immunity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-061",
+   "q": "What is the primary source of energy for the body?",
+   "options": [
+    "Carbohydrates",
+    "Proteins",
+    "Fats",
+    "Fiber"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-062",
+   "q": "Which nutrient is essential for building and repairing muscles, bones, and tissues?",
+   "options": [
+    "Carbohydrates",
+    "Proteins",
+    "Fats",
+    "Vitamins"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-063",
+   "q": "What is the recommended daily intake of water?",
+   "options": [
+    "3-4 Litres",
+    "5-6 Litres",
+    "1-2 Litres",
+    "4-5 Litres glasses"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-064",
+   "q": "What is the recommended percentage of protein for a balanced diet?",
+   "options": [
+    "55—65%",
+    "15-20%",
+    "135%",
+    "None of the above"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-065",
+   "q": "What is the function of fiber in the body?",
+   "options": [
+    "Helps with digestion.",
+    "Regulates blood sugar levels.",
+    "Supports heart health.",
+    "All of the above."
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH8-066",
+   "q": "What does fat include?",
+   "options": [
+    "Saturated Fat",
+    "Trans Fat",
+    "Sugar",
+    "(a) and (b) above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH8-067",
+   "q": "Benefits of a balanced diet include:",
+   "options": [
+    "Improved immune function",
+    "Lethargy",
+    "Acidity",
+    "All of the above."
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "HH8-068",
+   "q": "Micronutrients include:",
+   "options": [
+    "Carbohydrates",
+    "Vitamins and Minerals",
+    "Proteins",
+    "Fats"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-069",
+   "q": "Vitamin important for vision is:",
+   "options": [
+    "Vitamin D",
+    "Vitamin B",
+    "Vitamin A",
+    "All of the above."
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-070",
+   "q": "Which food items should be limited in consumption?",
+   "options": [
+    "Sugary drinks",
+    "Fast food and processed snacks",
+    "Saturated and trans fats",
+    "All of the above."
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH8-071",
+   "q": "The food component which is the building block for our body is:",
+   "options": [
+    "Vitamins",
+    "Fats",
+    "Proteins",
+    "All of the above."
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-072",
+   "q": "Micronutrients are nutrients that are required to:",
+   "options": [
+    "Provide energy, growth and maintenance of the body.",
+    "Regulate various bodily functions, such as immune function, nerve function and bone health.",
+    "None of the above.",
+    "All of the above."
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "HH8-073",
+   "q": "Food label includes the following:",
+   "options": [
+    "Ingredients List",
+    "Percent Daily Values (%DV)",
+    "Nutrients (Fats, Carbohydrates, Proteins, etc.)",
+    "All of the above."
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "HH8-074",
+   "q": "Function of minerals is to:",
+   "options": [
+    "Regulate body processes, protect against disease.",
+    "Provide energy, store vitamins, and protect organs.",
+    "Build bones, teeth, and support metabolism..",
+    "All of the above."
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "HH8-075",
+   "q": "Sources of Proteins are:",
+   "options": [
+    "Fish",
+    "Eggs",
+    "Beans",
+    "All of the above."
+   ],
+   "answer": "D",
+   "status": "original"
+  }
+ ]
+}
