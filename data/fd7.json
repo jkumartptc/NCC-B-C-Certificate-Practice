@@ -1,0 +1,597 @@
+{
+ "code": "FD7",
+ "subject": "Foot Drill",
+ "chapter": "FD VII",
+ "certificate": "Both",
+ "source": "12 Foot Drill/FD VII.pdf",
+ "questions": [
+  {
+   "id": "FD7-001",
+   "q": "What is a salute primarily considered?",
+   "options": [
+    "A command",
+    "A punishment",
+    "A courteous exchange of greetings",
+    "A drill mistake"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-002",
+   "q": "Salute indicates:",
+   "options": [
+    "Fear",
+    "Discipline only",
+    "Mutual trust and respect",
+    "Authority"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-003",
+   "q": "Salute is rendered to:",
+   "options": [
+    "Only officers",
+    "Only civilians",
+    "National Flag and seniors",
+    "Only cadets"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-004",
+   "q": "While marching, who gives salute at the reviewing dais?",
+   "options": [
+    "Rear cadet",
+    "Squad commander",
+    "Any cadet",
+    "Instructor"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-005",
+   "q": "Salute is reciprocated up to:",
+   "options": [
+    "Company level",
+    "Battalion level",
+    "Brigade level",
+    "Head of State"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FD7-006",
+   "q": "Saluting is a military:",
+   "options": [
+    "Tradition",
+    "Rule",
+    "Custom",
+    "Order"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-007",
+   "q": "Salute is given to acknowledge:",
+   "options": [
+    "Orders",
+    "Presence of seniors",
+    "Punishment",
+    "Mistakes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-008",
+   "q": "Salute is also rendered as respect to:",
+   "options": [
+    "Uniform",
+    "Weapon",
+    "National Flag",
+    "Drill square"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-009",
+   "q": "Saluting shows:",
+   "options": [
+    "Fear",
+    "Obedience only",
+    "Respect",
+    "Anger"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-010",
+   "q": "Salute is given to:",
+   "options": [
+    "Juniors",
+    "Peers",
+    "Superiors/dignitaries",
+    "Civilians only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-011",
+   "q": "The command for Samne Salute begins with:",
+   "options": [
+    "Savdhan",
+    "Vishram",
+    "Ginti se Salute Karna",
+    "Tej Chal"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-012",
+   "q": "“Ek” command position is similar to:",
+   "options": [
+    "Vishram",
+    "Savdhan",
+    "Tej Chal",
+    "Dahine Mud"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-013",
+   "q": "On “Squad Do”, cadet performs:",
+   "options": [
+    "Piche Mud",
+    "Samne Salute once",
+    "Dahine Salute",
+    "Bayen Salute"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-014",
+   "q": "On “Squad Teen”, cadet:",
+   "options": [
+    "Turns left",
+    "Turns right",
+    "Repeats Samne Salute",
+    "Starts marching"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-015",
+   "q": "On “Squad Char”, cadet performs:",
+   "options": [
+    "Dahine Mud",
+    "Bayen Mud",
+    "Piche Mud",
+    "Savdhan"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-016",
+   "q": "Direction changes by how many degrees in Piche Mud?",
+   "options": [
+    "90°",
+    "45°",
+    "180°",
+    "270°"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-017",
+   "q": "On “Squad Panch”, cadet:",
+   "options": [
+    "Stops",
+    "Turns",
+    "Starts Tej Chal",
+    "Salutes"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-018",
+   "q": "On “Squad Panch”, cadet shouts:",
+   "options": [
+    "Tham",
+    "Ek",
+    "Badho",
+    "Down"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-019",
+   "q": "Samne Salute is done:",
+   "options": [
+    "While standing",
+    "While sitting",
+    "During Tej Chal",
+    "During Vishram"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-020",
+   "q": "Position after salute resembles:",
+   "options": [
+    "Vishram",
+    "Savdhan",
+    "Tej Chal",
+    "Parade rest"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-021",
+   "q": "Dahine Salute is given when officer is on:",
+   "options": [
+    "Left",
+    "Front",
+    "Right",
+    "Behind"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-022",
+   "q": "Command is given when:",
+   "options": [
+    "Left foot forward",
+    "Right foot forward",
+    "Feet together",
+    "Standing still"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-023",
+   "q": "Head is turned towards:",
+   "options": [
+    "Front",
+    "Right",
+    "Left",
+    "Down"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-024",
+   "q": "On “Ek”, cadet shouts:",
+   "options": [
+    "Do",
+    "Teen",
+    "Khali Ek",
+    "Badho"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-025",
+   "q": "Weight is mainly on:",
+   "options": [
+    "Left foot",
+    "Right foot",
+    "Both equally",
+    "Heel"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-026",
+   "q": "During Dahine Salute, eyes look:",
+   "options": [
+    "Front",
+    "Down",
+    "Right",
+    "Left"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-027",
+   "q": "On “Squad Do”, cadet counts up to:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-028",
+   "q": "Steps covered during “Squad Do”:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-029",
+   "q": "On “Squad Teen”, cadet:",
+   "options": [
+    "Turns back",
+    "Drops salute",
+    "Stops",
+    "Turns right"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-030",
+   "q": "While dropping salute, cadet shouts:",
+   "options": [
+    "Ek",
+    "Do",
+    "Down",
+    "Badho"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-031",
+   "q": "Right foot should be how far ahead?",
+   "options": [
+    "15 inches",
+    "20 inches",
+    "30 inches",
+    "40 inches"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-032",
+   "q": "Toe position while dropping salute:",
+   "options": [
+    "Down",
+    "Flat",
+    "Up",
+    "Bent"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-033",
+   "q": "On “Squad Char”, cadet:",
+   "options": [
+    "Stops",
+    "Turns",
+    "Starts Tej Chal",
+    "Salutes again"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-034",
+   "q": "Tej Chal resumes from:",
+   "options": [
+    "Right foot",
+    "Left foot",
+    "Both feet",
+    "Heel"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-035",
+   "q": "While resuming, cadet shouts:",
+   "options": [
+    "Down",
+    "Ek",
+    "Badho",
+    "Do"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-036",
+   "q": "Bayen Salute is given when officer is on:",
+   "options": [
+    "Right",
+    "Left",
+    "Front",
+    "Rear"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-037",
+   "q": "Head is turned towards:",
+   "options": [
+    "Front",
+    "Right",
+    "Left",
+    "Down"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-038",
+   "q": "Weight during initial Bayen Salute is on:",
+   "options": [
+    "Left foot",
+    "Right foot",
+    "Both",
+    "Toe"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD7-039",
+   "q": "Eyes direction during Bayen Salute:",
+   "options": [
+    "Front",
+    "Left",
+    "Right",
+    "Down"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-040",
+   "q": "On “Squad Do”, cadet:",
+   "options": [
+    "Stops immediately",
+    "Continues marching",
+    "Turns",
+    "Salutes again"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-041",
+   "q": "Number of steps covered:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-042",
+   "q": "On “Squad Teen”, cadet:",
+   "options": [
+    "Looks left",
+    "Looks right",
+    "Looks straight",
+    "Looks down"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-043",
+   "q": "On “Squad Teen”, cadet drops:",
+   "options": [
+    "Weapon",
+    "Foot",
+    "Salute",
+    "Command"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-044",
+   "q": "Foot movement during Squad Teen:",
+   "options": [
+    "Left forward",
+    "Right forward",
+    "Both",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-045",
+   "q": "Salute during march is given at:",
+   "options": [
+    "Parade ground only",
+    "Reviewing dais",
+    "Barracks",
+    "Mess"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-046",
+   "q": "Salute reflects:",
+   "options": [
+    "Authority",
+    "Fear",
+    "Respect",
+    "Punishment"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-047",
+   "q": "Saluting is mandatory in:",
+   "options": [
+    "Civil life",
+    "Military discipline",
+    "Sports",
+    "Academics"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD7-048",
+   "q": "Salute is done smartly to show:",
+   "options": [
+    "Style",
+    "Confidence",
+    "Respect",
+    "Strength"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD7-049",
+   "q": "Salute between ranks signifies:",
+   "options": [
+    "Obedience",
+    "Friendship",
+    "Mutual respect",
+    "Rivalry"
+   ],
+   "answer": "C",
+   "status": "original"
+  }
+ ]
+}

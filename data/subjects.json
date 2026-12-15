@@ -370,6 +370,131 @@
      "file": "data/hh9.json"
     }
    ]
+  },
+  {
+   "name": "Foot Drill",
+   "chapters": [
+    {
+     "code": "FD1",
+     "title": "FD I",
+     "file": "data/fd1.json"
+    },
+    {
+     "code": "FD2",
+     "title": "FD II",
+     "file": "data/fd2.json"
+    },
+    {
+     "code": "FD3",
+     "title": "FD III",
+     "file": "data/fd3.json"
+    },
+    {
+     "code": "FD4",
+     "title": "FD IV",
+     "file": "data/fd4.json"
+    },
+    {
+     "code": "FD5",
+     "title": "FD V",
+     "file": "data/fd5.json"
+    },
+    {
+     "code": "FD6",
+     "title": "FD VI",
+     "file": "data/fd6.json"
+    },
+    {
+     "code": "FD7",
+     "title": "FD VII",
+     "file": "data/fd7.json"
+    },
+    {
+     "code": "FD8",
+     "title": "FD VIII",
+     "file": "data/fd8.json"
+    },
+    {
+     "code": "FD9",
+     "title": "FD IX",
+     "file": "data/fd9.json"
+    },
+    {
+     "code": "FD10",
+     "title": "FD X",
+     "file": "data/fd10.json"
+    }
+   ]
+  },
+  {
+   "name": "Weapon Training",
+   "chapters": [
+    {
+     "code": "WT1",
+     "title": "WT I Introduction of .22 Rifle",
+     "file": "data/wt1.json"
+    },
+    {
+     "code": "WT2",
+     "title": "WT II Handling of .22 Rifle",
+     "file": "data/wt2.json"
+    },
+    {
+     "code": "WT3",
+     "title": "WT III Firing Operation of Rifle",
+     "file": "data/wt3.json"
+    },
+    {
+     "code": "WT4",
+     "title": "WT IV Theory of Grouping & Shot Group Analysis",
+     "file": "data/wt4.json"
+    },
+    {
+     "code": "WT5",
+     "title": "WT V Range Procedure & Security of Range",
+     "file": "data/wt5.json"
+    },
+    {
+     "code": "WT6",
+     "title": "WT VI Short Range Firing",
+     "file": "data/wt6.json"
+    }
+   ]
+  },
+  {
+   "name": "Obstacle Training",
+   "chapters": [
+    {
+     "code": "OT1",
+     "title": "OT I Introduction to Obstacle Training",
+     "file": "data/ot1.json"
+    }
+   ]
+  },
+  {
+   "name": "Drone",
+   "chapters": [
+    {
+     "code": "DR1",
+     "title": "Drone I–II Fundamentals & Principles of Flight",
+     "file": "data/dr1.json"
+    },
+    {
+     "code": "DR3",
+     "title": "Drone III Application of Drones",
+     "file": "data/dr3.json"
+    },
+    {
+     "code": "DR4",
+     "title": "Drone IV Drone Operations",
+     "file": "data/dr4.json"
+    },
+    {
+     "code": "DR5",
+     "title": "Drone MCQ (Revision)",
+     "file": "data/dr5.json"
+    }
+   ]
   }
  ]
 }

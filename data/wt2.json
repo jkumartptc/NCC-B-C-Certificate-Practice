@@ -1,0 +1,393 @@
+{
+ "code": "WT2",
+ "subject": "Weapon Training",
+ "chapter": "WT II Handling of .22 Rifle",
+ "certificate": "Both",
+ "source": "13 Weapon Training WT/WT II Handling of Point 22 Rifle.pdf",
+ "questions": [
+  {
+   "id": "WT2-001",
+   "q": "The primary objective of weapon safety training in NCC is to:",
+   "options": [
+    "Increase firing speed",
+    "Ensure safe and responsible handling",
+    "Improve physical fitness",
+    "Reduce weapon weight"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT2-002",
+   "q": "A cadet should always treat a rifle as:",
+   "options": [
+    "Unloaded",
+    "Safe if the safety catch is on",
+    "Loaded unless confirmed otherwise by authorized procedures",
+    "Harmless during training"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "WT2-003",
+   "q": "Before participating in firing practice, an NCC cadet should:",
+   "options": [
+    "Ignore instructions",
+    "Follow the Range Officer's directions",
+    "Handle the rifle freely",
+    "Load ammunition independently"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT2-004",
+   "q": "Which organization uses the .22 rifle for basic marksmanship training?",
+   "options": [
+    "NCC",
+    "Railways",
+    "Postal Department",
+    "Election Commission"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-005",
+   "q": "The .22 rifle is mainly used in NCC because it:",
+   "options": [
+    "Is suitable for basic training",
+    "Is the heaviest rifle",
+    "Is fully automatic",
+    "Is used only in combat"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-006",
+   "q": "Good discipline during weapon training helps:",
+   "options": [
+    "Improve safety",
+    "Create confusion",
+    "Delay training",
+    "Waste ammunition"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-007",
+   "q": "Unauthorized handling of any firearm is:",
+   "options": [
+    "Encouraged",
+    "Allowed after class",
+    "Prohibited",
+    "Optional"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "WT2-008",
+   "q": "During NCC weapon training, instructions are given by:",
+   "options": [
+    "Friends",
+    "Senior cadets only",
+    "Authorized instructors",
+    "Visitors"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "WT2-009",
+   "q": "The main purpose of range safety rules is to:",
+   "options": [
+    "Reduce training time",
+    "Prevent accidents",
+    "Increase noise",
+    "Improve attendance"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT2-010",
+   "q": "Cadets should remain attentive throughout weapon training because:",
+   "options": [
+    "Safety depends on discipline",
+    "It is optional",
+    "It is only for attendance",
+    "It shortens the class"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-011",
+   "q": "The .22 rifle used in NCC is mainly intended for:",
+   "options": [
+    "Basic marksmanship training",
+    "Heavy artillery practice",
+    "Tank operations",
+    "Naval navigation"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-012",
+   "q": "Which quality is most important during weapon training?",
+   "options": [
+    "Discipline",
+    "Carelessness",
+    "Hurry",
+    "Overconfidence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-013",
+   "q": "Safety rules should be followed:",
+   "options": [
+    "Only during examinations",
+    "Only during competitions",
+    "At all times",
+    "Only when instructed"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "WT2-014",
+   "q": "The Range Officer is responsible for:",
+   "options": [
+    "Conducting activities safely",
+    "Selling equipment",
+    "Organizing sports events",
+    "Issuing certificates only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-015",
+   "q": "A responsible NCC cadet should:",
+   "options": [
+    "Follow all safety instructions",
+    "Ignore commands",
+    "Distract others",
+    "Break discipline"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-016",
+   "q": "Weapon training in NCC develops:",
+   "options": [
+    "Discipline and responsibility",
+    "Carelessness",
+    "Laziness",
+    "Fearlessness without rules"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-017",
+   "q": "The first priority during any weapon training session is:",
+   "options": [
+    "Safety",
+    "Speed",
+    "Competition",
+    "Scoring"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-018",
+   "q": "Cadets should report any unsafe condition to:",
+   "options": [
+    "The authorized instructor",
+    "Nobody",
+    "Friends only",
+    "Spectators"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-019",
+   "q": "Following range commands helps:",
+   "options": [
+    "Maintain safety and order",
+    "Create confusion",
+    "Delay training",
+    "Reduce discipline"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-020",
+   "q": "The motto of safe weapon training is best summarized as:",
+   "options": [
+    "Safety first",
+    "Speed first",
+    "Competition first",
+    "Silence first"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT2-021",
+   "q": "Trigger control should be done without disturbing the ________.",
+   "options": [
+    "Position",
+    "Uniform",
+    "Aim",
+    "Safety catch"
+   ],
+   "answer": "C",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-022",
+   "q": "Accurate shooting mainly depends upon ________.",
+   "options": [
+    "Concentration",
+    "Noise",
+    "Speed",
+    "Luck"
+   ],
+   "answer": "A",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-023",
+   "q": "The order given after firing to unload the weapon is ________.",
+   "options": [
+    "Bhar",
+    "Fire",
+    "Khali Kar",
+    "Stop"
+   ],
+   "answer": "C",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-024",
+   "q": "The number on the bolt should ________ with the Rifle number.",
+   "options": [
+    "Differ",
+    "Match",
+    "Be hidden",
+    "Be removed"
+   ],
+   "answer": "B",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-025",
+   "q": "Before firing, the barrel should be cleaned to make it ________.",
+   "options": [
+    "Wet",
+    "Rusty",
+    "Oil free",
+    "Painted"
+   ],
+   "answer": "C",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-026",
+   "q": "After firing, the barrel should be cleaned to remove ________.",
+   "options": [
+    "Water",
+    "Dust only",
+    "Carbon deposits and soot",
+    "Paint"
+   ],
+   "answer": "C",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-027",
+   "q": "Cleaning after firing helps to keep the Rifle ________.",
+   "options": [
+    "Decorative",
+    "Rust free",
+    "Heavy",
+    "Loose"
+   ],
+   "answer": "B",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-028",
+   "q": "The pull through is used for cleaning the ________.",
+   "options": [
+    "Trigger",
+    "Magazine",
+    "Barrel",
+    "Butt plate"
+   ],
+   "answer": "C",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-029",
+   "q": "The efficiency of the Rifle depends upon ________.",
+   "options": [
+    "Maintenance",
+    "Skill of the firer",
+    "Both (a) and (b)",
+    "None of these"
+   ],
+   "answer": "C",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-030",
+   "q": "“Limber-Up” helps in coordination of ________.",
+   "options": [
+    "Muscles, eye and brain",
+    "Legs and arms only",
+    "Rifle and magazine",
+    "Uniform and boots"
+   ],
+   "answer": "A",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-031",
+   "q": "Follow through means maintaining the aim until the bullet ________.",
+   "options": [
+    "Leaves the barrel",
+    "Reaches the target",
+    "Both (a) and (b)",
+    "Falls down"
+   ],
+   "answer": "A",
+   "status": "answer-added"
+  },
+  {
+   "id": "WT2-032",
+   "q": "Normally, the Deluxe .22 Rifle range used is ________.",
+   "options": [
+    "10 yds",
+    "15 yds",
+    "25 yds",
+    "50 yds"
+   ],
+   "answer": "C",
+   "status": "answer-added"
+  }
+ ]
+}

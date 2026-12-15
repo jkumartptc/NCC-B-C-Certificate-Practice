@@ -1,0 +1,597 @@
+{
+ "code": "FD9",
+ "subject": "Foot Drill",
+ "chapter": "FD IX",
+ "certificate": "Both",
+ "source": "12 Foot Drill/FD IX.pdf",
+ "questions": [
+  {
+   "id": "FD9-001",
+   "q": "Teen ‘O’ Teen means:",
+   "options": [
+    "Two files",
+    "Three files formation",
+    "Single file",
+    "Circle formation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-002",
+   "q": "Ek File means:",
+   "options": [
+    "Two lines",
+    "Three lines",
+    "Single line",
+    "Circle"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-003",
+   "q": "Formation is changed to single file when:",
+   "options": [
+    "Parade starts",
+    "Space is narrow",
+    "Inspection happens",
+    "Salute is given"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-004",
+   "q": "Teen ‘O’ Teen se Ek File is used for:",
+   "options": [
+    "Rest",
+    "Narrow passage movement",
+    "Salute",
+    "Drill test"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-005",
+   "q": "Ek File se Teen ‘O’ Teen is used when:",
+   "options": [
+    "Entering bridge",
+    "Exiting narrow space",
+    "Standing",
+    "Saluting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-006",
+   "q": "Command for forming single file includes:",
+   "options": [
+    "Vishram",
+    "Ek File Banana",
+    "Line Tod",
+    "Parade Par"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-007",
+   "q": "On command, which line moves first?",
+   "options": [
+    "Last line",
+    "Middle line",
+    "Front line",
+    "All together"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-008",
+   "q": "After front line passes center, who moves next?",
+   "options": [
+    "Last line",
+    "Middle line",
+    "Commander",
+    "All"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-009",
+   "q": "Final line to move in formation change is:",
+   "options": [
+    "Front",
+    "Middle",
+    "Last",
+    "Commander"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-010",
+   "q": "Result of this movement is:",
+   "options": [
+    "Circle",
+    "Three lines",
+    "Single file",
+    "Square"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-011",
+   "q": "Command used is:",
+   "options": [
+    "Line Tod",
+    "Teen ‘O’ Teen Banaye Ga",
+    "Parade Par",
+    "Tham"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-012",
+   "q": "On this command, which lines move first?",
+   "options": [
+    "Front",
+    "Middle and rear",
+    "Rear only",
+    "All"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-013",
+   "q": "Middle and rear lines move in:",
+   "options": [
+    "Vishram",
+    "Tej Chal",
+    "Dhire Chal",
+    "Halt"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-014",
+   "q": "Final formation becomes:",
+   "options": [
+    "Single file",
+    "Two lines",
+    "Three files",
+    "Circle"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-015",
+   "q": "After forming, command given is:",
+   "options": [
+    "Vishram",
+    "Savdhan",
+    "Line Tod",
+    "Salute"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-016",
+   "q": "Rifle bayonet should be on:",
+   "options": [
+    "Shoulder",
+    "Ground",
+    "Bayonet stud",
+    "Hand"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-017",
+   "q": "Left hand fingers during rifle hold should be:",
+   "options": [
+    "Open",
+    "Curved",
+    "Straight and joined",
+    "Loose"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-018",
+   "q": "Left hand position should be:",
+   "options": [
+    "Bent",
+    "Straight",
+    "Folded",
+    "Behind"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-019",
+   "q": "DST stands for:",
+   "options": [
+    "Drill Step Training",
+    "Drill Square Test",
+    "Drill Squad Test",
+    "Drill Speed Test"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-020",
+   "q": "DST is conducted for:",
+   "options": [
+    "Fun",
+    "Assessment",
+    "Rest",
+    "Practice only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-021",
+   "q": "DST begins with command:",
+   "options": [
+    "Parade Par",
+    "Samiksha Kram mein Madhya se Tej Chal",
+    "Line Tod",
+    "Vishram"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-022",
+   "q": "Cadet marches initially for:",
+   "options": [
+    "10 steps",
+    "12 steps",
+    "14 steps",
+    "16 steps"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-023",
+   "q": "After marching, cadet performs:",
+   "options": [
+    "Salute",
+    "Tham",
+    "Vishram",
+    "Turn"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-024",
+   "q": "After Tham, cadet gives:",
+   "options": [
+    "Bayen salute",
+    "Samne salute",
+    "Dahine salute",
+    "No salute"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-025",
+   "q": "Cadet reports by saying:",
+   "options": [
+    "Ready sir",
+    "Present sir",
+    "“Cdt ___ DST ke liye hajir hai”",
+    "Salute sir"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD9-026",
+   "q": "First movement after reporting:",
+   "options": [
+    "Vishram",
+    "Savdhan",
+    "Salute",
+    "March"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-027",
+   "q": "Vishram follows:",
+   "options": [
+    "Savdhan",
+    "Salute",
+    "Line Tod",
+    "March"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-028",
+   "q": "After Vishram, cadet performs:",
+   "options": [
+    "Dahine Mud",
+    "Tham",
+    "Salute",
+    "Sit"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-029",
+   "q": "After Dahine Mud comes:",
+   "options": [
+    "Bayen Mud",
+    "Piche Mud",
+    "Vishram",
+    "Salute"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-030",
+   "q": "After Bayen Mud comes:",
+   "options": [
+    "Piche Mud",
+    "Savdhan",
+    "Salute",
+    "Halt"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-031",
+   "q": "After Piche Mud comes:",
+   "options": [
+    "Khuli Line",
+    "Vishram",
+    "Salute",
+    "Sit"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-032",
+   "q": "After Khuli Line comes:",
+   "options": [
+    "Nikat Line",
+    "Salute",
+    "Dahine Mud",
+    "Sit"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-033",
+   "q": "After Nikat Line comes:",
+   "options": [
+    "Dahine Mud",
+    "Bayen Mud",
+    "Salute",
+    "Sit"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-034",
+   "q": "After 4 steps, cadet performs:",
+   "options": [
+    "Dahine salute",
+    "Bayen salute",
+    "Samne salute",
+    "No salute"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-035",
+   "q": "After 5 steps, cadet:",
+   "options": [
+    "Raises salute",
+    "Lowers salute",
+    "Turns",
+    "Stops"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-036",
+   "q": "After next 4 steps, cadet performs:",
+   "options": [
+    "Dahine Mud",
+    "Piche Mud",
+    "Bayen Mud",
+    "Tham"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-037",
+   "q": "After that, cadet continues:",
+   "options": [
+    "Dhire Chal",
+    "Tej Chal",
+    "Vishram",
+    "Halt"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-038",
+   "q": "After 4 steps again, cadet performs:",
+   "options": [
+    "Bayen salute",
+    "Dahine salute",
+    "Samne salute",
+    "No salute"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-039",
+   "q": "Final halt is done using:",
+   "options": [
+    "Vishram",
+    "Tham",
+    "Parade Par",
+    "Line Tod"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-040",
+   "q": "After Tej Chal, cadet performs:",
+   "options": [
+    "4 steps Dhire Chal",
+    "2 steps",
+    "6 steps",
+    "8 steps"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD9-041",
+   "q": "After Dhire Chal, cadet:",
+   "options": [
+    "Salutes",
+    "Halts",
+    "Turns",
+    "Runs"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-042",
+   "q": "Final procedure ends with:",
+   "options": [
+    "Parade Par",
+    "Line Tod",
+    "Vishram",
+    "Salute"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-043",
+   "q": "Formation change improves:",
+   "options": [
+    "Speed",
+    "Flexibility in movement",
+    "Strength",
+    "Relaxation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-044",
+   "q": "DST checks:",
+   "options": [
+    "Strength",
+    "Drill proficiency",
+    "Speed",
+    "Height"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-045",
+   "q": "Correct sequence ensures:",
+   "options": [
+    "Speed",
+    "Discipline",
+    "Coordination",
+    "Both (b) and (c)"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FD9-046",
+   "q": "Formation change must be:",
+   "options": [
+    "Fast",
+    "Sharp and coordinated",
+    "Slow",
+    "Casual"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-047",
+   "q": "Drill movements in DST must be:",
+   "options": [
+    "Random",
+    "Sequential",
+    "Slow",
+    "Loud"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-048",
+   "q": "Improper formation leads to:",
+   "options": [
+    "Better drill",
+    "Disorder",
+    "Speed",
+    "Discipline"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD9-049",
+   "q": "Teen ‘O’ Teen and Ek File drill enhances:",
+   "options": [
+    "Strength",
+    "Formation control and discipline",
+    "Speed only",
+    "Relaxation"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "code": "OT1",
+ "subject": "Obstacle Training",
+ "chapter": "OT I Introduction to Obstacle Training",
+ "certificate": "Both",
+ "source": "14  OT/OBSL-1 Introduction To Obstacle Training 1.pdf",
+ "questions": [
+  {
+   "id": "OT1-001",
+   "q": "The main aim of obstacle training in NCC is to develop:",
+   "options": [
+    "Singing skills",
+    "Physical and mental fitness",
+    "Drawing ability",
+    "Computer knowledge"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-002",
+   "q": "Obstacle training helps cadets improve:",
+   "options": [
+    "Leadership and confidence",
+    "Cooking skills",
+    "Banking knowledge",
+    "Typing speed"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-003",
+   "q": "The Standard Obstacle Course consists of:",
+   "options": [
+    "5 obstacles",
+    "8 obstacles",
+    "10 obstacles",
+    "12 obstacles"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-004",
+   "q": "The obstacles in NCC are generally made from:",
+   "options": [
+    "Plastic only",
+    "Steel only",
+    "Wood, bricks, concrete and mud",
+    "Glass"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-005",
+   "q": "The distance between two obstacles is approximately:",
+   "options": [
+    "5 feet",
+    "10 feet",
+    "20 feet",
+    "30 feet"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "OT1-006",
+   "q": "The Straight Balance obstacle is:",
+   "options": [
+    "A rope bridge",
+    "A wooden slab",
+    "A wall",
+    "A ditch"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-007",
+   "q": "The length of the Straight Balance beam is:",
+   "options": [
+    "6 feet",
+    "10 feet",
+    "12 feet",
+    "18 feet"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-008",
+   "q": "While crossing Straight Balance, the cadet should:",
+   "options": [
+    "Jump continuously",
+    "Crawl slowly",
+    "Run with balance",
+    "Sit and move"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-009",
+   "q": "While balancing, the cadet should focus:",
+   "options": [
+    "Directly downward",
+    "Straight upward",
+    "About 3 meters ahead",
+    "On the feet only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-010",
+   "q": "Balance is maintained mainly by:",
+   "options": [
+    "Relaxation and coordination",
+    "Anger",
+    "Fear",
+    "Speed only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-011",
+   "q": "The height of the Clear Jump bar is:",
+   "options": [
+    "1 foot",
+    "2 feet",
+    "4 feet",
+    "5 feet"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-012",
+   "q": "In Clear Jump, the cadet must:",
+   "options": [
+    "Crawl under the bar",
+    "Jump over without touching",
+    "Sit on the bar",
+    "Climb over the bar"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-013",
+   "q": "During landing in Clear Jump:",
+   "options": [
+    "Knees should remain stiff",
+    "Body should lean backward",
+    "Knees should bend slightly",
+    "Eyes should close"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-014",
+   "q": "The take-off in Clear Jump is done from:",
+   "options": [
+    "Both feet together",
+    "One foot",
+    "Knees",
+    "Hands"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-015",
+   "q": "Clear Jump mainly develops:",
+   "options": [
+    "Agility and coordination",
+    "Painting skills",
+    "Swimming ability",
+    "Typing accuracy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-016",
+   "q": "Gate Vault consists of:",
+   "options": [
+    "One horizontal beam",
+    "Two horizontal beams",
+    "Three ropes",
+    "A mud wall"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-017",
+   "q": "The upper beam in Gate Vault is placed at:",
+   "options": [
+    "2 feet",
+    "3 feet",
+    "5 feet",
+    "7 feet"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-018",
+   "q": "In Gate Vault, cadets grip:",
+   "options": [
+    "Lower beam only",
+    "Upper beam with both hands",
+    "Rope with one hand",
+    "Wall edge"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-019",
+   "q": "A common fault in Gate Vault is:",
+   "options": [
+    "Running too fast",
+    "Stepping instead of jumping",
+    "Crawling",
+    "Sitting before crossing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-020",
+   "q": "Proper balance in Gate Vault prevents:",
+   "options": [
+    "Falling backward",
+    "Falling asleep",
+    "Sweating",
+    "Tiredness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-021",
+   "q": "Zig-Zag Balance beam is:",
+   "options": [
+    "Straight",
+    "Circular",
+    "Zig-zag shaped",
+    "Hanging"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-022",
+   "q": "While crossing Zig-Zag Balance, arms should be:",
+   "options": [
+    "Folded",
+    "Open for support",
+    "Behind the back",
+    "On the waist"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-023",
+   "q": "Cadets should take:",
+   "options": [
+    "Long uncontrolled steps",
+    "Short controlled steps",
+    "No steps",
+    "Side jumps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-024",
+   "q": "Balance is easiest to lose during:",
+   "options": [
+    "Starting",
+    "Finishing",
+    "Turns in the beam",
+    "Standing still"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-025",
+   "q": "The beam is approximately:",
+   "options": [
+    "18 feet long",
+    "5 feet long",
+    "25 feet long",
+    "30 feet long"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-026",
+   "q": "The High Wall obstacle is:",
+   "options": [
+    "3 feet high",
+    "4 feet high",
+    "6 feet high",
+    "10 feet high"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-027",
+   "q": "Cadets cross the High Wall using:",
+   "options": [
+    "Hands and legs",
+    "Rope only",
+    "Ladder",
+    "Chair"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-028",
+   "q": "In the stirrup lift method:",
+   "options": [
+    "One cadet jumps alone",
+    "Two cadets help the climber",
+    "Rope is used",
+    "Ladder is compulsory"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-029",
+   "q": "Cadets should avoid:",
+   "options": [
+    "Rolling over the wall",
+    "Hanging before landing",
+    "Sitting on the wall",
+    "Using hands"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-030",
+   "q": "Improper speed near the wall may cause:",
+   "options": [
+    "Better balance",
+    "Injury",
+    "Extra confidence",
+    "Faster movement"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-031",
+   "q": "Double Ditch consists of:",
+   "options": [
+    "One ditch",
+    "Two ditches",
+    "Three ditches",
+    "Four ditches"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-032",
+   "q": "Cadets should place one foot:",
+   "options": [
+    "In the ditch",
+    "On the small gap between ditches",
+    "On the wall",
+    "On the beam"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-033",
+   "q": "Double Ditch mainly requires:",
+   "options": [
+    "Agility and timing",
+    "Singing talent",
+    "Writing skill",
+    "Swimming practice"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-034",
+   "q": "Lack of speed in Double Ditch may:",
+   "options": [
+    "Improve balance",
+    "Reduce performance",
+    "Increase confidence",
+    "Make crossing easier"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-035",
+   "q": "Proper landing should be on:",
+   "options": [
+    "Both knees",
+    "One foot",
+    "Hands",
+    "Stomach"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-036",
+   "q": "The Right Hand Vault uses:",
+   "options": [
+    "Left hand support",
+    "Both hands",
+    "Right hand support",
+    "No hands"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-037",
+   "q": "The Left Hand Vault uses:",
+   "options": [
+    "Right hand support",
+    "Left hand support",
+    "Both hands",
+    "Legs only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-038",
+   "q": "During vaulting, body weight shifts onto:",
+   "options": [
+    "Head",
+    "Supporting arm",
+    "Knees",
+    "Feet only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-039",
+   "q": "A penalty is given if:",
+   "options": [
+    "Cadet runs fast",
+    "Wrong hand touches the beam",
+    "Cadet jumps high",
+    "Cadet bends knees"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-040",
+   "q": "Landing after vaulting should maintain:",
+   "options": [
+    "Momentum",
+    "Sleep",
+    "Fear",
+    "Confusion"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-041",
+   "q": "Ramp is:",
+   "options": [
+    "A ditch",
+    "A sloped hillock",
+    "A wall",
+    "A rope obstacle"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-042",
+   "q": "While landing from the Ramp:",
+   "options": [
+    "Knees should bend slightly",
+    "Knees should remain stiff",
+    "Cadet should sit down",
+    "Eyes should close"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "OT1-043",
+   "q": "Most injuries on Ramp occur during:",
+   "options": [
+    "Climbing",
+    "Running",
+    "Landing",
+    "Standing"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-044",
+   "q": "Overweight cadets are:",
+   "options": [
+    "Less affected",
+    "More at risk during landing",
+    "Faster runners",
+    "Better jumpers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-045",
+   "q": "The height of the Ramp is:",
+   "options": [
+    "2 feet",
+    "3 feet",
+    "4.5 feet",
+    "8 feet"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-046",
+   "q": "Obstacle training should be conducted under:",
+   "options": [
+    "Untrained supervision",
+    "Qualified instructors",
+    "No supervision",
+    "Student leaders only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-047",
+   "q": "Which footwear is recommended during obstacle training?",
+   "options": [
+    "PT shoes",
+    "Sports shoes",
+    "DMS boots",
+    "Slippers"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "OT1-048",
+   "q": "Wet and slippery obstacles should be:",
+   "options": [
+    "Encouraged",
+    "Avoided",
+    "Ignored",
+    "Painted"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "OT1-049",
+   "q": "Obstacle training develops:",
+   "options": [
+    "Team spirit",
+    "Mental toughness",
+    "Physical endurance",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "OT1-050",
+   "q": "Intensive obstacle training is especially conducted during:",
+   "options": [
+    "Cultural programmes",
+    "Sports day only",
+    "Thal Sainik Camp",
+    "Music classes"
+   ],
+   "answer": "C",
+   "status": "original"
+  }
+ ]
+}

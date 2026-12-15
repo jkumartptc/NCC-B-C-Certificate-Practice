@@ -1,0 +1,597 @@
+{
+ "code": "FD2",
+ "subject": "Foot Drill",
+ "chapter": "FD II",
+ "certificate": "Both",
+ "source": "12 Foot Drill/FD II.pdf",
+ "questions": [
+  {
+   "id": "FD2-001",
+   "q": "Basics of Savdhan Q1. Every drill action starts from which position?",
+   "options": [
+    "Vishram",
+    "Aaram Se",
+    "Savdhan",
+    "Baith Jao"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-002",
+   "q": "While talking to a senior, a cadet should stand in:",
+   "options": [
+    "Vishram position",
+    "Savdhan position",
+    "Aaram Se position",
+    "Any comfortable position"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-003",
+   "q": "In Savdhan position, the body posture should be:",
+   "options": [
+    "Bent forward",
+    "Relaxed",
+    "Upright",
+    "Leaning sideways"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-004",
+   "q": "In Savdhan position, one should not:",
+   "options": [
+    "Keep chest up",
+    "Focus eyes in front",
+    "Lean on anything",
+    "Keep arms by the side"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-005",
+   "q": "Standing on one leg during Savdhan is:",
+   "options": [
+    "Correct",
+    "Allowed",
+    "Incorrect",
+    "Recommended"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-006",
+   "q": "Savdhan Position Details Q6. On the command “Savdhan,” which foot is raised first?",
+   "options": [
+    "Right foot",
+    "Left foot",
+    "Both feet",
+    "No foot is raised"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-007",
+   "q": "The left foot is raised up to:",
+   "options": [
+    "3 inches",
+    "4 inches",
+    "6 inches",
+    "12 inches"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-008",
+   "q": "On touching the ground in Savdhan, the cadet shouts:",
+   "options": [
+    "Do",
+    "Ek",
+    "Teen",
+    "Savdhan"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-009",
+   "q": "In Savdhan position, both heels are:",
+   "options": [
+    "12 inches apart",
+    "Joined together",
+    "6 inches apart",
+    "Crossed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-010",
+   "q": "In Savdhan position, the angle between the toes is:",
+   "options": [
+    "15 degrees",
+    "30 degrees",
+    "45 degrees",
+    "60 degrees"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-011",
+   "q": "In Savdhan position, the knees should be:",
+   "options": [
+    "Loose",
+    "Bent",
+    "Tightly held",
+    "Slightly bent"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-012",
+   "q": "In Savdhan position, the arms should be:",
+   "options": [
+    "Folded",
+    "Raised",
+    "Along the trouser stitching",
+    "Behind the back"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-013",
+   "q": "In Savdhan position, fists should be:",
+   "options": [
+    "Fully tight",
+    "Open",
+    "Closed naturally",
+    "Hidden behind the back"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-014",
+   "q": "In Savdhan position, trousers should be pulled up till the:",
+   "options": [
+    "Knee",
+    "Thigh",
+    "Navel",
+    "Waist belt only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-015",
+   "q": "In Savdhan position, the chest should be:",
+   "options": [
+    "Bent down",
+    "Raised",
+    "Relaxed",
+    "Leaning left"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-016",
+   "q": "In Savdhan position, shoulders should be:",
+   "options": [
+    "Pulled back",
+    "Bent down",
+    "Slouched",
+    "Turned sideways"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "FD2-017",
+   "q": "In Savdhan position, the chin should be:",
+   "options": [
+    "Down",
+    "Up",
+    "Bent right",
+    "Bent left"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-018",
+   "q": "In Savdhan position, eyes should be focused:",
+   "options": [
+    "On the ground",
+    "On the right",
+    "In front",
+    "On the feet"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-019",
+   "q": "Vishram and Aaram Se Q19. After finishing discussion with a senior, one comes to:",
+   "options": [
+    "Savdhan only",
+    "Vishram",
+    "Marching position",
+    "Salute position"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-020",
+   "q": "Vishram is done from which position?",
+   "options": [
+    "Aaram Se",
+    "Savdhan",
+    "Sitting position",
+    "Saluting position"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-021",
+   "q": "On the command “Vishram,” which foot is moved first?",
+   "options": [
+    "Right foot",
+    "Left foot",
+    "Both feet",
+    "No foot"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-022",
+   "q": "In Vishram, the left foot is raised:",
+   "options": [
+    "4 inches",
+    "5 inches",
+    "6 inches",
+    "12 inches"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-023",
+   "q": "In Vishram, the left foot is moved away by:",
+   "options": [
+    "6 inches",
+    "10 inches",
+    "12 inches",
+    "18 inches"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-024",
+   "q": "In Vishram, the distance between the heels should be:",
+   "options": [
+    "6 inches",
+    "10 inches",
+    "12 inches",
+    "15 inches"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-025",
+   "q": "In Vishram, both hands are joined:",
+   "options": [
+    "In front",
+    "Behind the back",
+    "On the waist",
+    "On the shoulders"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-026",
+   "q": "In Vishram, which hand is below?",
+   "options": [
+    "Right hand",
+    "Left hand",
+    "Both same level",
+    "Either hand"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-027",
+   "q": "In Vishram, which hand is above?",
+   "options": [
+    "Left hand",
+    "Right hand",
+    "Both same level",
+    "Either hand"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-028",
+   "q": "In Vishram, fingers point:",
+   "options": [
+    "Upward",
+    "Forward",
+    "Downward",
+    "Sideways"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-029",
+   "q": "In Vishram, weight of the body should be:",
+   "options": [
+    "On right foot only",
+    "On left foot only",
+    "Even on both feet",
+    "On toes only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-030",
+   "q": "On the command “Aaram Se,” which part of the body relaxes?",
+   "options": [
+    "Feet only",
+    "Lower body only",
+    "Upper body above the waist",
+    "Whole body completely"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-031",
+   "q": "During Aaram Se, the feet:",
+   "options": [
+    "May move",
+    "Must not move",
+    "Can be crossed",
+    "Are raised"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-032",
+   "q": "Dahine Mud Q32. “Dahine Mud” changes direction by:",
+   "options": [
+    "45 degrees",
+    "90 degrees right",
+    "90 degrees left",
+    "180 degrees"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-033",
+   "q": "Dahine Mud is done from:",
+   "options": [
+    "Vishram position",
+    "Aaram Se position",
+    "Savdhan position",
+    "Marching position"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-034",
+   "q": "In Dahine Mud, the cadet turns on:",
+   "options": [
+    "Left foot only",
+    "Right foot and toe of left foot",
+    "Both heels",
+    "Both toes equally"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-035",
+   "q": "In the first count of Dahine Mud, the body weight is mainly on the:",
+   "options": [
+    "Left foot",
+    "Right foot",
+    "Both feet equally",
+    "Toes only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-036",
+   "q": "During Dahine Mud, the left heel is:",
+   "options": [
+    "Pressed down",
+    "Raised",
+    "Joined to right heel",
+    "Not moved"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-037",
+   "q": "On the command “Do” in Dahine Mud, which foot is brought beside the other?",
+   "options": [
+    "Right foot",
+    "Left foot",
+    "Both feet together",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-038",
+   "q": "Bayen Mud Q38. “Bayen Mud” changes direction by:",
+   "options": [
+    "45 degrees left",
+    "90 degrees left",
+    "90 degrees right",
+    "180 degrees"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-039",
+   "q": "In Bayen Mud, the body weight is mainly on the:",
+   "options": [
+    "Right foot",
+    "Left foot",
+    "Both feet equally",
+    "Toes only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-040",
+   "q": "In Bayen Mud, the right heel is:",
+   "options": [
+    "Pressed on ground",
+    "Raised",
+    "Joined to left heel",
+    "Unmoved"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-041",
+   "q": "On the command “Do” in Bayen Mud, which foot is raised and joined?",
+   "options": [
+    "Left foot",
+    "Right foot",
+    "Both feet",
+    "No foot"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-042",
+   "q": "Pichhe Mud Q42. “Pichhe Mud” changes direction by:",
+   "options": [
+    "45 degrees",
+    "90 degrees",
+    "135 degrees",
+    "180 degrees"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "FD2-043",
+   "q": "Pichhe Mud is done while:",
+   "options": [
+    "Marching forward",
+    "Standing at one place",
+    "Running",
+    "Saluting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-044",
+   "q": "In Pichhe Mud, the turn is made backwards on the:",
+   "options": [
+    "Left foot and right toe",
+    "Right foot and left toe",
+    "Both heels",
+    "Both toes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-045",
+   "q": "In Pichhe Mud, the muscles of both legs should be:",
+   "options": [
+    "Relaxed",
+    "Tightened",
+    "Bent",
+    "Uneven"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-046",
+   "q": "Aadha Dahine / Bayen Mud Q47. “Aadha Dahine Mud” or “Aadha Bayen Mud” means turning by:",
+   "options": [
+    "30 degrees",
+    "45 degrees",
+    "60 degrees",
+    "90 degrees"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-047",
+   "q": "Aadha Dahine / Bayen Mud is used for:",
+   "options": [
+    "Running practice",
+    "Salute practice or squad formation",
+    "Weapon cleaning",
+    "Rest position"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "FD2-048",
+   "q": "The action of Aadha Dahine / Bayen Mud is similar to:",
+   "options": [
+    "Savdhan",
+    "Vishram",
+    "Dahine/Bayen Mud",
+    "Tej Chal"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "FD2-049",
+   "q": "General Understanding Q50. Savdhan, Vishram, Aaram Se and Mudna are:",
+   "options": [
+    "Advanced ceremonial movements only",
+    "Basic movements and words of command of drill",
+    "Weapon drill commands",
+    "Field craft actions"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}

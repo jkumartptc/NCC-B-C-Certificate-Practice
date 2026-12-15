@@ -1,0 +1,309 @@
+{
+ "code": "DR4",
+ "subject": "Drone",
+ "chapter": "Drone IV Drone Operations",
+ "certificate": "Both",
+ "source": "15 Drone/Drones-4 Drone Operations.pdf",
+ "questions": [
+  {
+   "id": "DR4-001",
+   "q": "Who is responsible for pre-flight activities before drone operations?",
+   "options": [
+    "Ground crew",
+    "Passenger",
+    "Remote Pilot in Command (RPIC)",
+    "Air Traffic Controller"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-002",
+   "q": "Which of the following is included in pre-flight activities?",
+   "options": [
+    "Selling the drone",
+    "Aircraft inspection",
+    "Watching movies",
+    "Refueling a car"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-003",
+   "q": "What should be ensured before starting drone operations?",
+   "options": [
+    "Battery is fully discharged",
+    "Battery is fully charged",
+    "Propellers are removed",
+    "GPS is turned off"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-004",
+   "q": "During pre-flight checks, what should be inspected for damage?",
+   "options": [
+    "Drone body and propellers",
+    "Shoes and uniforms",
+    "Mobile phones",
+    "Charging cables only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR4-005",
+   "q": "What should be updated before flight?",
+   "options": [
+    "Camera lens",
+    "Flight controller firmware",
+    "Drone color",
+    "Battery size"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-006",
+   "q": "Which device should be turned on before powering the drone?",
+   "options": [
+    "GPS receiver",
+    "Remote controller",
+    "Mobile hotspot",
+    "Laptop"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-007",
+   "q": "What is the purpose of GPS lock before takeoff?",
+   "options": [
+    "To reduce battery size",
+    "To improve camera quality",
+    "To ensure stable flight",
+    "To increase drone weight"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-008",
+   "q": "Which control is used to roll the drone left or right?",
+   "options": [
+    "Throttle",
+    "Pitch",
+    "Roll",
+    "Yaw"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-009",
+   "q": "Which stick movement controls the roll of a drone?",
+   "options": [
+    "Left stick forward/backward",
+    "Right stick left/right",
+    "Left stick left/right",
+    "Both sticks together"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-010",
+   "q": "Which control is responsible for forward and backward movement?",
+   "options": [
+    "Pitch",
+    "Roll",
+    "Throttle",
+    "Yaw"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR4-011",
+   "q": "What happens when pitch control is applied?",
+   "options": [
+    "Drone changes altitude",
+    "Drone rotates left or right",
+    "Drone tilts forward or backward",
+    "Drone stops moving"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-012",
+   "q": "Which control changes the direction the front of the drone is pointing?",
+   "options": [
+    "Roll",
+    "Pitch",
+    "Yaw",
+    "Throttle"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-013",
+   "q": "Which stick controls yaw movement?",
+   "options": [
+    "Right stick left/right",
+    "Right stick forward/backward",
+    "Left stick left/right",
+    "Both sticks downward"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-014",
+   "q": "Which control manages the drone’s altitude?",
+   "options": [
+    "Roll",
+    "Pitch",
+    "Yaw",
+    "Throttle"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR4-015",
+   "q": "Increasing throttle will cause the drone to:",
+   "options": [
+    "Move backward",
+    "Rotate sideways",
+    "Gain altitude",
+    "Stop flying"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-016",
+   "q": "Which component provides lift and thrust for the drone?",
+   "options": [
+    "GPS",
+    "Propellers",
+    "Camera",
+    "Battery cover"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-017",
+   "q": "Roll control manages rotation around which axis?",
+   "options": [
+    "Vertical axis",
+    "Longitudinal axis",
+    "Circular axis",
+    "Diagonal axis"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-018",
+   "q": "What is the function of the radio transmitter?",
+   "options": [
+    "Takes photographs",
+    "Provides battery power",
+    "Sends control signals to the drone",
+    "Measures altitude"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR4-019",
+   "q": "Which factor must be checked before flying to avoid risks?",
+   "options": [
+    "Weather conditions",
+    "Shoe color",
+    "Pilot hairstyle",
+    "Drone packaging"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR4-020",
+   "q": "Why is pilot proficiency important in drone operations?",
+   "options": [
+    "To decorate the drone",
+    "To ensure safe and proper handling",
+    "To reduce drone size",
+    "To improve internet speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-021",
+   "q": "Which of the following is a key pre-flight consideration?",
+   "options": [
+    "Airspace assessment",
+    "Ticket booking",
+    "Road traffic control",
+    "Fuel tank cleaning"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR4-022",
+   "q": "What should a pilot avoid during drone operation?",
+   "options": [
+    "Clear weather",
+    "Flying in adverse weather",
+    "Battery charging",
+    "GPS usage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-023",
+   "q": "Which control combination allows diagonal movement?",
+   "options": [
+    "Pitch and Roll",
+    "Roll and Throttle",
+    "Yaw and Throttle",
+    "Pitch and Yaw"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR4-024",
+   "q": "What is the effect of yaw control?",
+   "options": [
+    "Changes speed",
+    "Rotates the drone left or right",
+    "Changes height",
+    "Stops the motors"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR4-025",
+   "q": "Why are pre-flight checks important?",
+   "options": [
+    "To decorate the drone",
+    "To improve entertainment",
+    "To ensure safe and successful flights",
+    "To reduce drone weight"
+   ],
+   "answer": "C",
+   "status": "original"
+  }
+ ]
+}

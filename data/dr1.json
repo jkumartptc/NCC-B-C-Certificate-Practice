@@ -1,0 +1,609 @@
+{
+ "code": "DR1",
+ "subject": "Drone",
+ "chapter": "Drone I–II Fundamentals & Principles of Flight",
+ "certificate": "Both",
+ "source": "15 Drone/Drone-1 Fundamentals Of Flight.pdf",
+ "questions": [
+  {
+   "id": "DR1-001",
+   "q": "Aerodynamics is the study of:",
+   "options": [
+    "Water pressure",
+    "Air in motion and its interaction with surfaces",
+    "Sound waves",
+    "Electricity"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-002",
+   "q": "The four basic forces acting on an aircraft are:",
+   "options": [
+    "Lift, drag, speed, fuel",
+    "Lift, weight, thrust, drag",
+    "Lift, gravity, fuel, pressure",
+    "Weight, fuel, air, motion"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-003",
+   "q": "Which force acts upward on an aircraft?",
+   "options": [
+    "Drag",
+    "Weight",
+    "Lift",
+    "Thrust"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-004",
+   "q": "Which force pulls the aircraft downward?",
+   "options": [
+    "Lift",
+    "Weight",
+    "Drag",
+    "Thrust"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-005",
+   "q": "Which force moves the aircraft forward?",
+   "options": [
+    "Lift",
+    "Drag",
+    "Weight",
+    "Thrust"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR1-006",
+   "q": "Drag is the force that:",
+   "options": [
+    "Pushes aircraft upward",
+    "Opposes forward motion",
+    "Increases speed",
+    "Reduces weight"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-007",
+   "q": "Stable flight requires:",
+   "options": [
+    "Only lift",
+    "Only thrust",
+    "Balance of all four forces",
+    "Extra drag"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-008",
+   "q": "Drones rely on the same flight principles as:",
+   "options": [
+    "Ships",
+    "Cars",
+    "Fixed-wing and rotary aircraft",
+    "Trains"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-009",
+   "q": "An airfoil is designed to produce:",
+   "options": [
+    "More drag than lift",
+    "More lift than drag",
+    "Equal lift and drag",
+    "No lift"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-010",
+   "q": "The chord line joins the:",
+   "options": [
+    "Wings and tail",
+    "Leading and trailing edges of an airfoil",
+    "Nose and tail",
+    "Engine and propeller"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-011",
+   "q": "Angle of Attack is the angle between:",
+   "options": [
+    "Wing and runway",
+    "Chord line and airflow",
+    "Aircraft and ground",
+    "Propeller and engine"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-012",
+   "q": "Angle of Incidence is the angle between:",
+   "options": [
+    "Chord line and aircraft longitudinal axis",
+    "Wings and tail",
+    "Rudder and airflow",
+    "Lift and drag"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-013",
+   "q": "AoA stands for:",
+   "options": [
+    "Angle of Airspeed",
+    "Angle of Altitude",
+    "Angle of Attack",
+    "Angle of Aviation"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-014",
+   "q": "The streamlined shape of an airfoil helps:",
+   "options": [
+    "Increase drag",
+    "Reduce lift",
+    "Improve efficiency and lift",
+    "Stop airflow"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-015",
+   "q": "Ailerons are located on the:",
+   "options": [
+    "Nose",
+    "Tail",
+    "Trailing edge of each wing",
+    "Engine"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-016",
+   "q": "Ailerons control the:",
+   "options": [
+    "Pitch",
+    "Roll",
+    "Yaw",
+    "Speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-017",
+   "q": "Elevators are located on the:",
+   "options": [
+    "Wings",
+    "Horizontal stabilizer",
+    "Vertical stabilizer",
+    "Propeller"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-018",
+   "q": "Elevators control the:",
+   "options": [
+    "Roll",
+    "Yaw",
+    "Pitch",
+    "Speed"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-019",
+   "q": "The rudder is attached to the:",
+   "options": [
+    "Wing",
+    "Horizontal stabilizer",
+    "Vertical stabilizer",
+    "Landing gear"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-020",
+   "q": "The rudder controls:",
+   "options": [
+    "Roll",
+    "Pitch",
+    "Yaw",
+    "Lift"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-021",
+   "q": "The lateral axis runs from:",
+   "options": [
+    "Nose to tail",
+    "Wingtip to wingtip",
+    "Top to bottom",
+    "Left to right wheel"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-022",
+   "q": "Roll movement occurs around the:",
+   "options": [
+    "Vertical axis",
+    "Longitudinal axis",
+    "Lateral axis",
+    "Engine axis"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-023",
+   "q": "Pitch movement occurs around the:",
+   "options": [
+    "Longitudinal axis",
+    "Vertical axis",
+    "Lateral axis",
+    "Wing axis"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-024",
+   "q": "Yaw movement occurs around the:",
+   "options": [
+    "Vertical axis",
+    "Longitudinal axis",
+    "Lateral axis",
+    "Tail axis"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-025",
+   "q": "Pitching means:",
+   "options": [
+    "Turning nose left or right",
+    "Tilting wings",
+    "Raising or lowering the nose",
+    "Increasing speed"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-026",
+   "q": "Straight and level flight means:",
+   "options": [
+    "Climbing rapidly",
+    "Maintaining constant altitude and heading",
+    "Flying upside down",
+    "Descending continuously"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-027",
+   "q": "A climb is achieved by:",
+   "options": [
+    "Reducing thrust only",
+    "Increasing altitude",
+    "Decreasing lift",
+    "Increasing drag only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-028",
+   "q": "A descent means:",
+   "options": [
+    "Increasing altitude",
+    "Turning sharply",
+    "Losing altitude",
+    "Hovering"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-029",
+   "q": "Turns are made by:",
+   "options": [
+    "Banking the aircraft and adjusting rudder",
+    "Stopping thrust",
+    "Lowering flaps only",
+    "Reducing fuel"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-030",
+   "q": "Basic manoeuvres help pilots:",
+   "options": [
+    "Sleep better",
+    "Operate aircraft safely",
+    "Reduce aircraft size",
+    "Avoid navigation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-031",
+   "q": "The phase when aircraft leaves the runway is called:",
+   "options": [
+    "Cruise",
+    "Descent",
+    "Takeoff",
+    "Landing"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-032",
+   "q": "After takeoff, the aircraft enters:",
+   "options": [
+    "Landing",
+    "Climb",
+    "Taxiing",
+    "Parking"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-033",
+   "q": "Cruise phase means:",
+   "options": [
+    "Steady altitude and speed",
+    "Rapid descent",
+    "Emergency landing",
+    "Hovering"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-034",
+   "q": "During descent, the aircraft:",
+   "options": [
+    "Gains altitude",
+    "Loses altitude",
+    "Stops moving",
+    "Rolls continuously"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-035",
+   "q": "Landing occurs when the aircraft:",
+   "options": [
+    "Leaves the runway",
+    "Gains speed",
+    "Touches down safely",
+    "Climbs rapidly"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-036",
+   "q": "A circuit pattern is:",
+   "options": [
+    "A maintenance process",
+    "A standardized flight path",
+    "A fuel system",
+    "A radar signal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-037",
+   "q": "In the takeoff leg, the aircraft flies:",
+   "options": [
+    "Against the wind",
+    "With the wind",
+    "Sideways",
+    "Backward"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-038",
+   "q": "The crosswind leg is flown:",
+   "options": [
+    "Parallel to the runway",
+    "Perpendicular to the wind",
+    "Directly upward",
+    "Around the airport only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-039",
+   "q": "During the downwind leg, the aircraft flies:",
+   "options": [
+    "Into the wind",
+    "Against the runway",
+    "With the wind",
+    "Without movement"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-040",
+   "q": "In the base leg, the aircraft:",
+   "options": [
+    "Climbs higher",
+    "Turns toward the runway",
+    "Stops engines",
+    "Lands immediately"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-041",
+   "q": "Final approach is the stage where the aircraft:",
+   "options": [
+    "Climbs rapidly",
+    "Descends and aligns with runway",
+    "Turns away from runway",
+    "Hovers in air"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-042",
+   "q": "Which control surface controls roll?",
+   "options": [
+    "Rudder",
+    "Elevator",
+    "Aileron",
+    "Flap"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-043",
+   "q": "Which control surface controls pitch?",
+   "options": [
+    "Elevator",
+    "Rudder",
+    "Aileron",
+    "Propeller"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-044",
+   "q": "Which control surface controls yaw?",
+   "options": [
+    "Elevator",
+    "Rudder",
+    "Aileron",
+    "Wing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-045",
+   "q": "The longitudinal axis runs from:",
+   "options": [
+    "Wingtip to wingtip",
+    "Top to bottom",
+    "Nose to tail",
+    "Left wheel to right wheel"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-046",
+   "q": "Drones use aerodynamic principles to:",
+   "options": [
+    "Improve flight efficiency",
+    "Increase drag only",
+    "Stop lift",
+    "Reduce stability"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-047",
+   "q": "Flight safety depends on:",
+   "options": [
+    "Balance and control",
+    "Random movement",
+    "High drag only",
+    "Low thrust only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "DR1-048",
+   "q": "The primary flight controls are:",
+   "options": [
+    "Wheels and brakes",
+    "Ailerons, elevators, rudder",
+    "Radar and GPS",
+    "Flaps and fuel tanks"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR1-049",
+   "q": "Which force opposes thrust?",
+   "options": [
+    "Lift",
+    "Weight",
+    "Drag",
+    "Speed"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR1-050",
+   "q": "Understanding flight principles helps:",
+   "options": [
+    "Pilots operate safely and efficiently",
+    "Stop aircraft movement",
+    "Eliminate navigation systems",
+    "Reduce runway usage"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

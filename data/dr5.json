@@ -1,0 +1,945 @@
+{
+ "code": "DR5",
+ "subject": "Drone",
+ "chapter": "Drone MCQ (Revision)",
+ "certificate": "Both",
+ "source": "15 Drone/Drone MCQ.pdf",
+ "questions": [
+  {
+   "id": "DR5-001",
+   "q": "What does UAV stand for?",
+   "options": [
+    "Unarmed Aerial Vehicle",
+    "Unmanned Aerial Vehicle",
+    "United Air Vehicle",
+    "Universal Air Vehicle"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-002",
+   "q": "Another common term for UAV is:",
+   "options": [
+    "Aircraft",
+    "Helicopter",
+    "Drone",
+    "Glider"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-003",
+   "q": "Drones are mainly controlled by:",
+   "options": [
+    "Pilot inside",
+    "Remote control or autopilot system",
+    "Engine only",
+    "Satellites only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-004",
+   "q": "Which of the following is NOT a type of drone?",
+   "options": [
+    "Fixed-wing",
+    "Rotary-wing",
+    "Hybrid",
+    "Submarine"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-005",
+   "q": "In agriculture, drones are used for:",
+   "options": [
+    "Cooking",
+    "Crop monitoring and spraying",
+    "Driving tractors",
+    "Harvesting manually"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-006",
+   "q": "In the military, drones are used for:",
+   "options": [
+    "Decoration",
+    "Reconnaissance and surveillance",
+    "Singing",
+    "Cooking"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-007",
+   "q": "The main part that provides lift in a drone is:",
+   "options": [
+    "Battery",
+    "Camera",
+    "Propellers",
+    "GPS"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-008",
+   "q": "Which component stores energy in a drone?",
+   "options": [
+    "Motor",
+    "GPS",
+    "Battery",
+    "Camera"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-009",
+   "q": "GPS in drones helps in:",
+   "options": [
+    "Speeding up",
+    "Navigation and positioning",
+    "Charging",
+    "Recording sound"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-010",
+   "q": "In India, drone regulations are governed by:",
+   "options": [
+    "ISRO",
+    "DRDO",
+    "DGCA (Directorate General of Civil Aviation)",
+    "NASA"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-011",
+   "q": "Flying a drone near airports is:",
+   "options": [
+    "Allowed",
+    "Encouraged",
+    "Restricted/Prohibited",
+    "Free"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-012",
+   "q": "The maximum allowed altitude for most small drones in India is:",
+   "options": [
+    "50 feet",
+    "100 feet",
+    "400 feet",
+    "1000 feet"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-013",
+   "q": "A quadcopter has:",
+   "options": [
+    "2 propellers",
+    "3 propellers",
+    "4 propellers",
+    "6 propellers"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-014",
+   "q": "Fixed-wing drones are similar to:",
+   "options": [
+    "Helicopters",
+    "Airplanes",
+    "Cars",
+    "Boats"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-015",
+   "q": "Which drone can take off vertically?",
+   "options": [
+    "Fixed-wing",
+    "Rotary-wing (multirotor)",
+    "Glider",
+    "Jet"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-016",
+   "q": "The “payload” of a drone refers to:",
+   "options": [
+    "Battery",
+    "Frame",
+    "Equipment carried (camera, sensors, etc.)",
+    "Wings"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-017",
+   "q": "FPV stands for:",
+   "options": [
+    "Fast Pilot View",
+    "First Person View",
+    "Flying Position View",
+    "Future Pilot Vision"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-018",
+   "q": "Which sensor helps avoid obstacles?",
+   "options": [
+    "GPS",
+    "Camera",
+    "Obstacle detection sensor",
+    "Battery"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-019",
+   "q": "Drones used in disaster management help in:",
+   "options": [
+    "Entertainment",
+    "Search and rescue operations",
+    "Painting",
+    "Cooking"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-020",
+   "q": "UAV stands for:",
+   "options": [
+    "United Air Vehicle",
+    "Unmanned Aerial Vehicle",
+    "Universal Air Vehicle",
+    "Unarmed Aerial Vehicle"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-021",
+   "q": "A drone is:",
+   "options": [
+    "Manned aircraft",
+    "Pilotless aircraft",
+    "Ship",
+    "Submarine"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-022",
+   "q": "UAVs are controlled by:",
+   "options": [
+    "Pilot onboard",
+    "Remote or autopilot",
+    "Engine only",
+    "Fuel system"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-023",
+   "q": "Another name for UAV is:",
+   "options": [
+    "Helicopter",
+    "Glider",
+    "Drone",
+    "Rocket"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-024",
+   "q": "The full form of RPAS is:",
+   "options": [
+    "Remote Pilot Air System",
+    "Remotely Piloted Aircraft System",
+    "Remote Plane Air Service",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-025",
+   "q": "Fixed-wing drones are like:",
+   "options": [
+    "Helicopters",
+    "Airplanes",
+    "Cars",
+    "Boats"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-026",
+   "q": "Multirotor drones include:",
+   "options": [
+    "Jets",
+    "Quadcopters",
+    "Rockets",
+    "Gliders"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-027",
+   "q": "A quadcopter has:",
+   "options": [
+    "2 rotors",
+    "3 rotors",
+    "4 rotors",
+    "6 rotors"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-028",
+   "q": "Hexacopter has:",
+   "options": [
+    "4 rotors",
+    "5 rotors",
+    "6 rotors",
+    "8 rotors"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-029",
+   "q": "Hybrid drones combine:",
+   "options": [
+    "Ship + car",
+    "Fixed-wing + rotary-wing",
+    "Rocket + jet",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-030",
+   "q": "The part providing lift is:",
+   "options": [
+    "Battery",
+    "Camera",
+    "Propeller",
+    "GPS"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-031",
+   "q": "The brain of drone is:",
+   "options": [
+    "Motor",
+    "Battery",
+    "Flight controller",
+    "Camera"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-032",
+   "q": "Power source of drone:",
+   "options": [
+    "Fuel tank",
+    "Battery",
+    "Wings",
+    "GPS"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-033",
+   "q": "GPS is used for:",
+   "options": [
+    "Speed",
+    "Height",
+    "Navigation",
+    "Charging"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-034",
+   "q": "ESC stands for:",
+   "options": [
+    "Electronic Speed Control",
+    "Electronic Speed Controller",
+    "Engine Speed Control",
+    "Electric Sensor Control"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-035",
+   "q": "Drones are used in:",
+   "options": [
+    "Agriculture",
+    "Military",
+    "Surveillance",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-036",
+   "q": "In agriculture drones help in:",
+   "options": [
+    "Cooking",
+    "Spraying pesticides",
+    "Driving tractor",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-037",
+   "q": "Military drones are used for:",
+   "options": [
+    "Dance",
+    "Reconnaissance",
+    "Cooking",
+    "Cleaning"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-038",
+   "q": "Drones in disaster management:",
+   "options": [
+    "Entertainment",
+    "Rescue operations",
+    "Singing",
+    "Driving"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-039",
+   "q": "Drones are used for photography in:",
+   "options": [
+    "Films",
+    "Weddings",
+    "Surveys",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-040",
+   "q": "Drone rules in India are governed by:",
+   "options": [
+    "ISRO",
+    "DRDO",
+    "DGCA",
+    "NASA"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-041",
+   "q": "DGCA stands for:",
+   "options": [
+    "Drone General Control Authority",
+    "Directorate General of Civil Aviation",
+    "Digital General Control Agency",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-042",
+   "q": "Flying near airports is:",
+   "options": [
+    "Allowed",
+    "Prohibited",
+    "Encouraged",
+    "Free"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-043",
+   "q": "Maximum altitude (small drones):",
+   "options": [
+    "100 ft",
+    "200 ft",
+    "400 ft",
+    "1000 ft"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-044",
+   "q": "Permission for drone flying is required via:",
+   "options": [
+    "Mobile",
+    "Paper",
+    "Digital Sky Platform",
+    "None"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-045",
+   "q": "Payload means:",
+   "options": [
+    "Battery",
+    "Frame",
+    "Load carried",
+    "Wings"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-046",
+   "q": "Sensor for obstacle avoidance:",
+   "options": [
+    "GPS",
+    "Camera",
+    "Obstacle sensor",
+    "Battery"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-047",
+   "q": "Camera drones are mainly used for:",
+   "options": [
+    "Farming",
+    "Photography",
+    "Cooking",
+    "Driving"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-048",
+   "q": "Autopilot means:",
+   "options": [
+    "Manual control",
+    "Self-controlled flight",
+    "No control",
+    "Engine control"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-049",
+   "q": "Always maintain:",
+   "options": [
+    "Distance from people",
+    "Line of sight",
+    "Safe altitude",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-050",
+   "q": "Do not fly drone in:",
+   "options": [
+    "Open field",
+    "Playground",
+    "Restricted areas",
+    "Farm"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-051",
+   "q": "Weather condition for safe flying:",
+   "options": [
+    "Storm",
+    "Rain",
+    "Clear weather",
+    "Fog"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-052",
+   "q": "Before flying check:",
+   "options": [
+    "Battery",
+    "Signal",
+    "Weather",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-053",
+   "q": "Drone operator must:",
+   "options": [
+    "Ignore rules",
+    "Follow regulations",
+    "Fly anywhere",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-054",
+   "q": "Long endurance drones are usually:",
+   "options": [
+    "Multirotor",
+    "Fixed-wing",
+    "Mini drones",
+    "Toys"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-055",
+   "q": "VTOL means:",
+   "options": [
+    "Vertical Take Off and Landing",
+    "Vertical Take-Off and Landing",
+    "Variable Take Off",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-056",
+   "q": "Drone communication uses:",
+   "options": [
+    "Radio signals",
+    "GPS",
+    "Internet",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-057",
+   "q": "Real-time video is sent through:",
+   "options": [
+    "Battery",
+    "Motor",
+    "FPV system",
+    "Frame"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-058",
+   "q": "Range of drone depends on:",
+   "options": [
+    "Battery",
+    "Signal",
+    "Weather",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-059",
+   "q": "Small drones are called:",
+   "options": [
+    "Heavy UAV",
+    "Micro UAV",
+    "Large UAV",
+    "Jet UAV"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-060",
+   "q": "Military drones can be:",
+   "options": [
+    "Armed",
+    "Unarmed",
+    "Surveillance",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-061",
+   "q": "First drones were used in:",
+   "options": [
+    "Agriculture",
+    "Military",
+    "Cinema",
+    "Sports"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-062",
+   "q": "Drone battery type commonly used:",
+   "options": [
+    "Lead acid",
+    "Lithium Polymer (Li-Po)",
+    "Dry cell",
+    "Solar"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-063",
+   "q": "Propellers are connected to:",
+   "options": [
+    "Battery",
+    "Motor",
+    "GPS",
+    "Camera"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-064",
+   "q": "Drone without pilot is:",
+   "options": [
+    "Aircraft",
+    "UAV",
+    "Jet",
+    "Rocket"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-065",
+   "q": "Navigation system:",
+   "options": [
+    "Camera",
+    "GPS",
+    "Battery",
+    "Motor"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-066",
+   "q": "Drone speed controlled by:",
+   "options": [
+    "Battery",
+    "GPS",
+    "ESC",
+    "Camera"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-067",
+   "q": "Live monitoring is called:",
+   "options": [
+    "Recording",
+    "FPV",
+    "Editing",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-068",
+   "q": "Drone safety rule:",
+   "options": [
+    "Fly anywhere",
+    "Ignore weather",
+    "Avoid restricted zones",
+    "Fly near airports"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-069",
+   "q": "Drone used for mapping:",
+   "options": [
+    "Toy drone",
+    "Survey drone",
+    "Racing drone",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-070",
+   "q": "Racing drones are used for:",
+   "options": [
+    "Farming",
+    "Sports",
+    "Military",
+    "Rescue"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-071",
+   "q": "Drone frame is:",
+   "options": [
+    "Power source",
+    "Structure/body",
+    "Sensor",
+    "Camera"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-072",
+   "q": "Signals lost leads to:",
+   "options": [
+    "Faster flight",
+    "Loss of control",
+    "Better performance",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-073",
+   "q": "Drone laws ensure:",
+   "options": [
+    "Fun",
+    "Speed",
+    "Safety & security",
+    "Cost"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "DR5-074",
+   "q": "Drone weight categories include:",
+   "options": [
+    "Nano",
+    "Micro",
+    "Small",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "DR5-075",
+   "q": "Night flying requires:",
+   "options": [
+    "No rules",
+    "Special permission",
+    "Free access",
+    "None"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-076",
+   "q": "Drone registration is required for:",
+   "options": [
+    "Toys only",
+    "Most drones",
+    "None",
+    "Only big drones"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-077",
+   "q": "Camera in drone helps in:",
+   "options": [
+    "Charging",
+    "Capturing images/videos",
+    "Flying",
+    "Cooling"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "DR5-078",
+   "q": "Future of drones includes:",
+   "options": [
+    "Delivery",
+    "AI",
+    "Automation",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  }
+ ]
+}

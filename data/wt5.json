@@ -1,0 +1,609 @@
+{
+ "code": "WT5",
+ "subject": "Weapon Training",
+ "chapter": "WT V Range Procedure & Security of Range",
+ "certificate": "Both",
+ "source": "13 Weapon Training WT/WT V Range Procedure and Security of Range.pdf",
+ "questions": [
+  {
+   "id": "WT5-001",
+   "q": "The primary aim of range procedure is to:",
+   "options": [
+    "Increase ammunition expenditure",
+    "Ensure safe and orderly firing",
+    "Improve rifle weight",
+    "Increase firing speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-002",
+   "q": "Who is responsible for overall control of the firing range?",
+   "options": [
+    "Cadet Captain",
+    "Range Conducting Officer (RCO)",
+    "Section Commander",
+    "Store Keeper"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-003",
+   "q": "Before firing begins, the range must be:",
+   "options": [
+    "Decorated",
+    "Secured and declared safe",
+    "Painted",
+    "Watered"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-004",
+   "q": "Which flag indicates that firing is in progress?",
+   "options": [
+    "White Flag",
+    "Green Flag",
+    "Red Flag",
+    "Blue Flag"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "WT5-005",
+   "q": "The first priority on any firing range is:",
+   "options": [
+    "Speed",
+    "Safety",
+    "Competition",
+    "Accuracy"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-006",
+   "q": "All cadets must obey:",
+   "options": [
+    "Friends",
+    "Range orders",
+    "Spectators",
+    "Visitors"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-007",
+   "q": "Before entering the firing point, cadets should:",
+   "options": [
+    "Run quickly",
+    "Wait for permission",
+    "Carry targets",
+    "Load ammunition"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-008",
+   "q": "Who gives permission to begin firing?",
+   "options": [
+    "Coach",
+    "RCO",
+    "Marker",
+    "Storeman"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-009",
+   "q": "Ammunition is issued:",
+   "options": [
+    "Anytime",
+    "Only under authorized supervision",
+    "At home",
+    "Before reaching the range"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-010",
+   "q": "The muzzle should always point:",
+   "options": [
+    "Upward",
+    "Downward",
+    "Towards the target area",
+    "Towards the instructor"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "WT5-011",
+   "q": "Eye and ear protection should be:",
+   "options": [
+    "Optional",
+    "Used whenever required by range instructions",
+    "Worn only by instructors",
+    "Never used"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-012",
+   "q": "If an unsafe condition is noticed, the correct action is:",
+   "options": [
+    "Ignore it",
+    "Inform the Range Staff immediately",
+    "Continue firing",
+    "Leave quietly"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-013",
+   "q": "During firing, only authorized persons may enter:",
+   "options": [
+    "Waiting area",
+    "Firing point",
+    "Parking area",
+    "Office"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-014",
+   "q": "The target area must be:",
+   "options": [
+    "Visible and clear",
+    "Crowded",
+    "Near buildings",
+    "Open to visitors"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-015",
+   "q": "A cease-fire means:",
+   "options": [
+    "Fire faster",
+    "Stop firing immediately",
+    "Reload",
+    "Change position"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-016",
+   "q": "During a cease-fire, cadets should:",
+   "options": [
+    "Continue aiming",
+    "Follow the Range Officer's instructions",
+    "Leave the range without permission",
+    "Talk loudly"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-017",
+   "q": "Unauthorized handling of equipment is:",
+   "options": [
+    "Encouraged",
+    "Prohibited",
+    "Optional",
+    "Rewarded"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-018",
+   "q": "Before firing starts, the range should be checked for:",
+   "options": [
+    "Decorations",
+    "Safety and clearance",
+    "Trees only",
+    "Vehicles only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-019",
+   "q": "The firing point should remain:",
+   "options": [
+    "Disciplined and orderly",
+    "Crowded",
+    "Noisy",
+    "Uncontrolled"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-020",
+   "q": "Cadets should report any problem to:",
+   "options": [
+    "Visitors",
+    "Range Staff",
+    "Friends",
+    "Parents"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-021",
+   "q": "The danger area must remain:",
+   "options": [
+    "Open to all",
+    "Completely clear of people",
+    "Used for parking",
+    "Used for practice drill"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-022",
+   "q": "Who ensures range discipline?",
+   "options": [
+    "Spectators",
+    "Range Staff",
+    "Media",
+    "Storekeeper"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-023",
+   "q": "A firing detail consists of:",
+   "options": [
+    "A group assigned to fire",
+    "Spectators",
+    "Visitors",
+    "Drivers"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-024",
+   "q": "Range documentation is maintained to:",
+   "options": [
+    "Waste paper",
+    "Keep official firing records",
+    "Decorate files",
+    "Count uniforms"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-025",
+   "q": "Cadets should arrive at the range:",
+   "options": [
+    "Late",
+    "On time",
+    "After firing",
+    "Anytime"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-026",
+   "q": "The safety briefing is conducted:",
+   "options": [
+    "Before firing",
+    "After lunch",
+    "At home",
+    "During travel"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-027",
+   "q": "Instructions on the range are normally given by:",
+   "options": [
+    "Range Staff",
+    "Visitors",
+    "Family members",
+    "Media"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-028",
+   "q": "Cadets should remain:",
+   "options": [
+    "Alert and attentive",
+    "Distracted",
+    "Careless",
+    "Noisy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-029",
+   "q": "Range security prevents:",
+   "options": [
+    "Unauthorized entry",
+    "Rain",
+    "Wind",
+    "Sunlight"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-030",
+   "q": "Targets should be checked:",
+   "options": [
+    "Only after permission",
+    "During firing",
+    "Without informing anyone",
+    "Anytime"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-031",
+   "q": "Discipline on the range ensures:",
+   "options": [
+    "Safety",
+    "Delay",
+    "Confusion",
+    "Noise"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-032",
+   "q": "Safety signs are meant to:",
+   "options": [
+    "Decorate the range",
+    "Warn and guide personnel",
+    "Entertain visitors",
+    "Mark parking"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-033",
+   "q": "The range boundary should be:",
+   "options": [
+    "Clearly marked",
+    "Hidden",
+    "Ignored",
+    "Broken"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-034",
+   "q": "Communication on the range should be:",
+   "options": [
+    "Clear and prompt",
+    "Loud and confusing",
+    "Ignored",
+    "Optional"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-035",
+   "q": "Every cadet must know:",
+   "options": [
+    "Range Standing Orders",
+    "Movie timings",
+    "Sports results",
+    "School timetable"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-036",
+   "q": "The waiting area is meant for:",
+   "options": [
+    "Cadets awaiting their turn",
+    "Visitors only",
+    "Vehicles",
+    "Storage"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-037",
+   "q": "Unauthorized movement on the range is:",
+   "options": [
+    "Allowed",
+    "Not permitted",
+    "Rewarded",
+    "Encouraged"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-038",
+   "q": "Good range security helps prevent:",
+   "options": [
+    "Accidents",
+    "Rain",
+    "Wind",
+    "Heat"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-039",
+   "q": "The purpose of supervision is:",
+   "options": [
+    "Ensure safety and discipline",
+    "Increase noise",
+    "Reduce attendance",
+    "Delay firing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-040",
+   "q": "Cadets should maintain:",
+   "options": [
+    "Proper discipline",
+    "Loud talking",
+    "Carelessness",
+    "Disorder"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-041",
+   "q": "Safety is the responsibility of:",
+   "options": [
+    "Everyone on the range",
+    "Only the RCO",
+    "Only coaches",
+    "Only cadets"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-042",
+   "q": "Visitors should:",
+   "options": [
+    "Follow range rules",
+    "Enter firing points freely",
+    "Distract cadets",
+    "Ignore instructions"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-043",
+   "q": "Before leaving the range, records should be:",
+   "options": [
+    "Ignored",
+    "Completed",
+    "Torn",
+    "Burned"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "WT5-044",
+   "q": "The range should be inspected:",
+   "options": [
+    "Before firing",
+    "Never",
+    "After a week",
+    "Only during rain"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-045",
+   "q": "Safe conduct on the range reflects:",
+   "options": [
+    "Good discipline",
+    "Carelessness",
+    "Fear",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-046",
+   "q": "Range orders are:",
+   "options": [
+    "Mandatory",
+    "Optional",
+    "Temporary suggestions",
+    "Unimportant"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-047",
+   "q": "Security personnel ensure:",
+   "options": [
+    "Safe access control",
+    "Entertainment",
+    "Food supply",
+    "Weather reports"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-048",
+   "q": "Cadets must remain within:",
+   "options": [
+    "Authorized areas",
+    "Any place they like",
+    "Parking area",
+    "Outside the range"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-049",
+   "q": "The success of range firing depends mainly on:",
+   "options": [
+    "Safety and discipline",
+    "Noise",
+    "Luck",
+    "Weather only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "WT5-050",
+   "q": "The most important principle of range procedure is:",
+   "options": [
+    "Fast firing",
+    "Safety first",
+    "Competition",
+    "High scores"
+   ],
+   "answer": "B",
+   "status": "original"
+  }
+ ]
+}
