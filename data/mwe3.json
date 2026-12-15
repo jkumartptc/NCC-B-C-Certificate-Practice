@@ -1,0 +1,573 @@
+{
+ "code": "MWE3",
+ "subject": "Military Weapons & Equipment",
+ "chapter": "MWE III Modern Trends in Weapon Systems & Ammunition",
+ "certificate": "Both",
+ "source": "5 Military Weapons  Equipment/MWE–III Modern Trends In Weapon Systems  Ammunition.pdf",
+ "questions": [
+  {
+   "id": "MWE3-001",
+   "q": "Directed Energy Weapons (DEWs) primarily use:",
+   "options": [
+    "Chemical explosives",
+    "Nuclear reactions",
+    "Focused energy beams",
+    "Ballistic projectiles"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-002",
+   "q": "Which DRDO system is designed for AI-based battlefield awareness?",
+   "options": [
+    "Daksh",
+    "CIDSS",
+    "Prachand",
+    "Netra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-003",
+   "q": "The main advantage of Precision Guided Munitions (PGMs) is:",
+   "options": [
+    "Low weight",
+    "Silent operation",
+    "High precision targeting",
+    "Long endurance"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-004",
+   "q": "Which of the following is an example of a laser-guided bomb used by India?",
+   "options": [
+    "BrahMos",
+    "Sudarshan",
+    "Harop",
+    "Netra"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-005",
+   "q": "Loitering munitions are capable of:",
+   "options": [
+    "Carrying troops",
+    "Hovering over target areas before attack",
+    "Launching satellites",
+    "Detecting submarines"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-006",
+   "q": "Which loitering munition is currently used by the Indian Armed Forces?",
+   "options": [
+    "Nagastra-1",
+    "Agni-V",
+    "Pinaka",
+    "Akash"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-007",
+   "q": "The Harop system combines the features of:",
+   "options": [
+    "Tank and artillery",
+    "Drone and missile",
+    "Radar and satellite",
+    "Rifle and grenade"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-008",
+   "q": "The DRDO-developed robot used for bomb disposal is:",
+   "options": [
+    "Rudra",
+    "Daksh",
+    "Prachand",
+    "Heron"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-009",
+   "q": "What does IoMT stand for?",
+   "options": [
+    "Internet of Modern Technology",
+    "Internet of Military Things",
+    "Integrated Military Technology",
+    "Intelligent Monitoring Technology"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-010",
+   "q": "Which system enables real-time battlefield connectivity among military units?",
+   "options": [
+    "IoMT",
+    "MPATGM",
+    "FRCV",
+    "CIWS"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-011",
+   "q": "Cyber warfare includes:",
+   "options": [
+    "Horse-mounted attacks",
+    "Chemical warfare only",
+    "Offensive and defensive digital operations",
+    "Conventional artillery firing"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-012",
+   "q": "Which Indian system is used for internet surveillance?",
+   "options": [
+    "Prachand",
+    "Netra",
+    "Daksh",
+    "CIDSS"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-013",
+   "q": "Additive manufacturing in defence mainly refers to:",
+   "options": [
+    "Missile launching",
+    "Drone navigation",
+    "3D printing technology",
+    "Radar tracking"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-014",
+   "q": "One major benefit of additive manufacturing is:",
+   "options": [
+    "Increased troop deployment",
+    "On-demand production of parts",
+    "Air defence capability",
+    "Faster missile speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-015",
+   "q": "FRCV is intended to replace:",
+   "options": [
+    "T-90 tanks",
+    "BMP vehicles",
+    "T-72 tanks",
+    "Arjun tanks"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-016",
+   "q": "The full form of FRCV is:",
+   "options": [
+    "Fast Response Combat Vehicle",
+    "Future-Ready Combat Vehicle",
+    "Forward Recon Combat Vehicle",
+    "Fully Robotic Combat Vehicle"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-017",
+   "q": "ATAGS is a:",
+   "options": [
+    "Fighter aircraft",
+    "Missile defence system",
+    "Artillery gun system",
+    "Drone surveillance system"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-018",
+   "q": "The caliber of ATAGS is:",
+   "options": [
+    "105 mm",
+    "120 mm",
+    "130 mm",
+    "155 mm"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-019",
+   "q": "Which system provides mobile air defence support to mechanized forces?",
+   "options": [
+    "CADET",
+    "MPATGM",
+    "FRCV",
+    "Daksh"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-020",
+   "q": "CADET is integrated with:",
+   "options": [
+    "Netra",
+    "Akashteer",
+    "BrahMos",
+    "Pinaka"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-021",
+   "q": "Sudarshan CIWS is mainly used for:",
+   "options": [
+    "Anti-submarine warfare",
+    "Close-range air defence",
+    "Tank transportation",
+    "Satellite communication"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-022",
+   "q": "HAL’s Prachand is a:",
+   "options": [
+    "Main battle tank",
+    "Reconnaissance drone",
+    "Attack helicopter",
+    "Missile launcher"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-023",
+   "q": "Which helicopter is specially designed for high-altitude operations?",
+   "options": [
+    "Chetak",
+    "Prachand",
+    "Dhruv",
+    "Mi-17"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-024",
+   "q": "MPATGM is designed for:",
+   "options": [
+    "Naval warfare",
+    "Anti-aircraft operations",
+    "Anti-tank operations",
+    "Cyber warfare"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-025",
+   "q": "MPATGM uses which guidance technology?",
+   "options": [
+    "Radar homing",
+    "Infrared fire-and-forget",
+    "GPS navigation",
+    "Manual wire guidance"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-026",
+   "q": "Directed Energy Weapons are effective against:",
+   "options": [
+    "Drones and missiles",
+    "Tanks only",
+    "Submarines only",
+    "Infantry rifles"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-027",
+   "q": "The primary role of AI-based situational awareness systems is:",
+   "options": [
+    "Cooking supplies",
+    "Entertainment",
+    "Battlefield intelligence and decision-making",
+    "Ammunition transport"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-028",
+   "q": "Which of the following is an advantage of military robotics?",
+   "options": [
+    "Increased fuel usage",
+    "Reduced soldier casualties",
+    "Limited mobility",
+    "Slower response time"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-029",
+   "q": "The control range of Daksh robot is approximately:",
+   "options": [
+    "50 meters",
+    "100 meters",
+    "500 meters",
+    "5 kilometers"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-030",
+   "q": "Which missile is launched from helicopters for anti-tank operations?",
+   "options": [
+    "HELINA",
+    "Agni",
+    "Akash",
+    "Trishul"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-031",
+   "q": "The Smart Anti-Airfield Weapon (SAAW) is used for:",
+   "options": [
+    "Destroying submarines",
+    "Precision targeting of enemy runways",
+    "Transporting ammunition",
+    "Radar communication"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-032",
+   "q": "Which technology provides soldiers with real-time 3D battlefield maps?",
+   "options": [
+    "Augmented Reality systems",
+    "Additive Manufacturing",
+    "Ballistic missiles",
+    "Sonar systems"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-033",
+   "q": "Which system uses deep learning and computer vision?",
+   "options": [
+    "CIDSS",
+    "Daksh",
+    "FRCV",
+    "MPATGM"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-034",
+   "q": "What is one key feature of loitering munitions?",
+   "options": [
+    "Carrying troops",
+    "Autonomous target engagement",
+    "Long-range naval operations",
+    "Underwater surveillance"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-035",
+   "q": "The primary role of drones in modern warfare is:",
+   "options": [
+    "Farming",
+    "Weather forecasting",
+    "Surveillance and precision strikes",
+    "Civil transport"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-036",
+   "q": "Which of the following is a combat drone capability?",
+   "options": [
+    "Real-time intelligence gathering",
+    "Water purification",
+    "Cargo shipping",
+    "Medical surgery"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-037",
+   "q": "Which organization is responsible for many indigenous defence technologies in India?",
+   "options": [
+    "ISRO",
+    "DRDO",
+    "BHEL",
+    "ONGC"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-038",
+   "q": "The Sudarshan CIWS is comparable to which foreign system?",
+   "options": [
+    "Patriot",
+    "Phalanx CIWS",
+    "Leopard 2",
+    "Abrams"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-039",
+   "q": "The Prachand helicopter is developed by:",
+   "options": [
+    "BEL",
+    "HAL",
+    "DRDO",
+    "ISRO"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-040",
+   "q": "Which technology reduces logistical burdens through local manufacturing?",
+   "options": [
+    "IoMT",
+    "Additive Manufacturing",
+    "Cyber Warfare",
+    "Directed Energy Weapons"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-041",
+   "q": "What is the endurance of Harop loitering munition?",
+   "options": [
+    "30 minutes",
+    "2 hours",
+    "6 hours",
+    "12 hours"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-042",
+   "q": "Which system enhances network-centric warfare capabilities in India?",
+   "options": [
+    "Tactical Communication System (TCS)",
+    "MPATGM",
+    "Prachand",
+    "Daksh"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-043",
+   "q": "AI-enabled systems help commanders by:",
+   "options": [
+    "Replacing soldiers completely",
+    "Improving tactical decisions",
+    "Reducing ammunition stock",
+    "Slowing communication"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-044",
+   "q": "The primary purpose of cyber defence systems is:",
+   "options": [
+    "Tank production",
+    "Protecting military data and communications",
+    "Launching missiles",
+    "Manufacturing rifles"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-045",
+   "q": "Which of the following is an indigenous artillery system?",
+   "options": [
+    "ATAGS",
+    "Patriot",
+    "HIMARS",
+    "Javelin"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-046",
+   "q": "Which feature makes MPATGM suitable for infantry units?",
+   "options": [
+    "Heavy armour",
+    "Lightweight portability",
+    "Naval deployment",
+    "Long runway requirement"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "MWE3-047",
+   "q": "Which statement best describes modern warfare technologies?",
+   "options": [
+    "They reduce battlefield awareness",
+    "They increase manual operations only",
+    "They improve precision, automation, and survivability",
+    "They eliminate the need for soldiers completely"
+   ],
+   "answer": "C",
+   "status": "original"
+  }
+ ]
+}

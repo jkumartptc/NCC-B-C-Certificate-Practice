@@ -185,6 +185,26 @@
      "file": "data/mc3.json"
     }
    ]
+  },
+  {
+   "name": "Military Weapons & Equipment",
+   "chapters": [
+    {
+     "code": "MWE1",
+     "title": "MWE I Organisation of an Infantry Battalion & Its Weapons",
+     "file": "data/mwe1.json"
+    },
+    {
+     "code": "MWE2",
+     "title": "MWE II Military Weapons & Equipment",
+     "file": "data/mwe2.json"
+    },
+    {
+     "code": "MWE3",
+     "title": "MWE III Modern Trends in Weapon Systems & Ammunition",
+     "file": "data/mwe3.json"
+    }
+   ]
   }
  ]
 }
