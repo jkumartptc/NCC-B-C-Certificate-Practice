@@ -1,0 +1,1797 @@
+{
+ "code": "CS1",
+ "subject": "Cyber Science",
+ "chapter": "CS I",
+ "certificate": "Both",
+ "source": "8 Cyber Science/CS I.pdf",
+ "questions": [
+  {
+   "id": "CS1-001",
+   "q": "What is cybersecurity?",
+   "options": [
+    "Designing software",
+    "Protecting devices and networks from digital attacks",
+    "Playing online games",
+    "Using social media"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-002",
+   "q": "Cybersecurity helps in protecting:",
+   "options": [
+    "Only computers",
+    "Only mobile phones",
+    "Devices, networks, and programs",
+    "Only emails"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-003",
+   "q": "The main purpose of cybersecurity is to:",
+   "options": [
+    "Increase internet speed",
+    "Prevent unauthorized access and damage",
+    "Reduce electricity consumption",
+    "Improve graphics"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-004",
+   "q": "Cyber threats mainly affect:",
+   "options": [
+    "Only businesses",
+    "Only students",
+    "Anyone using digital devices",
+    "Only hackers"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-005",
+   "q": "Which of the following is NOT a use of digital devices?",
+   "options": [
+    "Completing schoolwork",
+    "Playing games",
+    "Cooking food",
+    "Managing finances"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-006",
+   "q": "India achieved the fastest rollout of:",
+   "options": [
+    "4G",
+    "Wi-Fi",
+    "5G",
+    "Satellite internet"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-007",
+   "q": "India completed 5G rollout across how many service areas?",
+   "options": [
+    "10",
+    "15",
+    "22",
+    "30"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-008",
+   "q": "Time taken for India's 5G rollout:",
+   "options": [
+    "1 year",
+    "2 years",
+    "9 months",
+    "6 months"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-009",
+   "q": "Bharat 6G Vision document is developed by:",
+   "options": [
+    "Ministry of Defence",
+    "Ministry of Communications",
+    "Ministry of Education",
+    "ISRO"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-010",
+   "q": "Bharat 6G Alliance aims to:",
+   "options": [
+    "Sell mobile phones",
+    "Develop 6G technology",
+    "Improve gaming",
+    "Reduce internet usage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-011",
+   "q": "Smartphones and tablets are examples of:",
+   "options": [
+    "IoT devices",
+    "Mobile devices",
+    "Computers",
+    "CCTV"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-012",
+   "q": "Laptops and desktops fall under:",
+   "options": [
+    "Mobile devices",
+    "Computers",
+    "IoT devices",
+    "Networks"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-013",
+   "q": "Smartwatches are an example of:",
+   "options": [
+    "Computers",
+    "IoT devices",
+    "CCTV",
+    "Mobile apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-014",
+   "q": "Alexa and Google Home are:",
+   "options": [
+    "Computers",
+    "IoT devices",
+    "CCTV",
+    "Tablets"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-015",
+   "q": "CCTV systems today are:",
+   "options": [
+    "Offline devices",
+    "Internet-connected",
+    "Manual",
+    "Analog only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-016",
+   "q": "A strong password should include:",
+   "options": [
+    "Only letters",
+    "Only numbers",
+    "Letters, numbers, and symbols",
+    "Only symbols"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-017",
+   "q": "Minimum recommended length of password:",
+   "options": [
+    "4 characters",
+    "6 characters",
+    "8 characters",
+    "12 characters"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-018",
+   "q": "Two-Factor Authentication (2FA) provides:",
+   "options": [
+    "Faster login",
+    "Extra layer of security",
+    "Free internet",
+    "Backup storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-019",
+   "q": "Antivirus software helps to:",
+   "options": [
+    "Increase speed",
+    "Detect and block threats",
+    "Play games",
+    "Store data"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-020",
+   "q": "Software updates are important because they:",
+   "options": [
+    "Add games",
+    "Fix security vulnerabilities",
+    "Delete files",
+    "Slow devices"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-021",
+   "q": "Data backup helps in:",
+   "options": [
+    "Increasing storage",
+    "Recovering lost data",
+    "Deleting viruses",
+    "Improving speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-022",
+   "q": "Backup can be stored in:",
+   "options": [
+    "Cloud services",
+    "External storage",
+    "Both (a) and (b)",
+    "Only RAM"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-023",
+   "q": "Clicking unknown links can:",
+   "options": [
+    "Improve speed",
+    "Cause cyber threats",
+    "Charge battery",
+    "Install games"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-024",
+   "q": "Social media links should be:",
+   "options": [
+    "Clicked immediately",
+    "Ignored always",
+    "Opened cautiously",
+    "Shared"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-025",
+   "q": "Emails may contain:",
+   "options": [
+    "Only messages",
+    "Only images",
+    "Potential threats",
+    "Only links"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-026",
+   "q": "Google Play Protect is used for:",
+   "options": [
+    "Gaming",
+    "Scanning harmful apps",
+    "Charging phone",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-027",
+   "q": "Apps should be installed from:",
+   "options": [
+    "Any website",
+    "Google Play Store",
+    "Friends",
+    "Bluetooth"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-028",
+   "q": "Sideloading apps increases:",
+   "options": [
+    "Speed",
+    "Security",
+    "Risk of malware",
+    "Storage"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-029",
+   "q": "Android updates help in:",
+   "options": [
+    "Gaming",
+    "Security improvement",
+    "Data deletion",
+    "Charging"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-030",
+   "q": "Google Play Protect is:",
+   "options": [
+    "External app",
+    "Built-in feature",
+    "Paid service",
+    "Hardware"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-031",
+   "q": "iOS devices can be secured using:",
+   "options": [
+    "Password only",
+    "Face ID or passcode",
+    "SIM lock",
+    "Wi-Fi"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-032",
+   "q": "‘Find My iPhone’ helps to:",
+   "options": [
+    "Charge phone",
+    "Locate lost device",
+    "Delete apps",
+    "Install updates"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-033",
+   "q": "‘Find My iPhone’ can:",
+   "options": [
+    "Only locate",
+    "Lock and erase device",
+    "Only ring phone",
+    "Only update apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-034",
+   "q": "App permissions should be:",
+   "options": [
+    "Ignored",
+    "Fully allowed",
+    "Limited to necessity",
+    "Disabled always"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-035",
+   "q": "Location access should be given:",
+   "options": [
+    "To all apps",
+    "Only necessary apps",
+    "To no apps",
+    "Randomly"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-036",
+   "q": "Cybersecurity is similar to:",
+   "options": [
+    "Cooking",
+    "Locking doors for safety",
+    "Driving",
+    "Studying"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-037",
+   "q": "Digital attacks can:",
+   "options": [
+    "Improve devices",
+    "Damage systems",
+    "Increase storage",
+    "Clean files"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-038",
+   "q": "IoT devices are vulnerable because they:",
+   "options": [
+    "Are expensive",
+    "Are connected to internet",
+    "Are small",
+    "Are fast"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-039",
+   "q": "CCTV cameras are vulnerable due to:",
+   "options": [
+    "Size",
+    "Internet connectivity",
+    "Cost",
+    "Shape"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-040",
+   "q": "Cyber threats mainly target:",
+   "options": [
+    "Hardware",
+    "Software and data",
+    "Furniture",
+    "Books"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-041",
+   "q": "Strong passwords should include:",
+   "options": [
+    "Only uppercase letters",
+    "Mix of characters",
+    "Only numbers",
+    "Only symbols"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-042",
+   "q": "Sharing passwords is:",
+   "options": [
+    "Safe",
+    "Recommended",
+    "Risky",
+    "Necessary"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-043",
+   "q": "Updating apps regularly:",
+   "options": [
+    "Reduces security",
+    "Improves security",
+    "Deletes apps",
+    "Slows device"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-044",
+   "q": "Antivirus software is used to:",
+   "options": [
+    "Store files",
+    "Detect malware",
+    "Charge device",
+    "Connect internet"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-045",
+   "q": "Backup protects against:",
+   "options": [
+    "Data loss",
+    "Virus creation",
+    "Faster speed",
+    "Network issues"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-046",
+   "q": "Smartphones store:",
+   "options": [
+    "Only contacts",
+    "Personal information",
+    "Only photos",
+    "Only apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-047",
+   "q": "Cybersecurity is important because:",
+   "options": [
+    "Devices are expensive",
+    "Data is valuable",
+    "Internet is fast",
+    "Apps are free"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-048",
+   "q": "Internet-connected devices include:",
+   "options": [
+    "Only computers",
+    "Only mobiles",
+    "IoT devices",
+    "Only tablets"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS1-049",
+   "q": "Cyber attacks can:",
+   "options": [
+    "Improve apps",
+    "Steal information",
+    "Charge battery",
+    "Clean storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-050",
+   "q": "Safe browsing includes:",
+   "options": [
+    "Clicking all links",
+    "Avoiding suspicious links",
+    "Sharing passwords",
+    "Ignoring updates"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-051",
+   "q": "Phishing is:",
+   "options": [
+    "Stealing hardware",
+    "Fake messages to steal data",
+    "Encrypting files",
+    "Tracking location"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-052",
+   "q": "Phishing mainly targets:",
+   "options": [
+    "Devices",
+    "Personal information",
+    "Software",
+    "Internet speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-053",
+   "q": "Malware stands for:",
+   "options": [
+    "Mobile software",
+    "Malicious software",
+    "Manual software",
+    "Managed software"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-054",
+   "q": "Which is NOT malware?",
+   "options": [
+    "Virus",
+    "Worm",
+    "Ransomware",
+    "Firewall"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS1-055",
+   "q": "Spyware is used to:",
+   "options": [
+    "Protect devices",
+    "Collect user information secretly",
+    "Increase speed",
+    "Block ads"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-056",
+   "q": "Keyloggers are a type of:",
+   "options": [
+    "Antivirus",
+    "Spyware",
+    "Firewall",
+    "Encryption"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-057",
+   "q": "Ransomware:",
+   "options": [
+    "Deletes files",
+    "Locks files for money",
+    "Improves security",
+    "Scans viruses"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-058",
+   "q": "Adware mainly:",
+   "options": [
+    "Deletes files",
+    "Shows unwanted ads",
+    "Encrypts data",
+    "Blocks apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-059",
+   "q": "DoS attack aims to:",
+   "options": [
+    "Steal data",
+    "Crash servers",
+    "Encrypt files",
+    "Monitor users"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-060",
+   "q": "Social engineering involves:",
+   "options": [
+    "Coding",
+    "Manipulating people",
+    "Encryption",
+    "Networking"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-061",
+   "q": "Credential stuffing uses:",
+   "options": [
+    "New passwords",
+    "Stolen credentials",
+    "Antivirus",
+    "Firewalls"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-062",
+   "q": "Man-in-the-middle attack involves:",
+   "options": [
+    "Direct hacking",
+    "Intercepting communication",
+    "Destroying devices",
+    "Installing apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-063",
+   "q": "Zero-day exploit targets:",
+   "options": [
+    "Old software",
+    "Unpatched vulnerabilities",
+    "Antivirus",
+    "Hardware"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-064",
+   "q": "Bots in DoS attacks are used to:",
+   "options": [
+    "Protect systems",
+    "Overload servers",
+    "Encrypt files",
+    "Store data"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-065",
+   "q": "Fake bank emails are examples of:",
+   "options": [
+    "Malware",
+    "Phishing",
+    "Spyware",
+    "VPN"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-066",
+   "q": "Primary target of attackers:",
+   "options": [
+    "Hardware",
+    "Personal information",
+    "Monitor",
+    "Battery"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-067",
+   "q": "Malicious apps replace:",
+   "options": [
+    "Operating system",
+    "Useful apps",
+    "Antivirus",
+    "Hardware"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-068",
+   "q": "Location tracking risk arises from:",
+   "options": [
+    "Cameras",
+    "Apps",
+    "Battery",
+    "Speakers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-069",
+   "q": "Microphone misuse can:",
+   "options": [
+    "Improve sound",
+    "Record private info",
+    "Charge device",
+    "Update apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-070",
+   "q": "Camera hacking leads to:",
+   "options": [
+    "Better photos",
+    "Privacy breach",
+    "Faster internet",
+    "Storage increase"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-071",
+   "q": "Privacy breach means:",
+   "options": [
+    "Faster internet",
+    "Unauthorized data access",
+    "App updates",
+    "Storage increase"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-072",
+   "q": "Data theft involves:",
+   "options": [
+    "Deleting files",
+    "Stealing personal data",
+    "Charging device",
+    "Installing apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-073",
+   "q": "Identity fraud involves:",
+   "options": [
+    "Device damage",
+    "Using stolen identity",
+    "Slow internet",
+    "Virus removal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-074",
+   "q": "Data theft can lead to:",
+   "options": [
+    "Better performance",
+    "Unauthorized purchases",
+    "Faster speed",
+    "App installation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-075",
+   "q": "Identity fraud can result in:",
+   "options": [
+    "Improved security",
+    "Criminal misuse",
+    "Data backup",
+    "Software update"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-076",
+   "q": "Public Wi-Fi is:",
+   "options": [
+    "Safe always",
+    "Risky if unsecured",
+    "Fast always",
+    "Free always"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-077",
+   "q": "Weak passwords:",
+   "options": [
+    "Improve security",
+    "Increase risk",
+    "Delete data",
+    "Encrypt files"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-078",
+   "q": "Social media oversharing leads to:",
+   "options": [
+    "Safety",
+    "Exploitation",
+    "Speed",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-079",
+   "q": "Hackers exploit:",
+   "options": [
+    "Strong passwords",
+    "Weak systems",
+    "Antivirus",
+    "Encryption"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-080",
+   "q": "Privacy breaches can cause:",
+   "options": [
+    "Data recovery",
+    "Identity theft",
+    "Faster speed",
+    "App updates"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-081",
+   "q": "Default router passwords are:",
+   "options": [
+    "Secure",
+    "Easily guessable",
+    "Encrypted",
+    "Hidden"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-082",
+   "q": "WPA3 is used for:",
+   "options": [
+    "Gaming",
+    "Wi-Fi encryption",
+    "Charging",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-083",
+   "q": "Guest networks:",
+   "options": [
+    "Reduce speed",
+    "Improve security",
+    "Delete data",
+    "Block users"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-084",
+   "q": "Monitoring devices helps:",
+   "options": [
+    "Increase speed",
+    "Detect unauthorized access",
+    "Delete apps",
+    "Install software"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-085",
+   "q": "Router password should be:",
+   "options": [
+    "Default",
+    "Unique",
+    "Simple",
+    "Shared"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-086",
+   "q": "Using same password for all accounts is:",
+   "options": [
+    "Safe",
+    "Risky",
+    "Fast",
+    "Required"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-087",
+   "q": "Fake emails are used for:",
+   "options": [
+    "Updates",
+    "Phishing",
+    "Backup",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-088",
+   "q": "Social media accounts should be:",
+   "options": [
+    "Public",
+    "Private",
+    "Open",
+    "Shared"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-089",
+   "q": "Accept friend requests from:",
+   "options": [
+    "Anyone",
+    "Known persons",
+    "Strangers",
+    "Bots"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-090",
+   "q": "Email attachments should be:",
+   "options": [
+    "Opened immediately",
+    "Checked carefully",
+    "Deleted always",
+    "Ignored"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-091",
+   "q": "Firewalls:",
+   "options": [
+    "Block malicious traffic",
+    "Increase speed",
+    "Store data",
+    "Encrypt files"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-092",
+   "q": "VPN hides:",
+   "options": [
+    "Data",
+    "Location",
+    "Password",
+    "Files"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-093",
+   "q": "Secure file sharing requires:",
+   "options": [
+    "Public platforms",
+    "Trusted platforms",
+    "Unknown links",
+    "Free apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-094",
+   "q": "VPN prevents:",
+   "options": [
+    "Speed",
+    "Tracking",
+    "Updates",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-095",
+   "q": "Firewalls control:",
+   "options": [
+    "Apps",
+    "Network traffic",
+    "Storage",
+    "Battery"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-096",
+   "q": "Cloud encryption ensures:",
+   "options": [
+    "Speed",
+    "Security",
+    "Storage",
+    "Updates"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-097",
+   "q": "2FA adds:",
+   "options": [
+    "Speed",
+    "Security layer",
+    "Storage",
+    "Apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-098",
+   "q": "Access logs show:",
+   "options": [
+    "Storage",
+    "User activity",
+    "Speed",
+    "Updates"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-099",
+   "q": "BitLocker is used for:",
+   "options": [
+    "Gaming",
+    "Encryption",
+    "Charging",
+    "Storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-100",
+   "q": "FileVault is used in:",
+   "options": [
+    "Windows",
+    "Mac",
+    "Android",
+    "Linux"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-101",
+   "q": "Backup prevents:",
+   "options": [
+    "Virus",
+    "Data loss",
+    "Speed loss",
+    "Battery drain"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-102",
+   "q": "NAS stands for:",
+   "options": [
+    "Network Attached Storage",
+    "Network Access System",
+    "New App Storage",
+    "Network Admin System"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-103",
+   "q": "NAS firmware should be:",
+   "options": [
+    "Ignored",
+    "Updated",
+    "Deleted",
+    "Shared"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-104",
+   "q": "Email storage should avoid:",
+   "options": [
+    "Important data",
+    "Games",
+    "Apps",
+    "Updates"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-105",
+   "q": "TLS is used for:",
+   "options": [
+    "Encryption",
+    "Storage",
+    "Speed",
+    "Gaming"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-106",
+   "q": "App permissions should be:",
+   "options": [
+    "Fully allowed",
+    "Limited",
+    "Ignored",
+    "Shared"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-107",
+   "q": "Location tracking should be:",
+   "options": [
+    "Always on",
+    "Disabled if unnecessary",
+    "Ignored",
+    "Shared"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-108",
+   "q": "Social media privacy setting should be:",
+   "options": [
+    "Public",
+    "Private",
+    "Open",
+    "Shared"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-109",
+   "q": "Avoid sharing:",
+   "options": [
+    "Games",
+    "Sensitive info",
+    "Apps",
+    "Photos"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-110",
+   "q": "Personal info includes:",
+   "options": [
+    "Name",
+    "Address",
+    "Phone number",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS1-111",
+   "q": "Think before clicking:",
+   "options": [
+    "Always click",
+    "Be cautious",
+    "Ignore",
+    "Share"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-112",
+   "q": "HTTPS indicates:",
+   "options": [
+    "Fast site",
+    "Secure connection",
+    "Free access",
+    "Public network"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-113",
+   "q": "Public Wi-Fi should be used:",
+   "options": [
+    "Freely",
+    "Carefully",
+    "Always",
+    "Never"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-114",
+   "q": "Devices should be:",
+   "options": [
+    "Unlocked",
+    "Locked",
+    "Shared",
+    "Open"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-115",
+   "q": "Antivirus helps:",
+   "options": [
+    "Increase speed",
+    "Block threats",
+    "Store data",
+    "Encrypt files"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-116",
+   "q": "Awareness helps:",
+   "options": [
+    "Reduce risks",
+    "Increase threats",
+    "Delete data",
+    "Slow system"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-117",
+   "q": "Responsibility for security lies with:",
+   "options": [
+    "Government",
+    "User",
+    "Company",
+    "Internet"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-118",
+   "q": "Cyber awareness helps:",
+   "options": [
+    "Safety",
+    "Speed",
+    "Storage",
+    "Gaming"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-119",
+   "q": "Regular updates ensure:",
+   "options": [
+    "Security",
+    "Speed",
+    "Storage",
+    "Charging"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-120",
+   "q": "Proactive steps help:",
+   "options": [
+    "Prevent threats",
+    "Increase threats",
+    "Delete data",
+    "Slow devices"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-121",
+   "q": "Phishing emails look:",
+   "options": [
+    "Fake",
+    "Real",
+    "Slow",
+    "Broken"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-122",
+   "q": "Malware can:",
+   "options": [
+    "Protect",
+    "Damage device",
+    "Charge battery",
+    "Increase speed"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-123",
+   "q": "Spyware records:",
+   "options": [
+    "Files",
+    "Keystrokes",
+    "Photos",
+    "Apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-124",
+   "q": "DoS attacks affect:",
+   "options": [
+    "Hardware",
+    "Servers",
+    "Battery",
+    "Apps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-125",
+   "q": "Social engineering targets:",
+   "options": [
+    "Devices",
+    "People",
+    "Networks",
+    "Software"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-126",
+   "q": "VPN protects:",
+   "options": [
+    "Location",
+    "Files",
+    "Apps",
+    "Battery"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-127",
+   "q": "Firewall blocks:",
+   "options": [
+    "Traffic",
+    "Storage",
+    "Apps",
+    "Files"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-128",
+   "q": "Backup is needed for:",
+   "options": [
+    "Speed",
+    "Recovery",
+    "Gaming",
+    "Updates"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-129",
+   "q": "Encryption ensures:",
+   "options": [
+    "Safety",
+    "Speed",
+    "Storage",
+    "Updates"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-130",
+   "q": "Password reuse is:",
+   "options": [
+    "Safe",
+    "Risky",
+    "Fast",
+    "Required"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-131",
+   "q": "Weak passwords lead to:",
+   "options": [
+    "Better privacy",
+    "Increased security risk",
+    "Faster browsing",
+    "More storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-132",
+   "q": "Connecting to public Wi-Fi without protection may expose your:",
+   "options": [
+    "Wallpaper",
+    "Data",
+    "Charger",
+    "Battery health"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-133",
+   "q": "Which of the following is considered sensitive personal information?",
+   "options": [
+    "Bank account details",
+    "Contact information",
+    "Passwords",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS1-134",
+   "q": "Secure file sharing should be done using:",
+   "options": [
+    "Trusted platforms",
+    "Any random website",
+    "Unsecured apps",
+    "Public chat groups"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-135",
+   "q": "Privacy settings mainly help in:",
+   "options": [
+    "Protecting personal information",
+    "Increasing internet speed",
+    "Improving battery life",
+    "Making apps free"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-136",
+   "q": "Posting too much personal information on social media may lead to:",
+   "options": [
+    "Better security",
+    "Exploitation by cybercriminals",
+    "Improved privacy",
+    "Stronger passwords"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-137",
+   "q": "A NAS device should be protected by using:",
+   "options": [
+    "Strong admin credentials",
+    "Weak passwords",
+    "Public access",
+    "No firewall"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-138",
+   "q": "Old emails should be deleted regularly in order to:",
+   "options": [
+    "Reduce potential risks",
+    "Improve photo quality",
+    "Increase spam",
+    "Slow down attackers"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-139",
+   "q": "A secure website connection is usually identified by:",
+   "options": [
+    "http",
+    "https",
+    "ftp",
+    "smtp"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-140",
+   "q": "Locking your phone or computer helps prevent:",
+   "options": [
+    "Unauthorized access",
+    "Software updates",
+    "Wi-Fi signals",
+    "Screen brightness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-141",
+   "q": "Monitoring access logs helps in:",
+   "options": [
+    "Identifying who accessed your files",
+    "Increasing internet speed",
+    "Improving sound quality",
+    "Charging devices faster"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-142",
+   "q": "Default passwords on routers are usually:",
+   "options": [
+    "Very secure",
+    "Easy to find online",
+    "Different for everyone",
+    "Impossible to change"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS1-143",
+   "q": "Malware usually infects:",
+   "options": [
+    "Devices and systems",
+    "Furniture",
+    "Printed books",
+    "Offline notebooks"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-144",
+   "q": "Data theft may result in:",
+   "options": [
+    "Fraud",
+    "Better network performance",
+    "Improved privacy",
+    "Faster login"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-145",
+   "q": "Identity fraud is carried out using:",
+   "options": [
+    "Stolen personal information",
+    "Strong encryption",
+    "Antivirus software",
+    "Guest network access"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-146",
+   "q": "App permissions should always be:",
+   "options": [
+    "Controlled carefully",
+    "Allowed to all apps",
+    "Ignored completely",
+    "Shared publicly"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-147",
+   "q": "Cloud storage security can be improved by using:",
+   "options": [
+    "Encryption",
+    "Weak passwords",
+    "Public sharing",
+    "Default settings only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-148",
+   "q": "Social media accounts should ideally be kept:",
+   "options": [
+    "Private",
+    "Public to everyone",
+    "Open without password",
+    "Shared with strangers"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS1-149",
+   "q": "The overall aim of cybersecurity is to ensure:",
+   "options": [
+    "Digital safety",
+    "More advertisements",
+    "Unlimited data usage",
+    "Free applications"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

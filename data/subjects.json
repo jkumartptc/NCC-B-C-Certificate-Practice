@@ -205,6 +205,121 @@
      "file": "data/mwe3.json"
     }
    ]
+  },
+  {
+   "name": "Personality Development",
+   "chapters": [
+    {
+     "code": "PD1",
+     "title": "PDLS I Introduction to Personality Development",
+     "file": "data/pd1.json"
+    },
+    {
+     "code": "PD2",
+     "title": "PDLS II Personality Development, Posture, Bearing & Turnout",
+     "file": "data/pd2.json"
+    },
+    {
+     "code": "PD3",
+     "title": "PDLS III Practice for Group Discussion",
+     "file": "data/pd3.json"
+    },
+    {
+     "code": "PD4",
+     "title": "PDLS IV Public Speaking Skills",
+     "file": "data/pd4.json"
+    },
+    {
+     "code": "PD5",
+     "title": "PDLS V Analytical and Logical Reasoning",
+     "file": "data/pd5.json"
+    }
+   ]
+  },
+  {
+   "name": "Cyber Science",
+   "chapters": [
+    {
+     "code": "CS1",
+     "title": "CS I",
+     "file": "data/cs1.json"
+    },
+    {
+     "code": "CS2",
+     "title": "CS II",
+     "file": "data/cs2.json"
+    },
+    {
+     "code": "CS3",
+     "title": "CS III",
+     "file": "data/cs3.json"
+    },
+    {
+     "code": "CS4",
+     "title": "CS IV",
+     "file": "data/cs4.json"
+    },
+    {
+     "code": "CS5",
+     "title": "CS V",
+     "file": "data/cs5.json"
+    }
+   ]
+  },
+  {
+   "name": "Career Counselling",
+   "chapters": [
+    {
+     "code": "CC1",
+     "title": "CC I Options After Graduation",
+     "file": "data/cc1.json"
+    },
+    {
+     "code": "CC2",
+     "title": "CC II SSB Process and Interview Skills",
+     "file": "data/cc2.json"
+    },
+    {
+     "code": "CC3",
+     "title": "CC III Career in Armed Forces, CAPF, Merchant Navy & Civil",
+     "file": "data/cc3.json"
+    }
+   ]
+  },
+  {
+   "name": "Innovation Concept",
+   "chapters": [
+    {
+     "code": "IC1",
+     "title": "IC I Creative Thinking & Introduction to Innovation",
+     "file": "data/ic1.json"
+    },
+    {
+     "code": "IC2",
+     "title": "IC II Application and Benefits of Innovation",
+     "file": "data/ic2.json"
+    }
+   ]
+  },
+  {
+   "name": "Morale & Ethics",
+   "chapters": [
+    {
+     "code": "ME1",
+     "title": "ME I Moral Values and Ethics",
+     "file": "data/me1.json"
+    },
+    {
+     "code": "ME2",
+     "title": "ME II Moral Values and Ethics",
+     "file": "data/me2.json"
+    },
+    {
+     "code": "ME3",
+     "title": "ME III Honour Code",
+     "file": "data/me3.json"
+    }
+   ]
   }
  ]
 }

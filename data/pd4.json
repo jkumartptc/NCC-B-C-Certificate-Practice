@@ -1,0 +1,597 @@
+{
+ "code": "PD4",
+ "subject": "Personality Development",
+ "chapter": "PDLS IV Public Speaking Skills",
+ "certificate": "Both",
+ "source": "7 Personality Development/PDLS IV Public Speaking Skills.pdf",
+ "questions": [
+  {
+   "id": "PD4-001",
+   "q": "Public speaking means:",
+   "options": [
+    "Speaking only to friends",
+    "Speaking effectively before an audience",
+    "Writing an essay",
+    "Reading silently"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD4-002",
+   "q": "The most important quality of a speaker is:",
+   "options": [
+    "Confidence",
+    "Anger",
+    "Laziness",
+    "Fear"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-003",
+   "q": "Before delivering a speech, you should:",
+   "options": [
+    "Ignore the topic",
+    "Prepare and practice",
+    "Speak without thinking",
+    "Copy others completely"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD4-004",
+   "q": "Eye contact with the audience helps to:",
+   "options": [
+    "Build confidence and connection",
+    "Confuse listeners",
+    "End the speech quickly",
+    "Avoid communication"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-005",
+   "q": "A good speech should have:",
+   "options": [
+    "No structure",
+    "Introduction, body and conclusion",
+    "Only introduction",
+    "Only conclusion"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD4-006",
+   "q": "The purpose of an introduction is to:",
+   "options": [
+    "Bore the audience",
+    "Grab attention",
+    "End the speech",
+    "Read notes only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD4-007",
+   "q": "Speaking too fast may:",
+   "options": [
+    "Improve understanding",
+    "Make the speech difficult to follow",
+    "Increase confidence",
+    "Impress everyone"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD4-008",
+   "q": "Body language includes:",
+   "options": [
+    "Gestures and posture",
+    "Writing skills",
+    "Typing speed",
+    "Painting"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-009",
+   "q": "A good public speaker should:",
+   "options": [
+    "Speak clearly",
+    "Shout unnecessarily",
+    "Use rude language",
+    "Avoid eye contact"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-010",
+   "q": "Nervousness before speaking is:",
+   "options": [
+    "Normal",
+    "Impossible",
+    "Dangerous",
+    "Permanent"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-011",
+   "q": "The best way to reduce stage fear is:",
+   "options": [
+    "Practice regularly",
+    "Skip preparation",
+    "Avoid speaking",
+    "Panic"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-012",
+   "q": "Voice modulation means:",
+   "options": [
+    "Changing tone and pitch effectively",
+    "Speaking in one tone",
+    "Whispering always",
+    "Shouting continuously"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-013",
+   "q": "Which is a good opening for a speech?",
+   "options": [
+    "A relevant quote",
+    "An unrelated joke",
+    "Long silence",
+    "Reading the dictionary"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-014",
+   "q": "A speaker should always:",
+   "options": [
+    "Respect the audience",
+    "Insult listeners",
+    "Ignore questions",
+    "Speak carelessly"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-015",
+   "q": "Good pronunciation improves:",
+   "options": [
+    "Communication",
+    "Confusion",
+    "Stage fear",
+    "Silence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-016",
+   "q": "Gestures should be:",
+   "options": [
+    "Natural",
+    "Excessive",
+    "Violent",
+    "None"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-017",
+   "q": "Which is not a communication skill?",
+   "options": [
+    "Listening",
+    "Speaking",
+    "Sleeping",
+    "Questioning"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "PD4-018",
+   "q": "The conclusion of a speech should:",
+   "options": [
+    "Summarize key points",
+    "Introduce a new topic",
+    "Confuse listeners",
+    "Continue endlessly"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-019",
+   "q": "A good speaker should avoid:",
+   "options": [
+    "Filler words like \"um\" repeatedly",
+    "Clear speech",
+    "Practice",
+    "Confidence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-020",
+   "q": "Public speaking develops:",
+   "options": [
+    "Leadership qualities",
+    "Fear only",
+    "Weakness",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-021",
+   "q": "Speaking with confidence creates:",
+   "options": [
+    "Trust",
+    "Doubt",
+    "Confusion",
+    "Anger"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-022",
+   "q": "During a speech, your posture should be:",
+   "options": [
+    "Straight and balanced",
+    "Slouching",
+    "Careless",
+    "Sleeping"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-023",
+   "q": "Active listening means:",
+   "options": [
+    "Paying full attention",
+    "Ignoring the speaker",
+    "Talking continuously",
+    "Daydreaming"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-024",
+   "q": "Which of these is a visual aid?",
+   "options": [
+    "Chart",
+    "Whisper",
+    "Silence",
+    "Gesture only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-025",
+   "q": "Public speaking helps improve:",
+   "options": [
+    "Self-confidence",
+    "Fear",
+    "Laziness",
+    "Weak memory only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-026",
+   "q": "The first impression is usually created by:",
+   "options": [
+    "Appearance and greeting",
+    "Silence",
+    "Complaints",
+    "Arguments"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-027",
+   "q": "A speech should be:",
+   "options": [
+    "Relevant to the topic",
+    "Unrelated",
+    "Meaningless",
+    "Too lengthy without purpose"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-028",
+   "q": "While answering questions, a speaker should:",
+   "options": [
+    "Remain calm and polite",
+    "Get angry",
+    "Ignore everyone",
+    "Leave immediately"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-029",
+   "q": "Which is an effective communication barrier?",
+   "options": [
+    "Noise",
+    "Attention",
+    "Clarity",
+    "Listening"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-030",
+   "q": "A good speech should be:",
+   "options": [
+    "Clear and concise",
+    "Confusing",
+    "Unorganized",
+    "Too complicated"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-031",
+   "q": "Audience analysis means:",
+   "options": [
+    "Understanding the listeners",
+    "Ignoring listeners",
+    "Criticizing listeners",
+    "Avoiding listeners"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-032",
+   "q": "Which quality is essential for leadership?",
+   "options": [
+    "Communication skills",
+    "Laziness",
+    "Carelessness",
+    "Fear"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-033",
+   "q": "Confidence should not become:",
+   "options": [
+    "Overconfidence",
+    "Preparation",
+    "Practice",
+    "Respect"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-034",
+   "q": "The best way to end a speech is with:",
+   "options": [
+    "A strong closing message",
+    "Walking away suddenly",
+    "Apologizing repeatedly",
+    "Reading unrelated notes"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-035",
+   "q": "Public speaking mainly improves:",
+   "options": [
+    "Communication skills",
+    "Handwriting only",
+    "Typing only",
+    "Drawing only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-036",
+   "q": "Which is a positive body language?",
+   "options": [
+    "Smiling naturally",
+    "Folding arms angrily",
+    "Looking at the floor always",
+    "Turning away from the audience"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-037",
+   "q": "Practice helps improve:",
+   "options": [
+    "Fluency",
+    "Fear",
+    "Confusion",
+    "Hesitation only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-038",
+   "q": "Which is important before speaking?",
+   "options": [
+    "Knowing the audience",
+    "Ignoring the topic",
+    "Memorizing without understanding",
+    "Speaking randomly"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-039",
+   "q": "A confident speaker usually:",
+   "options": [
+    "Maintains eye contact",
+    "Looks away constantly",
+    "Speaks unclearly",
+    "Avoids the audience"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-040",
+   "q": "Communication is successful when:",
+   "options": [
+    "The message is understood",
+    "Nobody listens",
+    "Only the speaker talks",
+    "Everyone is confused"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-041",
+   "q": "Which is a sign of active speaking?",
+   "options": [
+    "Clear voice",
+    "Mumbling",
+    "Whispering always",
+    "Silence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-042",
+   "q": "During public speaking, time management is:",
+   "options": [
+    "Important",
+    "Unnecessary",
+    "Impossible",
+    "Harmful"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-043",
+   "q": "A speaker should avoid:",
+   "options": [
+    "Offensive language",
+    "Respectful words",
+    "Clear ideas",
+    "Logical points"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-044",
+   "q": "The purpose of public speaking is to:",
+   "options": [
+    "Inform, inspire or persuade",
+    "Waste time",
+    "Create confusion",
+    "Avoid communication"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-045",
+   "q": "Which quality attracts listeners?",
+   "options": [
+    "Enthusiasm",
+    "Boredom",
+    "Negativity",
+    "Anger"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-046",
+   "q": "Feedback after a speech helps to:",
+   "options": [
+    "Improve performance",
+    "Increase mistakes",
+    "Reduce learning",
+    "Stop speaking"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-047",
+   "q": "A speaker should use examples to:",
+   "options": [
+    "Explain ideas clearly",
+    "Confuse the audience",
+    "Waste time",
+    "Change the topic"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-048",
+   "q": "The key to becoming a better public speaker is:",
+   "options": [
+    "Continuous practice",
+    "Avoiding speeches",
+    "Fear",
+    "Guesswork"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD4-049",
+   "q": "Public speaking is an important skill for NCC cadets because it develops:",
+   "options": [
+    "Leadership, confidence and communication",
+    "Laziness",
+    "Fear of audiences",
+    "Poor teamwork"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

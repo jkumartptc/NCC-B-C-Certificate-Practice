@@ -1,0 +1,609 @@
+{
+ "code": "ME1",
+ "subject": "Morale & Ethics",
+ "chapter": "ME I Moral Values and Ethics",
+ "certificate": "Both",
+ "source": "6 Morale and Ethics/ME I Moral Values and Ethics.pdf",
+ "questions": [
+  {
+   "id": "ME1-001",
+   "q": "Moral values are principles that help us to:",
+   "options": [
+    "Earn more money",
+    "Distinguish right from wrong",
+    "Win every competition",
+    "Avoid responsibility"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME1-002",
+   "q": "Ethics mainly refers to:",
+   "options": [
+    "Physical fitness",
+    "Rules of moral conduct",
+    "Entertainment",
+    "Financial planning"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME1-003",
+   "q": "Honesty means:",
+   "options": [
+    "Speaking and acting truthfully",
+    "Hiding facts",
+    "Cheating for success",
+    "Ignoring duties"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-004",
+   "q": "Integrity means:",
+   "options": [
+    "Doing the right thing even when no one is watching",
+    "Following friends blindly",
+    "Avoiding work",
+    "Breaking rules"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-005",
+   "q": "Which value is most important for an NCC Cadet?",
+   "options": [
+    "Discipline",
+    "Laziness",
+    "Carelessness",
+    "Selfishness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-006",
+   "q": "Respect should be shown towards:",
+   "options": [
+    "Only elders",
+    "Only officers",
+    "Everyone",
+    "Only friends"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "ME1-007",
+   "q": "Responsibility means:",
+   "options": [
+    "Avoiding duties",
+    "Accepting and performing assigned duties sincerely",
+    "Depending on others",
+    "Ignoring rules"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME1-008",
+   "q": "Empathy means:",
+   "options": [
+    "Feeling and understanding others' emotions",
+    "Laughing at others",
+    "Being selfish",
+    "Avoiding people"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-009",
+   "q": "A person with good moral values is usually:",
+   "options": [
+    "Trustworthy",
+    "Dishonest",
+    "Careless",
+    "Arrogant"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-010",
+   "q": "Courage means:",
+   "options": [
+    "Acting with confidence despite fear",
+    "Running away from every challenge",
+    "Telling lies",
+    "Being careless"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-011",
+   "q": "Fairness means:",
+   "options": [
+    "Treating everyone equally and justly",
+    "Supporting only friends",
+    "Showing favoritism",
+    "Ignoring justice"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-012",
+   "q": "Compassion is:",
+   "options": [
+    "Showing kindness and concern for others",
+    "Being rude",
+    "Being selfish",
+    "Ignoring suffering"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-013",
+   "q": "Self-discipline helps a cadet to:",
+   "options": [
+    "Achieve goals",
+    "Waste time",
+    "Break rules",
+    "Ignore training"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-014",
+   "q": "Which value promotes teamwork?",
+   "options": [
+    "Cooperation",
+    "Jealousy",
+    "Ego",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-015",
+   "q": "Loyalty means:",
+   "options": [
+    "Being faithful to duty and nation",
+    "Cheating others",
+    "Ignoring responsibilities",
+    "Breaking promises"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-016",
+   "q": "Patriotism means:",
+   "options": [
+    "Love and devotion towards one's country",
+    "Loving only oneself",
+    "Ignoring national symbols",
+    "Disrespecting laws"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-017",
+   "q": "Ethical behaviour creates:",
+   "options": [
+    "Trust",
+    "Fear",
+    "Confusion",
+    "Conflict"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-018",
+   "q": "Which is an example of ethical conduct?",
+   "options": [
+    "Returning a lost wallet",
+    "Keeping someone else's money",
+    "Cheating in exams",
+    "Giving false information"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-019",
+   "q": "NCC teaches cadets to become:",
+   "options": [
+    "Responsible citizens",
+    "Selfish individuals",
+    "Careless workers",
+    "Undisciplined persons"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-020",
+   "q": "Truthfulness is a part of:",
+   "options": [
+    "Honesty",
+    "Jealousy",
+    "Anger",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-021",
+   "q": "Respect for diversity means:",
+   "options": [
+    "Accepting people of different backgrounds",
+    "Discriminating against others",
+    "Ignoring cultures",
+    "Creating conflicts"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-022",
+   "q": "Which quality helps resolve conflicts peacefully?",
+   "options": [
+    "Tolerance",
+    "Anger",
+    "Hatred",
+    "Violence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-023",
+   "q": "A leader should always demonstrate:",
+   "options": [
+    "Integrity",
+    "Dishonesty",
+    "Partiality",
+    "Arrogance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-024",
+   "q": "Ethical leadership inspires:",
+   "options": [
+    "Trust and confidence",
+    "Fear and hatred",
+    "Corruption",
+    "Indiscipline"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-025",
+   "q": "Respecting public property is an example of:",
+   "options": [
+    "Civic responsibility",
+    "Negligence",
+    "Irresponsibility",
+    "Misuse"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-026",
+   "q": "Which value encourages helping disaster victims?",
+   "options": [
+    "Compassion",
+    "Greed",
+    "Anger",
+    "Pride"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-027",
+   "q": "Keeping promises reflects:",
+   "options": [
+    "Reliability",
+    "Carelessness",
+    "Dishonesty",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-028",
+   "q": "Which of these weakens moral character?",
+   "options": [
+    "Corruption",
+    "Honesty",
+    "Discipline",
+    "Kindness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-029",
+   "q": "Ethical decisions are based on:",
+   "options": [
+    "Right principles",
+    "Personal gain only",
+    "Fear alone",
+    "Popular opinion only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-030",
+   "q": "Which quality is essential during NCC camps?",
+   "options": [
+    "Team spirit",
+    "Selfishness",
+    "Carelessness",
+    "Indiscipline"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-031",
+   "q": "Respecting women's dignity reflects:",
+   "options": [
+    "Gender sensitivity",
+    "Discrimination",
+    "Harassment",
+    "Bias"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-032",
+   "q": "Which value helps prevent corruption?",
+   "options": [
+    "Integrity",
+    "Greed",
+    "Dishonesty",
+    "Favouritism"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-033",
+   "q": "A good citizen follows:",
+   "options": [
+    "Laws and rules",
+    "Rumours",
+    "Illegal activities",
+    "Unethical practices"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-034",
+   "q": "Moral courage means:",
+   "options": [
+    "Standing for what is right",
+    "Remaining silent against injustice",
+    "Supporting wrong actions",
+    "Avoiding responsibility"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-035",
+   "q": "Which value strengthens national unity?",
+   "options": [
+    "Mutual respect",
+    "Hatred",
+    "Violence",
+    "Intolerance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-036",
+   "q": "Ethical use of social media means:",
+   "options": [
+    "Sharing truthful and respectful content",
+    "Spreading fake news",
+    "Cyberbullying",
+    "Posting offensive messages"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-037",
+   "q": "A disciplined cadet is:",
+   "options": [
+    "Punctual and responsible",
+    "Lazy and careless",
+    "Irregular in attendance",
+    "Uncooperative"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-038",
+   "q": "Which is a sign of good character?",
+   "options": [
+    "Keeping one's word",
+    "Breaking promises",
+    "Lying frequently",
+    "Ignoring duties"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-039",
+   "q": "Respect for elders reflects:",
+   "options": [
+    "Good values",
+    "Arrogance",
+    "Disobedience",
+    "Negligence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-040",
+   "q": "Ethical behaviour at school includes:",
+   "options": [
+    "Not cheating in examinations",
+    "Copying answers",
+    "Damaging property",
+    "Bullying classmates"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-041",
+   "q": "Which value promotes peace in society?",
+   "options": [
+    "Tolerance",
+    "Hatred",
+    "Violence",
+    "Revenge"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-042",
+   "q": "Helping a teammate without expecting a reward shows:",
+   "options": [
+    "Selflessness",
+    "Selfishness",
+    "Pride",
+    "Jealousy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-043",
+   "q": "Which value improves public trust?",
+   "options": [
+    "Honesty",
+    "Corruption",
+    "Deception",
+    "Greed"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-044",
+   "q": "The NCC motto \"Unity and Discipline\" promotes:",
+   "options": [
+    "National character",
+    "Selfish behaviour",
+    "Indiscipline",
+    "Rivalry"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-045",
+   "q": "A morally responsible person accepts:",
+   "options": [
+    "Accountability for actions",
+    "Excuses for mistakes",
+    "Dishonesty",
+    "Negligence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-046",
+   "q": "Ethical behaviour in public life leads to:",
+   "options": [
+    "Good governance",
+    "Corruption",
+    "Disorder",
+    "Injustice"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-047",
+   "q": "Which value is essential while serving the nation?",
+   "options": [
+    "Dedication",
+    "Carelessness",
+    "Laziness",
+    "Dishonesty"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-048",
+   "q": "Moral values are mainly learned from:",
+   "options": [
+    "Family, school and society",
+    "Television only",
+    "Internet only",
+    "Friends only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-049",
+   "q": "The best way to develop good ethics is through:",
+   "options": [
+    "Practice and good habits",
+    "Ignoring values",
+    "Breaking rules",
+    "Following bad examples"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME1-050",
+   "q": "The ultimate aim of moral values and ethics is to:",
+   "options": [
+    "Build responsible citizens with good character",
+    "Gain unfair advantages",
+    "Create conflicts",
+    "Ignore social responsibility"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

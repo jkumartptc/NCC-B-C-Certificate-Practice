@@ -1,0 +1,597 @@
+{
+ "code": "PD2",
+ "subject": "Personality Development",
+ "chapter": "PDLS II Personality Development, Posture, Bearing & Turnout",
+ "certificate": "Both",
+ "source": "7 Personality Development/PDLS II Personality Development, Posture, Bearing  Turnout.pdf",
+ "questions": [
+  {
+   "id": "PD2-001",
+   "q": "Personality development refers to:",
+   "options": [
+    "Physical growth only",
+    "Overall development of an individual",
+    "Academic performance only",
+    "Financial growth"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-002",
+   "q": "Which quality is most important in personality development?",
+   "options": [
+    "Discipline",
+    "Laziness",
+    "Carelessness",
+    "Negligence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-003",
+   "q": "Self-confidence helps a person to:",
+   "options": [
+    "Avoid responsibility",
+    "Face challenges positively",
+    "Ignore others",
+    "Waste time"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-004",
+   "q": "A positive attitude leads to:",
+   "options": [
+    "Better performance",
+    "Poor teamwork",
+    "Fear",
+    "Failure"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-005",
+   "q": "Good communication skills improve:",
+   "options": [
+    "Misunderstanding",
+    "Leadership and teamwork",
+    "Isolation",
+    "Anger"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-006",
+   "q": "Which quality is essential for an NCC cadet?",
+   "options": [
+    "Indiscipline",
+    "Honesty",
+    "Carelessness",
+    "Arrogance"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-007",
+   "q": "Leadership means:",
+   "options": [
+    "Giving orders only",
+    "Inspiring and guiding others",
+    "Avoiding work",
+    "Criticizing everyone"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-008",
+   "q": "Time management helps in:",
+   "options": [
+    "Wasting time",
+    "Completing tasks efficiently",
+    "Sleeping more",
+    "Delaying work"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-009",
+   "q": "A confident person usually:",
+   "options": [
+    "Avoids speaking",
+    "Speaks clearly and politely",
+    "Shouts at others",
+    "Remains silent always"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-010",
+   "q": "Personality is influenced by:",
+   "options": [
+    "Behaviour and attitude",
+    "Clothes only",
+    "Money only",
+    "Height only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-011",
+   "q": "Posture means:",
+   "options": [
+    "Way of standing or sitting",
+    "Uniform colour",
+    "Voice pitch",
+    "Hair style"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-012",
+   "q": "Correct standing posture includes:",
+   "options": [
+    "Bent shoulders",
+    "Straight back",
+    "Bent knees",
+    "Tilted head"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-013",
+   "q": "Good posture improves:",
+   "options": [
+    "Confidence and health",
+    "Laziness",
+    "Weakness",
+    "Stress"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-014",
+   "q": "While standing, feet should generally be:",
+   "options": [
+    "Crossed",
+    "Together as instructed",
+    "Wide apart always",
+    "Uneven"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-015",
+   "q": "Slouching is:",
+   "options": [
+    "Good posture",
+    "Poor posture",
+    "Military posture",
+    "Parade position"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-016",
+   "q": "Good posture reflects:",
+   "options": [
+    "Confidence",
+    "Carelessness",
+    "Fear",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-017",
+   "q": "Bearing refers to:",
+   "options": [
+    "Personal appearance and conduct",
+    "Hair colour",
+    "Shoe size",
+    "Age"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-018",
+   "q": "Good bearing shows:",
+   "options": [
+    "Discipline and confidence",
+    "Fear",
+    "Confusion",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-019",
+   "q": "A cadet's bearing should be:",
+   "options": [
+    "Alert and smart",
+    "Lazy",
+    "Untidy",
+    "Careless"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-020",
+   "q": "Good bearing creates:",
+   "options": [
+    "Positive impression",
+    "Negative impression",
+    "Confusion",
+    "Anger"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-021",
+   "q": "Turnout means:",
+   "options": [
+    "Overall appearance in uniform",
+    "Attendance only",
+    "Haircut only",
+    "Parade ground only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-022",
+   "q": "A good turnout requires:",
+   "options": [
+    "Clean uniform",
+    "Dirty shoes",
+    "Untidy dress",
+    "Wrinkled clothes"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-023",
+   "q": "Boots should always be:",
+   "options": [
+    "Muddy",
+    "Well-polished",
+    "Torn",
+    "Wet"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "PD2-024",
+   "q": "A properly worn beret should be:",
+   "options": [
+    "Neat and correctly positioned",
+    "Hanging loosely",
+    "Folded in pocket",
+    "Backward"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-025",
+   "q": "Uniform should always be:",
+   "options": [
+    "Clean and well-fitted",
+    "Dirty",
+    "Oversized only",
+    "Torn"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-026",
+   "q": "Hair should be:",
+   "options": [
+    "Neatly groomed",
+    "Untidy",
+    "Long and messy",
+    "Dyed brightly"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-027",
+   "q": "Personal hygiene is important because it:",
+   "options": [
+    "Prevents illness and improves appearance",
+    "Wastes time",
+    "Reduces confidence",
+    "Is unnecessary"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-028",
+   "q": "A cadet should maintain:",
+   "options": [
+    "Clean nails",
+    "Dirty hands",
+    "Long dirty nails",
+    "Untidy appearance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-029",
+   "q": "Eye contact during conversation indicates:",
+   "options": [
+    "Confidence",
+    "Fear",
+    "Laziness",
+    "Anger"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-030",
+   "q": "Respectful behaviour is a sign of:",
+   "options": [
+    "Good personality",
+    "Weakness",
+    "Fear",
+    "Laziness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-031",
+   "q": "Teamwork develops:",
+   "options": [
+    "Cooperation",
+    "Selfishness",
+    "Isolation",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-032",
+   "q": "Body language includes:",
+   "options": [
+    "Gestures and expressions",
+    "Marks only",
+    "Attendance only",
+    "Uniform only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-033",
+   "q": "A smiling face generally reflects:",
+   "options": [
+    "Friendliness",
+    "Anger",
+    "Fear",
+    "Sadness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-034",
+   "q": "Which is a sign of self-discipline?",
+   "options": [
+    "Punctuality",
+    "Carelessness",
+    "Laziness",
+    "Irresponsibility"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-035",
+   "q": "Confidence is built through:",
+   "options": [
+    "Practice and preparation",
+    "Avoiding work",
+    "Sleeping all day",
+    "Complaining"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-036",
+   "q": "Good manners include:",
+   "options": [
+    "Saying \"Please\" and \"Thank You\"",
+    "Interrupting others",
+    "Shouting",
+    "Ignoring elders"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-037",
+   "q": "A leader should be:",
+   "options": [
+    "Responsible",
+    "Selfish",
+    "Arrogant",
+    "Careless"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-038",
+   "q": "Which is part of military bearing?",
+   "options": [
+    "Alertness",
+    "Slouching",
+    "Sleeping on duty",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-039",
+   "q": "Turnout reflects:",
+   "options": [
+    "Discipline",
+    "Laziness",
+    "Negligence",
+    "Fear"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-040",
+   "q": "Good posture helps reduce:",
+   "options": [
+    "Back pain",
+    "Confidence",
+    "Energy",
+    "Concentration"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-041",
+   "q": "A cadet should always greet seniors:",
+   "options": [
+    "Respectfully",
+    "Rudely",
+    "Casually",
+    "Never"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-042",
+   "q": "Which is not a personality trait?",
+   "options": [
+    "Honesty",
+    "Discipline",
+    "Shoe colour",
+    "Confidence"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "PD2-043",
+   "q": "Positive thinking encourages:",
+   "options": [
+    "Better decision-making",
+    "Fear",
+    "Laziness",
+    "Failure"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-044",
+   "q": "Proper turnout creates:",
+   "options": [
+    "Professional image",
+    "Poor impression",
+    "Confusion",
+    "Neglect"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-045",
+   "q": "Cleanliness is a part of:",
+   "options": [
+    "Personal hygiene",
+    "Indiscipline",
+    "Carelessness",
+    "Weakness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-046",
+   "q": "Confidence and discipline together improve:",
+   "options": [
+    "Personality",
+    "Weakness",
+    "Laziness",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-047",
+   "q": "Which is the best example of bearing?",
+   "options": [
+    "Walking confidently with proper posture",
+    "Walking carelessly",
+    "Running without discipline",
+    "Looking down continuously"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-048",
+   "q": "A smart NCC cadet is identified by:",
+   "options": [
+    "Good turnout and disciplined behaviour",
+    "Dirty uniform",
+    "Careless attitude",
+    "Poor communication"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "PD2-049",
+   "q": "The ultimate aim of personality development in NCC is to:",
+   "options": [
+    "Develop disciplined, confident and responsible citizens",
+    "Win every competition only",
+    "Wear a uniform only",
+    "Increase physical strength only"
+   ],
+   "answer": "A",
+   "status": "reworded"
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "code": "CC3",
+ "subject": "Career Counselling",
+ "chapter": "CC III Career in Armed Forces, CAPF, Merchant Navy & Civil",
+ "certificate": "Both",
+ "source": "9 Career Counselling/CC III Career in Armed Forces CAPFMerchant NavyCiv.pdf",
+ "questions": [
+  {
+   "id": "CC3-001",
+   "q": "Which organization is responsible for the defence of India's land borders?",
+   "options": [
+    "Indian Navy",
+    "Indian Army",
+    "Indian Air Force",
+    "Coast Guard"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-002",
+   "q": "Which force protects India's maritime boundaries?",
+   "options": [
+    "BSF",
+    "CRPF",
+    "Indian Navy",
+    "CISF"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC3-003",
+   "q": "The primary role of the Indian Air Force is to:",
+   "options": [
+    "Guard borders on land",
+    "Conduct air operations",
+    "Maintain law and order",
+    "Fight forest fires"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-004",
+   "q": "NDA stands for:",
+   "options": [
+    "National Defence Academy",
+    "National Development Academy",
+    "National Defence Authority",
+    "Naval Defence Academy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-005",
+   "q": "CDS examination is conducted by:",
+   "options": [
+    "SSC",
+    "UPSC",
+    "NTA",
+    "State PSC"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-006",
+   "q": "Which CAPF guards India's international borders with Pakistan and Bangladesh?",
+   "options": [
+    "CRPF",
+    "BSF",
+    "ITBP",
+    "CISF"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-007",
+   "q": "ITBP primarily guards the border with:",
+   "options": [
+    "Pakistan",
+    "Nepal",
+    "China",
+    "Bangladesh"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC3-008",
+   "q": "Which CAPF protects airports and vital installations?",
+   "options": [
+    "CISF",
+    "BSF",
+    "CRPF",
+    "SSB"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-009",
+   "q": "CRPF mainly assists in:",
+   "options": [
+    "Maritime security",
+    "Internal security",
+    "Air defence",
+    "Railway security"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-010",
+   "q": "SSB guards the borders with:",
+   "options": [
+    "Nepal and Bhutan",
+    "Pakistan",
+    "China only",
+    "Sri Lanka"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-011",
+   "q": "Assam Rifles primarily operates in:",
+   "options": [
+    "Western India",
+    "North-East India",
+    "South India",
+    "Central India"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-012",
+   "q": "Merchant Navy is mainly associated with:",
+   "options": [
+    "Defence operations",
+    "Commercial shipping",
+    "Air transport",
+    "Rail transport"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-013",
+   "q": "A Merchant Navy officer works on:",
+   "options": [
+    "Warships only",
+    "Cargo and passenger ships",
+    "Helicopters",
+    "Submarines only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-014",
+   "q": "DG Shipping functions under the Ministry of:",
+   "options": [
+    "Defence",
+    "Ports, Shipping and Waterways",
+    "Home Affairs",
+    "Civil Aviation"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-015",
+   "q": "Commercial pilots require a:",
+   "options": [
+    "Driving Licence",
+    "Commercial Pilot Licence (CPL)",
+    "NCC Certificate only",
+    "Boat Licence"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-016",
+   "q": "Civil Aviation deals with:",
+   "options": [
+    "Military aircraft only",
+    "Civil air transport services",
+    "Naval ships",
+    "Railways"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-017",
+   "q": "Which organization regulates civil aviation in India?",
+   "options": [
+    "DGCA",
+    "ISRO",
+    "DRDO",
+    "BARC"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-018",
+   "q": "Airport Authority of India is abbreviated as:",
+   "options": [
+    "AAI",
+    "AIA",
+    "AOA",
+    "AII"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-019",
+   "q": "Air Traffic Controllers work at:",
+   "options": [
+    "Railway stations",
+    "Airports",
+    "Bus terminals",
+    "Seaports"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-020",
+   "q": "NDA entry is open after:",
+   "options": [
+    "Class 10",
+    "Class 12",
+    "Graduation only",
+    "Diploma only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-021",
+   "q": "Women can join the NDA through:",
+   "options": [
+    "UPSC Examination",
+    "Railway Exam",
+    "SSC Exam",
+    "Banking Exam"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-022",
+   "q": "CDS entry requires:",
+   "options": [
+    "Class 10 pass",
+    "Graduation",
+    "Diploma only",
+    "ITI qualification"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-023",
+   "q": "AFCAT is conducted for recruitment into the:",
+   "options": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force",
+    "BSF"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC3-024",
+   "q": "INET is related to recruitment in the:",
+   "options": [
+    "Indian Navy",
+    "CRPF",
+    "CISF",
+    "ITBP"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-025",
+   "q": "Physical fitness is important for careers in:",
+   "options": [
+    "Armed Forces only",
+    "CAPF only",
+    "Armed Forces and CAPF",
+    "Merchant Navy only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC3-026",
+   "q": "SSB Interview is used for selecting candidates for:",
+   "options": [
+    "Banking jobs",
+    "Officer entries in Armed Forces",
+    "Teaching jobs",
+    "Railway jobs"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-027",
+   "q": "OLQs stands for:",
+   "options": [
+    "Officer Like Qualities",
+    "Official Learning Questions",
+    "Officer Legal Qualification",
+    "Operational Leadership Quiz"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-028",
+   "q": "Which is NOT an Officer Like Quality?",
+   "options": [
+    "Leadership",
+    "Integrity",
+    "Laziness",
+    "Initiative"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC3-029",
+   "q": "Merchant Navy officers generally work:",
+   "options": [
+    "In police stations",
+    "On merchant vessels",
+    "In schools",
+    "In hospitals"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-030",
+   "q": "Pilots communicate mainly with:",
+   "options": [
+    "Customs officials",
+    "Air Traffic Control",
+    "Railway Control",
+    "Shipping Office"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-031",
+   "q": "Which subject is most useful for becoming a commercial pilot?",
+   "options": [
+    "Physics and Mathematics",
+    "History only",
+    "Political Science only",
+    "Fine Arts only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-032",
+   "q": "CISF personnel are deployed at:",
+   "options": [
+    "Airports",
+    "Nuclear plants",
+    "Metro systems",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC3-033",
+   "q": "Which force specializes in counter-insurgency operations?",
+   "options": [
+    "CRPF",
+    "BSF",
+    "CISF",
+    "SSB"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-034",
+   "q": "A cadet with NCC 'C' Certificate may receive benefits in:",
+   "options": [
+    "Armed Forces recruitment",
+    "CAPF recruitment",
+    "Both a and b",
+    "None"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC3-035",
+   "q": "Discipline is essential in:",
+   "options": [
+    "Armed Forces only",
+    "Merchant Navy only",
+    "Civil Aviation only",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC3-036",
+   "q": "Which ministry controls CAPFs?",
+   "options": [
+    "Ministry of Home Affairs",
+    "Ministry of Defence",
+    "Ministry of Education",
+    "Ministry of Finance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-037",
+   "q": "Coast Guard mainly performs:",
+   "options": [
+    "Border fencing",
+    "Maritime security and rescue",
+    "Railway protection",
+    "Election duty"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-038",
+   "q": "Which exam recruits Assistant Commandants in CAPFs?",
+   "options": [
+    "UPSC CAPF Examination",
+    "SSC CGL",
+    "NEET",
+    "JEE Main"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-039",
+   "q": "Which is an aviation career?",
+   "options": [
+    "Air Traffic Controller",
+    "Marine Engineer",
+    "Infantry Soldier",
+    "Border Guard"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-040",
+   "q": "Merchant Navy contributes mainly to:",
+   "options": [
+    "International trade",
+    "Space research",
+    "Agriculture",
+    "Banking"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-041",
+   "q": "Cabin Crew members work in:",
+   "options": [
+    "Ships",
+    "Aircraft",
+    "Trains",
+    "Army camps"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-042",
+   "q": "Marine Engineers maintain:",
+   "options": [
+    "Aircraft engines",
+    "Ship machinery",
+    "Railway engines only",
+    "Cars"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC3-043",
+   "q": "Integrity means:",
+   "options": [
+    "Honesty and strong moral values",
+    "Physical strength only",
+    "Speed only",
+    "Intelligence only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-044",
+   "q": "Which career requires medical fitness standards?",
+   "options": [
+    "Armed Forces",
+    "Merchant Navy",
+    "Civil Aviation",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC3-045",
+   "q": "Which organization protects India's coastline along with the Navy?",
+   "options": [
+    "Indian Coast Guard",
+    "CISF",
+    "BSF",
+    "SSB"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-046",
+   "q": "NCC training helps students develop:",
+   "options": [
+    "Leadership",
+    "Discipline",
+    "Confidence",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC3-047",
+   "q": "Which career involves flying passenger aircraft?",
+   "options": [
+    "Commercial Pilot",
+    "Marine Engineer",
+    "Infantry Officer",
+    "Fire Officer"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-048",
+   "q": "The minimum educational qualification for many NDA entries is:",
+   "options": [
+    "Class 12",
+    "Class 8",
+    "Graduation",
+    "Diploma only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC3-049",
+   "q": "Which of the following offers opportunities to serve the nation and build a disciplined career?",
+   "options": [
+    "Armed Forces",
+    "CAPF",
+    "Merchant Navy and Civil Aviation",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  }
+ ]
+}

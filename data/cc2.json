@@ -1,0 +1,609 @@
+{
+ "code": "CC2",
+ "subject": "Career Counselling",
+ "chapter": "CC II SSB Process and Interview Skills",
+ "certificate": "Both",
+ "source": "9 Career Counselling/CC II SSB Process and Interview Skills.pdf",
+ "questions": [
+  {
+   "id": "CC2-001",
+   "q": "What does SSB stand for?",
+   "options": [
+    "Service Selection Board",
+    "Staff Selection Bureau",
+    "Security Service Branch",
+    "Special Service Battalion"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-002",
+   "q": "The SSB interview is mainly conducted to assess:",
+   "options": [
+    "Academic marks only",
+    "Officer Like Qualities (OLQs)",
+    "Physical strength only",
+    "Sports achievements only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC2-003",
+   "q": "The SSB selection process generally lasts:",
+   "options": [
+    "2 days",
+    "3 days",
+    "5 days",
+    "7 days"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC2-004",
+   "q": "The first stage of SSB is:",
+   "options": [
+    "Personal Interview",
+    "Screening Test",
+    "Conference",
+    "Medical Test"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC2-005",
+   "q": "OIR stands for:",
+   "options": [
+    "Officer Intelligence Rating",
+    "Officer Interview Report",
+    "Official Intelligence Record",
+    "Officer Internal Review"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-006",
+   "q": "PPDT stands for:",
+   "options": [
+    "Picture Perception and Discussion Test",
+    "Personal Planning Discussion Test",
+    "Public Performance Discussion Test",
+    "Personality Performance Development Test"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-007",
+   "q": "Which test is conducted on Day 1?",
+   "options": [
+    "WAT",
+    "OIR",
+    "TAT",
+    "SRT"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC2-008",
+   "q": "Candidates shortlisted after screening proceed to:",
+   "options": [
+    "Medical Test",
+    "Stage II",
+    "Final Selection",
+    "Training"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC2-009",
+   "q": "Which is NOT a psychological test?",
+   "options": [
+    "TAT",
+    "WAT",
+    "SRT",
+    "PET"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC2-010",
+   "q": "TAT stands for:",
+   "options": [
+    "Tactical Ability Test",
+    "Thematic Apperception Test",
+    "Training Assessment Test",
+    "Technical Aptitude Test"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC2-011",
+   "q": "WAT stands for:",
+   "options": [
+    "Word Association Test",
+    "Written Aptitude Test",
+    "Work Assessment Test",
+    "Weapon Ability Test"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-012",
+   "q": "SRT stands for:",
+   "options": [
+    "Situation Reaction Test",
+    "Service Response Test",
+    "Social Reasoning Test",
+    "Standard Reaction Test"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-013",
+   "q": "SDT stands for:",
+   "options": [
+    "Self Description Test",
+    "Service Development Test",
+    "Skill Development Test",
+    "Self Discipline Test"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-014",
+   "q": "GTO stands for:",
+   "options": [
+    "General Training Officer",
+    "Group Testing Officer",
+    "Ground Task Officer",
+    "Group Technical Officer"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CC2-015",
+   "q": "Group Discussion is conducted to assess:",
+   "options": [
+    "Teamwork and communication",
+    "Drawing skills",
+    "Typing speed",
+    "Singing ability"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-016",
+   "q": "Lecturette is conducted to assess:",
+   "options": [
+    "Public speaking ability",
+    "Swimming skills",
+    "Map reading",
+    "Drill movements"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-017",
+   "q": "Command Task mainly evaluates:",
+   "options": [
+    "Leadership",
+    "Painting",
+    "Cooking",
+    "Music"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-018",
+   "q": "Individual Obstacles test:",
+   "options": [
+    "Physical fitness and determination",
+    "Academic knowledge",
+    "Computer skills",
+    "Mathematics only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-019",
+   "q": "Personal Interview is conducted by:",
+   "options": [
+    "Interviewing Officer (IO)",
+    "Psychologist",
+    "Medical Officer",
+    "Drill Instructor"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-020",
+   "q": "Final Conference is attended by:",
+   "options": [
+    "Only IO",
+    "Only GTO",
+    "All assessors",
+    "Candidates only"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC2-021",
+   "q": "Honesty during SSB is:",
+   "options": [
+    "Essential",
+    "Optional",
+    "Not required",
+    "Avoided"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-022",
+   "q": "Which quality is expected in an officer?",
+   "options": [
+    "Responsibility",
+    "Laziness",
+    "Fearfulness",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-023",
+   "q": "Good communication means:",
+   "options": [
+    "Speaking clearly and confidently",
+    "Speaking loudly only",
+    "Interrupting others",
+    "Arguing continuously"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-024",
+   "q": "While answering interview questions, candidates should:",
+   "options": [
+    "Be truthful",
+    "Guess randomly",
+    "Exaggerate achievements",
+    "Avoid eye contact"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-025",
+   "q": "Confidence should be:",
+   "options": [
+    "Natural",
+    "Artificial",
+    "Overconfident",
+    "Aggressive"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-026",
+   "q": "Eye contact during an interview shows:",
+   "options": [
+    "Confidence",
+    "Fear",
+    "Carelessness",
+    "Anger"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-027",
+   "q": "A good listener:",
+   "options": [
+    "Understands before answering",
+    "Interrupts frequently",
+    "Ignores questions",
+    "Talks continuously"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-028",
+   "q": "Which dress is suitable for SSB interview?",
+   "options": [
+    "Neat formal dress",
+    "Casual party wear",
+    "Sports jersey",
+    "Torn jeans"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-029",
+   "q": "Punctuality reflects:",
+   "options": [
+    "Discipline",
+    "Laziness",
+    "Carelessness",
+    "Weakness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-030",
+   "q": "Which quality is NOT desirable?",
+   "options": [
+    "Integrity",
+    "Leadership",
+    "Dishonesty",
+    "Team spirit"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CC2-031",
+   "q": "Officer Like Qualities include:",
+   "options": [
+    "Initiative",
+    "Courage",
+    "Responsibility",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC2-032",
+   "q": "During group discussion, you should:",
+   "options": [
+    "Respect others' opinions",
+    "Shout loudly",
+    "Stay silent throughout",
+    "Interrupt everyone"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-033",
+   "q": "Self-awareness helps in:",
+   "options": [
+    "Better interview performance",
+    "Avoiding communication",
+    "Memorizing answers only",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-034",
+   "q": "Which is important before attending SSB?",
+   "options": [
+    "Know yourself well",
+    "Memorize false stories",
+    "Copy others",
+    "Avoid preparation"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-035",
+   "q": "Interviewers mainly assess:",
+   "options": [
+    "Personality",
+    "Character",
+    "Leadership",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC2-036",
+   "q": "Positive attitude means:",
+   "options": [
+    "Optimistic thinking",
+    "Negative thinking",
+    "Fear of failure",
+    "Giving excuses"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-037",
+   "q": "Team spirit means:",
+   "options": [
+    "Working together",
+    "Working alone always",
+    "Ignoring teammates",
+    "Dominating everyone"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-038",
+   "q": "Which habit improves communication?",
+   "options": [
+    "Reading newspapers",
+    "Avoiding discussions",
+    "Remaining silent always",
+    "Ignoring current affairs"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-039",
+   "q": "Current affairs knowledge is useful in:",
+   "options": [
+    "Interview and GD",
+    "Drill only",
+    "PT only",
+    "None of these"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-040",
+   "q": "Body language should be:",
+   "options": [
+    "Positive and relaxed",
+    "Aggressive",
+    "Nervous",
+    "Careless"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-041",
+   "q": "Leadership means:",
+   "options": [
+    "Inspiring and guiding others",
+    "Ordering everyone rudely",
+    "Working selfishly",
+    "Avoiding responsibility"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-042",
+   "q": "Decision-making should be:",
+   "options": [
+    "Logical",
+    "Emotional only",
+    "Random",
+    "Delayed unnecessarily"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-043",
+   "q": "Initiative means:",
+   "options": [
+    "Taking action without waiting unnecessarily",
+    "Waiting for others always",
+    "Avoiding work",
+    "Complaining constantly"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-044",
+   "q": "Which quality helps in stress management?",
+   "options": [
+    "Emotional stability",
+    "Anger",
+    "Fear",
+    "Panic"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-045",
+   "q": "Interview preparation should include:",
+   "options": [
+    "Mock interviews",
+    "Self-analysis",
+    "Communication practice",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC2-046",
+   "q": "During the interview, if you don't know an answer, you should:",
+   "options": [
+    "Admit politely",
+    "Invent facts",
+    "Stay silent without responding",
+    "Argue with the interviewer"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-047",
+   "q": "Which value is most important for a future officer?",
+   "options": [
+    "Integrity",
+    "Dishonesty",
+    "Arrogance",
+    "Carelessness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-048",
+   "q": "The SSB interview evaluates candidates through:",
+   "options": [
+    "Psychological tests",
+    "Group tasks",
+    "Personal interview",
+    "All of the above"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CC2-049",
+   "q": "Confidence grows through:",
+   "options": [
+    "Practice and preparation",
+    "Guesswork",
+    "Fear",
+    "Avoiding challenges"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CC2-050",
+   "q": "The main aim of SSB is to select:",
+   "options": [
+    "Officer cadets with OLQs",
+    "Only toppers in academics",
+    "Only sportspersons",
+    "Only experienced candidates"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

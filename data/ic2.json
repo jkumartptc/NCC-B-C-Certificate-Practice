@@ -1,0 +1,585 @@
+{
+ "code": "IC2",
+ "subject": "Innovation Concept",
+ "chapter": "IC II Application and Benefits of Innovation",
+ "certificate": "Both",
+ "source": "10 Innovation Concept/IC II Application and Benefits of Innovation.pdf",
+ "questions": [
+  {
+   "id": "IC2-001",
+   "q": "The main purpose of innovation is to:",
+   "options": [
+    "Create new value",
+    "Increase difficulties",
+    "Stop progress",
+    "Avoid change"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-002",
+   "q": "Innovation helps society by:",
+   "options": [
+    "Reducing creativity",
+    "Solving real-world problems",
+    "Increasing dependency",
+    "Limiting development"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "IC2-003",
+   "q": "A person who creates new ideas and solutions is called an:",
+   "options": [
+    "Administrator",
+    "Innovator",
+    "Follower",
+    "Observer"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "IC2-004",
+   "q": "The first step in applying innovation is to:",
+   "options": [
+    "Identify a problem",
+    "Ignore challenges",
+    "Copy others",
+    "Avoid thinking"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-005",
+   "q": "Innovation mainly depends on:",
+   "options": [
+    "Creative thinking",
+    "Laziness",
+    "Fear of failure",
+    "Fixed ideas"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-006",
+   "q": "One major obstacle faced by innovators is:",
+   "options": [
+    "Lack of challenges",
+    "Fear of failure",
+    "Availability of ideas",
+    "Teamwork"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "IC2-007",
+   "q": "Failure in innovation should be considered as:",
+   "options": [
+    "The end of learning",
+    "A learning opportunity",
+    "A reason to quit",
+    "A punishment"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "IC2-008",
+   "q": "A successful innovation should be:",
+   "options": [
+    "Useful and practical",
+    "Impossible",
+    "Harmful",
+    "Expensive only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-009",
+   "q": "Innovation plays an important role in:",
+   "options": [
+    "Economic growth",
+    "Reducing knowledge",
+    "Creating barriers",
+    "Stopping technology"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-010",
+   "q": "New industries are created through:",
+   "options": [
+    "Innovation",
+    "Inactivity",
+    "Tradition only",
+    "Delay"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-011",
+   "q": "Innovation improves productivity by:",
+   "options": [
+    "Increasing efficiency",
+    "Reducing creativity",
+    "Avoiding technology",
+    "Creating confusion"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-012",
+   "q": "The IT industry developed due to advancements in:",
+   "options": [
+    "Innovation",
+    "Isolation",
+    "Restrictions",
+    "Competition only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-013",
+   "q": "Innovation helps in creating:",
+   "options": [
+    "Employment opportunities",
+    "Unemployment only",
+    "Problems",
+    "Conflicts"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-014",
+   "q": "An innovative solution should focus on:",
+   "options": [
+    "User needs",
+    "Personal gain only",
+    "Avoiding improvement",
+    "Increasing problems"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-015",
+   "q": "The process of improving existing products is called:",
+   "options": [
+    "Innovation",
+    "Destruction",
+    "Repetition",
+    "Neglect"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-016",
+   "q": "Innovators need ______ to overcome difficulties.",
+   "options": [
+    "Persistence",
+    "Fear",
+    "Carelessness",
+    "Negativity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-017",
+   "q": "Innovation in education can improve:",
+   "options": [
+    "Learning methods",
+    "Confusion",
+    "Disinterest",
+    "Failure"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-018",
+   "q": "Technology-based innovations help in:",
+   "options": [
+    "Improving communication",
+    "Reducing knowledge",
+    "Stopping development",
+    "Creating barriers"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-019",
+   "q": "The application of innovation in daily life helps to:",
+   "options": [
+    "Make tasks easier",
+    "Increase problems",
+    "Stop progress",
+    "Reduce creativity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-020",
+   "q": "Innovation is important for a developing nation because it promotes:",
+   "options": [
+    "Growth and progress",
+    "Dependency",
+    "Stagnation",
+    "Isolation"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-021",
+   "q": "A creative idea becomes innovation when it is:",
+   "options": [
+    "Implemented practically",
+    "Forgotten",
+    "Hidden",
+    "Rejected"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-022",
+   "q": "Innovation encourages people to:",
+   "options": [
+    "Think differently",
+    "Avoid ideas",
+    "Fear changes",
+    "Stop learning"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-023",
+   "q": "Grassroots innovation mainly focuses on:",
+   "options": [
+    "Solving local problems",
+    "Creating difficulties",
+    "Avoiding society",
+    "Reducing solutions"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-024",
+   "q": "Innovation contributes to national development by:",
+   "options": [
+    "Improving industries",
+    "Reducing skills",
+    "Stopping research",
+    "Avoiding technology"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-025",
+   "q": "The ability to find new solutions is known as:",
+   "options": [
+    "Creativity",
+    "Routine work",
+    "Imitation",
+    "Delay"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-026",
+   "q": "An innovator must be ready to:",
+   "options": [
+    "Accept challenges",
+    "Avoid experiments",
+    "Reject ideas",
+    "Fear change"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-027",
+   "q": "Innovation can improve quality of:",
+   "options": [
+    "Life",
+    "Problems",
+    "Failures",
+    "Restrictions"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-028",
+   "q": "The success of innovation depends on:",
+   "options": [
+    "Proper implementation",
+    "Ignoring ideas",
+    "Lack of planning",
+    "Resistance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-029",
+   "q": "Innovation helps organisations to become:",
+   "options": [
+    "More competitive",
+    "Less productive",
+    "Outdated",
+    "Inefficient"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-030",
+   "q": "The main aim of innovation is to create:",
+   "options": [
+    "Better solutions",
+    "More obstacles",
+    "Confusion",
+    "Delays"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-031",
+   "q": "Innovation requires a combination of:",
+   "options": [
+    "Knowledge and creativity",
+    "Fear and doubt",
+    "Laziness and delay",
+    "Ignorance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-032",
+   "q": "Innovation supports sustainable development by:",
+   "options": [
+    "Providing efficient solutions",
+    "Increasing wastage",
+    "Ignoring resources",
+    "Stopping progress"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-033",
+   "q": "A prototype is used to:",
+   "options": [
+    "Test an idea",
+    "Hide an idea",
+    "Reject innovation",
+    "Stop development"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-034",
+   "q": "Innovative thinking helps cadets to:",
+   "options": [
+    "Solve problems effectively",
+    "Avoid responsibilities",
+    "Resist learning",
+    "Depend on others"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-035",
+   "q": "Innovation in healthcare helps in:",
+   "options": [
+    "Better treatment methods",
+    "Reducing services",
+    "Creating problems",
+    "Stopping research"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-036",
+   "q": "Innovation improves decision-making by:",
+   "options": [
+    "Providing new approaches",
+    "Limiting thinking",
+    "Avoiding analysis",
+    "Increasing confusion"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-037",
+   "q": "A major benefit of innovation is:",
+   "options": [
+    "Increased efficiency",
+    "Reduced creativity",
+    "Less productivity",
+    "More obstacles"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-038",
+   "q": "Innovation is closely related to:",
+   "options": [
+    "Change and improvement",
+    "Stagnation",
+    "Repetition only",
+    "Avoidance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-039",
+   "q": "Innovators should learn from:",
+   "options": [
+    "Failures and experiences",
+    "Mistakes only",
+    "Fear",
+    "Negativity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-040",
+   "q": "Innovation promotes:",
+   "options": [
+    "Entrepreneurship",
+    "Dependence",
+    "Inactivity",
+    "Isolation"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-041",
+   "q": "The practical use of an idea is called:",
+   "options": [
+    "Application",
+    "Imagination only",
+    "Observation",
+    "Discussion"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-042",
+   "q": "Innovation helps industries by:",
+   "options": [
+    "Improving products and services",
+    "Reducing quality",
+    "Stopping competition",
+    "Avoiding technology"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-043",
+   "q": "Teamwork in innovation helps in:",
+   "options": [
+    "Sharing ideas",
+    "Reducing creativity",
+    "Avoiding solutions",
+    "Creating conflicts"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-044",
+   "q": "Innovation requires continuous:",
+   "options": [
+    "Improvement",
+    "Stopping",
+    "Avoidance",
+    "Rejection"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-045",
+   "q": "An innovative mindset includes:",
+   "options": [
+    "Curiosity and creativity",
+    "Fear and hesitation",
+    "Laziness",
+    "Negativity"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-046",
+   "q": "Innovation benefits society by:",
+   "options": [
+    "Improving living standards",
+    "Increasing difficulties",
+    "Reducing opportunities",
+    "Preventing growth"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-047",
+   "q": "The outcome of successful innovation is:",
+   "options": [
+    "Positive change",
+    "Failure only",
+    "Confusion",
+    "No improvement"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "IC2-048",
+   "q": "Innovation is essential for:",
+   "options": [
+    "Future progress",
+    "Avoiding development",
+    "Maintaining problems",
+    "Rejecting ideas"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

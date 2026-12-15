@@ -1,0 +1,597 @@
+{
+ "code": "ME3",
+ "subject": "Morale & Ethics",
+ "chapter": "ME III Honour Code",
+ "certificate": "Both",
+ "source": "6 Morale and Ethics/ME III Honour Code.pdf",
+ "questions": [
+  {
+   "id": "ME3-001",
+   "q": "What is the primary aim of the Honour Code?",
+   "options": [
+    "To improve physical fitness",
+    "To develop good character among cadets",
+    "To increase parade attendance",
+    "To conduct competitions"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-002",
+   "q": "The Honour Code acts like a:",
+   "options": [
+    "Shield",
+    "Compass",
+    "Lighthouse",
+    "Flag"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "ME3-003",
+   "q": "The Honour Code promotes:",
+   "options": [
+    "Selfishness",
+    "Accountability",
+    "Laziness",
+    "Competition only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-004",
+   "q": "Which quality is NOT promoted by the Honour Code?",
+   "options": [
+    "Integrity",
+    "Responsibility",
+    "Dishonesty",
+    "Leadership"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "ME3-005",
+   "q": "The first commandment of the Honour Code is:",
+   "options": [
+    "Respect seniors",
+    "I shall not lie, steal, cheat or tolerate those who do so",
+    "Always win",
+    "Never make mistakes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-006",
+   "q": "Which action is against the Honour Code?",
+   "options": [
+    "Helping others",
+    "Speaking the truth",
+    "Cheating in an examination",
+    "Accepting responsibility"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "ME3-007",
+   "q": "Cadets should not tolerate:",
+   "options": [
+    "Hard work",
+    "Discipline",
+    "Lying and cheating",
+    "Leadership"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "ME3-008",
+   "q": "The Honour Code discourages:",
+   "options": [
+    "Team spirit",
+    "Selfish behaviour",
+    "Patriotism",
+    "Discipline"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-009",
+   "q": "Bringing disrepute to the organisation is:",
+   "options": [
+    "Encouraged",
+    "Acceptable",
+    "Against the Honour Code",
+    "Optional"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "ME3-010",
+   "q": "A cadet should voluntarily accept:",
+   "options": [
+    "Rewards",
+    "Responsibility for infringement",
+    "Punishment of others",
+    "Leadership only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-011",
+   "q": "The Honour Code develops:",
+   "options": [
+    "Fear",
+    "Character",
+    "Anger",
+    "Weakness"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-012",
+   "q": "Accountability means:",
+   "options": [
+    "Avoiding responsibility",
+    "Being answerable for actions",
+    "Ignoring mistakes",
+    "Following rumours"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-013",
+   "q": "Ethical decision-making involves:",
+   "options": [
+    "Doing what is right",
+    "Cheating",
+    "Hiding mistakes",
+    "Ignoring rules"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-014",
+   "q": "Leadership qualities are strengthened by:",
+   "options": [
+    "Dishonesty",
+    "Honour Code",
+    "Carelessness",
+    "Laziness"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-015",
+   "q": "Group cohesion means:",
+   "options": [
+    "Fighting among members",
+    "Working together as a team",
+    "Avoiding teamwork",
+    "Competing unnecessarily"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-016",
+   "q": "Honesty creates:",
+   "options": [
+    "Distrust",
+    "Trust",
+    "Fear",
+    "Anger"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-017",
+   "q": "Integrity means:",
+   "options": [
+    "Doing right even when no one is watching",
+    "Winning at any cost",
+    "Ignoring rules",
+    "Avoiding responsibility"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-018",
+   "q": "A cadet should report:",
+   "options": [
+    "Honest acts",
+    "Breaches of Honour Code",
+    "Good behaviour only",
+    "Nothing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-019",
+   "q": "Which value supports the Honour Code?",
+   "options": [
+    "Loyalty",
+    "Deceit",
+    "Jealousy",
+    "Greed"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-020",
+   "q": "The Honour Code helps build:",
+   "options": [
+    "Weak character",
+    "Strong moral values",
+    "Laziness",
+    "Carelessness"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-021",
+   "q": "Feedback in the Honour Code system is used to:",
+   "options": [
+    "Punish everyone",
+    "Improve conduct",
+    "Create confusion",
+    "Avoid learning"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-022",
+   "q": "The Honour Code Committee ensures:",
+   "options": [
+    "Fair implementation",
+    "Entertainment",
+    "Sports only",
+    "Recruitment"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-023",
+   "q": "A cadet who lies violates:",
+   "options": [
+    "Drill rules",
+    "Honour Code",
+    "Sports rules",
+    "Camp rules"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-024",
+   "q": "The Honour Code encourages:",
+   "options": [
+    "Transparency",
+    "Corruption",
+    "Self-interest",
+    "Dishonesty"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-025",
+   "q": "Respect for others is a sign of:",
+   "options": [
+    "Good character",
+    "Weakness",
+    "Fear",
+    "Pride"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-026",
+   "q": "Cheating affects:",
+   "options": [
+    "Reputation",
+    "Uniform",
+    "Attendance",
+    "Equipment"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-027",
+   "q": "The Honour Code prepares cadets for:",
+   "options": [
+    "Responsible citizenship",
+    "Carelessness",
+    "Laziness",
+    "Isolation"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-028",
+   "q": "A cadet should admit:",
+   "options": [
+    "Others' mistakes",
+    "Own mistakes",
+    "No mistakes",
+    "Only minor mistakes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-029",
+   "q": "Good character is built through:",
+   "options": [
+    "Honesty",
+    "Cheating",
+    "Lying",
+    "Selfishness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-030",
+   "q": "The Honour Code applies:",
+   "options": [
+    "Only during camps",
+    "Only during exams",
+    "At all times",
+    "Only in classrooms"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "ME3-031",
+   "q": "Honour is closely related to:",
+   "options": [
+    "Integrity",
+    "Laziness",
+    "Jealousy",
+    "Anger"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-032",
+   "q": "A responsible cadet:",
+   "options": [
+    "Blames others",
+    "Accepts responsibility",
+    "Ignores duties",
+    "Avoids teamwork"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-033",
+   "q": "Which is a breach of Honour Code?",
+   "options": [
+    "Returning lost property",
+    "Stealing",
+    "Helping a friend",
+    "Obeying rules"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-034",
+   "q": "The Honour Code improves:",
+   "options": [
+    "Discipline",
+    "Disorder",
+    "Carelessness",
+    "Negligence"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-035",
+   "q": "Ethical behaviour earns:",
+   "options": [
+    "Distrust",
+    "Respect",
+    "Punishment",
+    "Fear"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-036",
+   "q": "The Honour Code is based on:",
+   "options": [
+    "Moral values",
+    "Personal gain",
+    "Competition",
+    "Wealth"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-037",
+   "q": "A cadet should protect the:",
+   "options": [
+    "Reputation of NCC",
+    "Personal ego",
+    "Rumours",
+    "Selfish interests"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-038",
+   "q": "Responsibility and honesty lead to:",
+   "options": [
+    "Better leadership",
+    "Poor discipline",
+    "Weak teamwork",
+    "Failure"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-039",
+   "q": "The Honour Code teaches:",
+   "options": [
+    "Accountability",
+    "Excuses",
+    "Carelessness",
+    "Disobedience"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-040",
+   "q": "Which value is essential for trust?",
+   "options": [
+    "Honesty",
+    "Anger",
+    "Greed",
+    "Pride"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-041",
+   "q": "A cadet should never:",
+   "options": [
+    "Cheat",
+    "Help others",
+    "Be punctual",
+    "Respect seniors"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-042",
+   "q": "The Honour Code encourages:",
+   "options": [
+    "Self-discipline",
+    "Carelessness",
+    "Laziness",
+    "Neglect"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-043",
+   "q": "Teamwork becomes stronger through:",
+   "options": [
+    "Mutual trust",
+    "Dishonesty",
+    "Selfishness",
+    "Fear"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-044",
+   "q": "Honour Code helps cadets become:",
+   "options": [
+    "Better leaders",
+    "Careless people",
+    "Selfish individuals",
+    "Undisciplined citizens"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-045",
+   "q": "The best response after making a mistake is to:",
+   "options": [
+    "Hide it",
+    "Admit and correct it",
+    "Blame others",
+    "Ignore it"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "ME3-046",
+   "q": "Integrity builds:",
+   "options": [
+    "Confidence and trust",
+    "Fear",
+    "Hatred",
+    "Weakness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-047",
+   "q": "The Honour Code is important for:",
+   "options": [
+    "Personal and professional life",
+    "Games only",
+    "Camps only",
+    "Exams only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-048",
+   "q": "The Honour Code strengthens:",
+   "options": [
+    "Character and discipline",
+    "Selfishness",
+    "Negligence",
+    "Dishonesty"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "ME3-049",
+   "q": "The ultimate objective of the Honour Code is:",
+   "options": [
+    "To produce disciplined, responsible and ethical citizens",
+    "To win competitions only",
+    "To increase attendance",
+    "To reduce training"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}

@@ -1,0 +1,1809 @@
+{
+ "code": "CS3",
+ "subject": "Cyber Science",
+ "chapter": "CS III",
+ "certificate": "Both",
+ "source": "8 Cyber Science/CS III.pdf",
+ "questions": [
+  {
+   "id": "CS3-001",
+   "q": "Social media platforms mentioned in the chapter include:",
+   "options": [
+    "Facebook, Instagram, Twitter, and WhatsApp",
+    "LinkedIn, Zoom, and Gmail",
+    "Telegram, Outlook, and YouTube only",
+    "Snapchat only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-002",
+   "q": "Social media allows people to:",
+   "options": [
+    "Stay isolated",
+    "Connect with friends and family",
+    "Avoid communication",
+    "Stop sharing experiences"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-003",
+   "q": "The chapter focuses on the darker side of social media related to:",
+   "options": [
+    "Sports and entertainment",
+    "Mental health and cyber-crimes",
+    "Tourism and travel",
+    "Banking only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-004",
+   "q": "Cyber-crimes mentioned in the chapter include:",
+   "options": [
+    "Cyberbullying",
+    "Cyberstalking",
+    "Honey trapping",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-005",
+   "q": "One learning objective is to understand that social media use can have a:",
+   "options": [
+    "Negative impact",
+    "Financial profit only",
+    "Medical benefit only",
+    "Sporting advantage"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-006",
+   "q": "The lecture is conducted in:",
+   "options": [
+    "One part",
+    "Two parts",
+    "Three parts",
+    "Four parts"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-007",
+   "q": "Part I of the lecture deals with:",
+   "options": [
+    "Cyber crimes",
+    "Negative impact of social media",
+    "Cyber warfare",
+    "Cloud computing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-008",
+   "q": "Part II of the lecture deals with:",
+   "options": [
+    "Fashion trends",
+    "Cyber crimes",
+    "Physical fitness",
+    "Agriculture"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-009",
+   "q": "FOMO stands for:",
+   "options": [
+    "Fear of Missing Out",
+    "Fear of Mobile Overuse",
+    "Form of Media Obsession",
+    "Failure of Modern Outlook"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-010",
+   "q": "FOMO became prominent mainly with the rise of:",
+   "options": [
+    "Television",
+    "Social media",
+    "Newspapers",
+    "Radio"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-011",
+   "q": "The chapter states that cyber-crimes affect:",
+   "options": [
+    "Only students",
+    "Only children",
+    "People worldwide",
+    "Only public officials"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS3-012",
+   "q": "Social media is used by people from:",
+   "options": [
+    "One profession only",
+    "All walks of life",
+    "Only urban areas",
+    "Only youth groups"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-013",
+   "q": "One of the undeniable benefits of social media is that it helps users:",
+   "options": [
+    "Stay uninformed",
+    "Stay informed",
+    "Avoid news",
+    "Reduce awareness"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-014",
+   "q": "The negative effects of social media range from mental health issues to:",
+   "options": [
+    "Online criminal activities",
+    "Better communication",
+    "Stronger friendships",
+    "Improved fitness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-015",
+   "q": "One of the key cyber-crimes discussed is:",
+   "options": [
+    "Cyberbullying",
+    "Gardening fraud",
+    "Road safety violation",
+    "Traffic mismanagement"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-016",
+   "q": "Social media has revolutionised the way we:",
+   "options": [
+    "Farm",
+    "Communicate and connect",
+    "Travel only",
+    "Manufacture goods"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-017",
+   "q": "The chapter mainly warns users to recognise:",
+   "options": [
+    "Only the benefits of social media",
+    "Only the entertainment value of social media",
+    "The negative impact and cyber-crimes linked to social media",
+    "The technical design of apps"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS3-018",
+   "q": "A major concern linked with social media in the introduction is:",
+   "options": [
+    "Lack of internet coverage",
+    "Online criminal activities",
+    "High phone prices",
+    "Battery consumption"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-019",
+   "q": "The chapter explores negative impacts focusing on:",
+   "options": [
+    "Mental health and privacy",
+    "Agriculture and economics",
+    "Sports and travel",
+    "Climate only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-020",
+   "q": "Social media benefits are described as:",
+   "options": [
+    "Imaginary",
+    "Undeniable",
+    "Illegal",
+    "Unimportant"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-021",
+   "q": "Social media has a significant impact on mental health, especially among:",
+   "options": [
+    "Young users",
+    "Only elderly users",
+    "Only office workers",
+    "Only celebrities"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-022",
+   "q": "Social media can expose individuals to risks such as:",
+   "options": [
+    "Anxiety",
+    "Depression",
+    "Loneliness",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-023",
+   "q": "One major problem with social media is the culture of:",
+   "options": [
+    "Discipline",
+    "Comparison",
+    "Physical training",
+    "Writing"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-024",
+   "q": "Users often highlight on social media:",
+   "options": [
+    "Only their failures",
+    "The best aspects of their lives",
+    "Only daily chores",
+    "Nothing personal"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-025",
+   "q": "Social comparison on social media can make others feel:",
+   "options": [
+    "Inadequate or left out",
+    "More athletic",
+    "More intelligent always",
+    "Completely unaffected"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-026",
+   "q": "Teenagers are particularly vulnerable to social comparison because they are still forming their:",
+   "options": [
+    "Driving skills",
+    "Sense of identity and self-worth",
+    "Job profiles",
+    "Shopping habits"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-027",
+   "q": "Cyberbullying can lead to:",
+   "options": [
+    "Anxiety",
+    "Depression",
+    "Suicidal thoughts",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-028",
+   "q": "Body image issues are often linked with exposure to:",
+   "options": [
+    "“Perfect” images online",
+    "Printed books",
+    "Formal speeches",
+    "Sports equipment"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-029",
+   "q": "Platforms like Instagram may make individuals feel dissatisfied with their:",
+   "options": [
+    "Academic scores",
+    "Appearance",
+    "Travel choices",
+    "Food habits only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-030",
+   "q": "Constant exposure to idealized appearance standards may lead to:",
+   "options": [
+    "Eating disorders",
+    "Low self-esteem",
+    "Mental health challenges",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-031",
+   "q": "Social media allows people to stay connected and:",
+   "options": [
+    "Isolated",
+    "Entertained",
+    "Unaware",
+    "Silent"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-032",
+   "q": "The emotional toll of cyberbullying can seriously harm a victim’s:",
+   "options": [
+    "Mental well-being",
+    "Shoe size",
+    "Motorbike mileage",
+    "Appetite only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-033",
+   "q": "One negative effect of unrealistic online standards is:",
+   "options": [
+    "Better budgeting",
+    "Increased self-confidence in all users",
+    "Feelings of being left out",
+    "Reduced phone use"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS3-034",
+   "q": "The chapter associates social media overuse with:",
+   "options": [
+    "Better emotional balance always",
+    "Anxiety and depression",
+    "Stronger sleep quality always",
+    "Higher concentration always"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-035",
+   "q": "FOMO is described as:",
+   "options": [
+    "A healthy competitive spirit",
+    "An undesirable form of anxiety",
+    "A security tool",
+    "A privacy setting"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-036",
+   "q": "Fear of missing out means being scared of missing out on:",
+   "options": [
+    "A television ad",
+    "An experience someone else is having",
+    "A weather update",
+    "A school bell"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-037",
+   "q": "One reason teenagers are deeply affected by social media is that they are still developing:",
+   "options": [
+    "Vehicle control",
+    "Sense of self-worth",
+    "Shopping power",
+    "Bank credit"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-038",
+   "q": "Public humiliation online is a form of:",
+   "options": [
+    "Cyberbullying",
+    "Homework",
+    "Advertising",
+    "Content creation"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-039",
+   "q": "Mean comments online may contribute to:",
+   "options": [
+    "Better relationships",
+    "Anxiety and emotional harm",
+    "More academic focus",
+    "Improved sleep"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-040",
+   "q": "A key mental health risk mentioned in the chapter is:",
+   "options": [
+    "Loneliness",
+    "Better discipline",
+    "Career growth",
+    "Stronger memory"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-041",
+   "q": "Social media can be highly:",
+   "options": [
+    "Educational only",
+    "Addictive",
+    "Unavailable",
+    "Physical"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-042",
+   "q": "Constant notifications, likes, and updates can lead to:",
+   "options": [
+    "Wasted hours",
+    "Better focus",
+    "Deeper sleep",
+    "Fewer distractions"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-043",
+   "q": "Students often struggle to focus on studies due to:",
+   "options": [
+    "Sports training",
+    "Temptation of checking social media",
+    "Gardening work",
+    "Television only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-044",
+   "q": "The constant desire to check updates may result in:",
+   "options": [
+    "Procrastination",
+    "Better time management",
+    "More concentration",
+    "Academic excellence only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-045",
+   "q": "Excessive social media use negatively impacts:",
+   "options": [
+    "Academic performance",
+    "Productivity",
+    "Concentration",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-046",
+   "q": "Late-night social media use can interfere with:",
+   "options": [
+    "Running speed",
+    "Sleep",
+    "Hair growth",
+    "Writing ability"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-047",
+   "q": "Blue light from screens inhibits the production of:",
+   "options": [
+    "Insulin",
+    "Melatonin",
+    "Calcium",
+    "Adrenaline"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-048",
+   "q": "Melatonin is responsible for regulating:",
+   "options": [
+    "Blood group",
+    "Sleep",
+    "Digestion only",
+    "Vision only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-049",
+   "q": "Sleep deprivation affects:",
+   "options": [
+    "Physical health",
+    "Cognitive function",
+    "Emotional well-being",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-050",
+   "q": "Too much time on social media may lead to neglect of:",
+   "options": [
+    "Face-to-face relationships",
+    "Mobile charging",
+    "Advertising strategies",
+    "Search engines"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-051",
+   "q": "Reduced face-to-face interaction can cause:",
+   "options": [
+    "Social isolation",
+    "Loneliness",
+    "Poor-quality personal interactions",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-052",
+   "q": "Online interactions may begin to seem more important than:",
+   "options": [
+    "Printed material",
+    "Real-life connections",
+    "Government notices",
+    "School uniforms"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-053",
+   "q": "Social media distraction can interfere with:",
+   "options": [
+    "Work",
+    "Academic responsibilities",
+    "Personal goals",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-054",
+   "q": "Frequent interruptions by notifications may lead to:",
+   "options": [
+    "Better planning",
+    "Missed deadlines",
+    "Improved discipline",
+    "Faster learning"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-055",
+   "q": "Constant distraction can lead to an overall decline in:",
+   "options": [
+    "Performance",
+    "Screen brightness",
+    "Battery usage",
+    "Network speed"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-056",
+   "q": "Social media overuse makes it harder to balance online engagement with:",
+   "options": [
+    "Weather updates",
+    "Real-world responsibilities",
+    "Online shopping",
+    "Game scores"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-057",
+   "q": "The chapter links social media addiction with:",
+   "options": [
+    "Better time use",
+    "Time wastage",
+    "More leisure discipline",
+    "Greater originality"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-058",
+   "q": "Procrastination due to social media can harm:",
+   "options": [
+    "Overall productivity",
+    "Academic performance",
+    "Focus",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-059",
+   "q": "Decreased face-to-face interaction may eventually cause:",
+   "options": [
+    "Better social skills",
+    "Social isolation",
+    "Better public speaking",
+    "Higher empathy automatically"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-060",
+   "q": "One major reason social media is distracting is:",
+   "options": [
+    "Lack of content",
+    "Temptation to check it repeatedly",
+    "Poor design only",
+    "Absence of notifications"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-061",
+   "q": "A major issue linked with social media is the loss of:",
+   "options": [
+    "Battery",
+    "Privacy",
+    "Height",
+    "Stationery"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-062",
+   "q": "Social media often encourages users to share:",
+   "options": [
+    "Personal details",
+    "Location",
+    "Daily activities",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-063",
+   "q": "Data mining means social media platforms:",
+   "options": [
+    "Destroy profiles",
+    "Track activities and gather data",
+    "Delete accounts",
+    "Repair networks"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-064",
+   "q": "Data gathered by platforms is often used to build:",
+   "options": [
+    "Roads",
+    "Detailed user profiles",
+    "School timetables",
+    "Election results"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-065",
+   "q": "User data is often sold to:",
+   "options": [
+    "Teachers",
+    "Advertisers",
+    "Drivers",
+    "Authors"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-066",
+   "q": "Targeted advertisements are based on users’:",
+   "options": [
+    "Shoe size",
+    "Online behaviour",
+    "School attendance",
+    "Penmanship"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-067",
+   "q": "Sharing sensitive personal information online increases the risk of:",
+   "options": [
+    "Identity theft",
+    "Hacking",
+    "Financial loss",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-068",
+   "q": "Hackers may steal:",
+   "options": [
+    "Login details",
+    "Social media profile information",
+    "Personal identity data",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-069",
+   "q": "Identity theft can lead to:",
+   "options": [
+    "Reputational harm",
+    "Legal issues",
+    "Financial loss",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-070",
+   "q": "Geotags on photos reveal a user’s:",
+   "options": [
+    "Favourite songs",
+    "Whereabouts",
+    "Academic score",
+    "Blood group"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-071",
+   "q": "Real-time location sharing can be misused by:",
+   "options": [
+    "Criminals",
+    "Advertisers only",
+    "Teachers only",
+    "Shopkeepers only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-072",
+   "q": "Publicly sharing location can put users at risk of:",
+   "options": [
+    "Theft",
+    "Stalking",
+    "Physical danger",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-073",
+   "q": "One privacy concern mentioned is:",
+   "options": [
+    "Data mining",
+    "Targeted advertising",
+    "Identity theft",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-074",
+   "q": "Users who wish to keep their personal lives confidential are especially concerned about:",
+   "options": [
+    "Data mining",
+    "Colour themes",
+    "Font size",
+    "Account badges"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-075",
+   "q": "A serious risk of over-sharing online is:",
+   "options": [
+    "More creativity",
+    "Reduced fraud risk",
+    "Privacy violations",
+    "Guaranteed popularity"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS3-076",
+   "q": "Social media profiles can be used by criminals to:",
+   "options": [
+    "Promote public health only",
+    "Impersonate others for financial gain",
+    "Improve relationships",
+    "Reduce fear"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-077",
+   "q": "Posting daily activities online may compromise:",
+   "options": [
+    "Privacy",
+    "Safety",
+    "Security",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-078",
+   "q": "One outcome of poor privacy awareness is:",
+   "options": [
+    "Safer browsing",
+    "Increased vulnerability",
+    "Better protection",
+    "Fewer risks"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-079",
+   "q": "The chapter warns that criminals can use location information to:",
+   "options": [
+    "Track movements",
+    "Locate a home",
+    "Plan harmful acts",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-080",
+   "q": "Sharing private thoughts on social media may contribute to:",
+   "options": [
+    "Better privacy",
+    "Loss of privacy",
+    "Better encryption",
+    "Stronger passwords"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-081",
+   "q": "Social media allows anyone to share information regardless of its:",
+   "options": [
+    "Colour",
+    "Accuracy",
+    "Length",
+    "Language"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-082",
+   "q": "False or misleading stories can go:",
+   "options": [
+    "Silent",
+    "Viral",
+    "Missing",
+    "Offline"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-083",
+   "q": "Fake news can be spread:",
+   "options": [
+    "Deliberately",
+    "Accidentally",
+    "Through posts, articles, or videos",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-084",
+   "q": "Fake news about health trends or politics can:",
+   "options": [
+    "Improve public thinking always",
+    "Influence public opinion",
+    "Stop sharing",
+    "Increase originality"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-085",
+   "q": "People may make decisions based on misinformation that is:",
+   "options": [
+    "Correct and verified",
+    "Incorrect or fabricated",
+    "Scientific always",
+    "Government-approved only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-086",
+   "q": "Rumours and hoaxes can cause:",
+   "options": [
+    "Panic",
+    "Confusion",
+    "Harm to innocent people",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-087",
+   "q": "False claims about disasters or scandals can damage:",
+   "options": [
+    "Reputations",
+    "Public safety",
+    "Trust",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-088",
+   "q": "Many users share rumours without first:",
+   "options": [
+    "Printing them",
+    "Verifying the information",
+    "Translating them",
+    "Reporting them"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-089",
+   "q": "Social media can contribute to the erosion of:",
+   "options": [
+    "Real-life social skills",
+    "Electricity usage",
+    "Sports talent",
+    "Office attendance"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-090",
+   "q": "Over-reliance on online interaction may make face-to-face communication:",
+   "options": [
+    "Easier",
+    "More difficult",
+    "Unnecessary",
+    "More professional always"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-091",
+   "q": "Weak real-life social interaction may lead to:",
+   "options": [
+    "Social anxiety",
+    "Isolation",
+    "Difficulty in relationships",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-092",
+   "q": "Text-based interactions may reduce the:",
+   "options": [
+    "Speed of typing",
+    "Depth of connections",
+    "Battery backup",
+    "Storage capacity"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-093",
+   "q": "Avoiding uncomfortable but necessary conversations may harm:",
+   "options": [
+    "Personal relationships",
+    "Professional relationships",
+    "Social development",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-094",
+   "q": "Social media overuse may make it harder to navigate:",
+   "options": [
+    "Social situations in real life",
+    "Mobile settings",
+    "Exam schedules",
+    "Home appliances"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-095",
+   "q": "The chapter states that over time this may affect overall:",
+   "options": [
+    "Social development",
+    "Shoe design",
+    "Network quality",
+    "Camera use"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-096",
+   "q": "An example of misinformation is:",
+   "options": [
+    "Verified advisory",
+    "Fake news",
+    "Scientific report",
+    "Official government order"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-097",
+   "q": "Hoaxes spread quickly because users often:",
+   "options": [
+    "Check facts first",
+    "Share without verification",
+    "Ignore messages",
+    "Report everything immediately"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-098",
+   "q": "One negative impact of misinformation is:",
+   "options": [
+    "Greater clarity",
+    "Harm to communities",
+    "Reduced confusion",
+    "Better safety"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-099",
+   "q": "Online communication convenience can sometimes reduce:",
+   "options": [
+    "Data use",
+    "Meaningful interaction depth",
+    "Typing speed",
+    "Screen time"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-100",
+   "q": "The chapter links social media dependence with weaker:",
+   "options": [
+    "Real-life interpersonal skills",
+    "Mobile hardware",
+    "Classroom furniture",
+    "Library use"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-101",
+   "q": "Excessive reliance on social media content can lead to loss of:",
+   "options": [
+    "Original content and creativity",
+    "Height and weight",
+    "Attendance only",
+    "Screen brightness"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-102",
+   "q": "Students often modify existing digital content to suit their:",
+   "options": [
+    "Needs",
+    "Uniforms",
+    "Vehicles",
+    "Sports scores"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-103",
+   "q": "Loss of creativity hampers innovative thought in fields like:",
+   "options": [
+    "Literature",
+    "Art",
+    "Sculpture",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-104",
+   "q": "During digital transfer of money, the receiver does NOT need to give:",
+   "options": [
+    "OTP",
+    "Passwords",
+    "Click on links",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-105",
+   "q": "The chapter warns users not to fall for requests involving OTP when:",
+   "options": [
+    "Receiving money digitally",
+    "Reading news",
+    "Uploading photos",
+    "Joining a class"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-106",
+   "q": "QR codes can sometimes be used as:",
+   "options": [
+    "Security shields",
+    "Fraudulent links",
+    "Government IDs",
+    "Bank lockers"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-107",
+   "q": "Users should stay away from QR codes offering:",
+   "options": [
+    "Sports news",
+    "Free WiFi",
+    "Train timings",
+    "Study notes"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-108",
+   "q": "“Scan responsibly” refers to being careful with:",
+   "options": [
+    "Only textbooks",
+    "QR codes",
+    "Attendance sheets",
+    "Official seals"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-109",
+   "q": "Loss of originality due to social media mainly affects:",
+   "options": [
+    "Innovation",
+    "Creativity",
+    "Original thinking",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-110",
+   "q": "One safety message in the chapter is that a receiver of digital money should never share:",
+   "options": [
+    "OTP or passwords",
+    "Name only",
+    "Contact list only",
+    "Browser language only"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-111",
+   "q": "Cyber-crimes are criminal activities carried out using:",
+   "options": [
+    "Internet",
+    "Social media platforms",
+    "Digital tools",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-112",
+   "q": "Social media opens the door to a range of:",
+   "options": [
+    "Cyber-crimes",
+    "Classroom activities",
+    "Sports events",
+    "Medical procedures"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-113",
+   "q": "Common cyber-crimes discussed include:",
+   "options": [
+    "Cyberbullying",
+    "Cyberstalking",
+    "Cyber frauds",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-114",
+   "q": "Honey trapping is classified in the chapter as a form of:",
+   "options": [
+    "Online deception",
+    "Physical exercise",
+    "Advertising",
+    "Academic writing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-115",
+   "q": "Cyber frauds are committed mainly for:",
+   "options": [
+    "Financial gain",
+    "Entertainment only",
+    "Decoration",
+    "Public service"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-116",
+   "q": "Cyber-crimes are enabled by:",
+   "options": [
+    "Digital platforms",
+    "Internet access",
+    "Online tools",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-117",
+   "q": "One major reason cyber-crimes spread easily is the:",
+   "options": [
+    "Absence of schools",
+    "Availability of digital tools and social media",
+    "Lack of books",
+    "Weather conditions"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-118",
+   "q": "Cyber-crime victims may suffer:",
+   "options": [
+    "Emotional distress",
+    "Financial loss",
+    "Fear and anxiety",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-119",
+   "q": "The chapter emphasizes the need for:",
+   "options": [
+    "Education and vigilance",
+    "Carelessness online",
+    "More oversharing",
+    "Less privacy"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-120",
+   "q": "Responsible online behaviour is essential to prevent:",
+   "options": [
+    "Cyber-crimes and negative consequences",
+    "School attendance",
+    "Travel delays",
+    "Electricity shortages"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-121",
+   "q": "Cyberbullying refers to using digital platforms to:",
+   "options": [
+    "Teach others",
+    "Bully or harass others",
+    "Play games",
+    "Conduct business"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-122",
+   "q": "Unlike traditional bullying, cyberbullying can happen:",
+   "options": [
+    "Only in school",
+    "At any time",
+    "Only at home",
+    "Only in public places"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-123",
+   "q": "Cyberbullying is not limited to a specific:",
+   "options": [
+    "Language",
+    "Location",
+    "Uniform",
+    "Device brand"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-124",
+   "q": "One type of cyberbullying is:",
+   "options": [
+    "Sending threatening messages",
+    "Spreading rumours",
+    "Sharing embarrassing images without consent",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-125",
+   "q": "Cyberbullying can escalate into:",
+   "options": [
+    "Real-world consequences",
+    "Physical bullying or violence",
+    "Greater emotional harm",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-126",
+   "q": "Victims of cyberbullying may feel:",
+   "options": [
+    "Hopelessness",
+    "Anxiety",
+    "Depression",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-127",
+   "q": "The anonymity of the internet makes it difficult for victims to:",
+   "options": [
+    "Download content",
+    "Identify bullies",
+    "Use emojis",
+    "Create accounts"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-128",
+   "q": "Schools, parents, and social media platforms can combat cyberbullying by:",
+   "options": [
+    "Reporting abusive behaviour",
+    "Blocking bullies",
+    "Supporting victims emotionally",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-129",
+   "q": "Cyberstalking involves using digital tools to:",
+   "options": [
+    "Teach and guide",
+    "Stalk or harass someone",
+    "Improve safety",
+    "Track homework"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-130",
+   "q": "Cyberstalkers often use social media to:",
+   "options": [
+    "Monitor a victim’s activities",
+    "Build school projects",
+    "Promote exercise",
+    "Share weather alerts"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-131",
+   "q": "The purpose of cyberstalking may be to:",
+   "options": [
+    "Instil fear",
+    "Maintain control over the victim",
+    "Cause anxiety",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-132",
+   "q": "Victims of cyberstalking often experience:",
+   "options": [
+    "Extreme stress",
+    "Anxiety",
+    "Constant sense of danger",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-133",
+   "q": "One best way to prevent cyberstalking is to maintain:",
+   "options": [
+    "Strict privacy settings",
+    "Open public profiles",
+    "Weak passwords",
+    "Constant location sharing"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-134",
+   "q": "Preventing cyberstalking also includes:",
+   "options": [
+    "Blocking unwanted contacts",
+    "Reporting suspicious activity",
+    "Both (a) and (b)",
+    "Ignoring privacy entirely"
+   ],
+   "answer": "C",
+   "status": "original"
+  },
+  {
+   "id": "CS3-135",
+   "q": "Cyberbullying differs from offline bullying because it can occur:",
+   "options": [
+    "Anytime and anywhere online",
+    "Only during school hours",
+    "Only in chat rooms",
+    "Only between friends"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-136",
+   "q": "Q136. Cyber frauds involve deceiving individuals for:",
+   "options": [
+    "Financial gain",
+    "Sports improvement",
+    "Travel booking",
+    "Classroom learning"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-137",
+   "q": "Phishing is a fraud in which criminals:",
+   "options": [
+    "Sell real products",
+    "Impersonate legitimate organisations",
+    "Improve security",
+    "Offer scholarships only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-138",
+   "q": "Online shopping scams involve fake online stores selling:",
+   "options": [
+    "Verified goods",
+    "Non-existent products",
+    "Free public resources",
+    "School books only"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-139",
+   "q": "To protect against cyber fraud, users should trust only:",
+   "options": [
+    "Secure websites with “https”",
+    "Every forwarded message",
+    "Unknown links",
+    "Unverified contacts"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-140",
+   "q": "Honey trapping usually begins with:",
+   "options": [
+    "Fake romantic profiles",
+    "School notices",
+    "Verified family accounts",
+    "Official identity cards"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-141",
+   "q": "After gaining trust, honey trappers may request:",
+   "options": [
+    "Intimate photos or videos",
+    "Homework files only",
+    "Grocery lists",
+    "Public speeches"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-142",
+   "q": "Honey trapping may result in:",
+   "options": [
+    "Blackmail",
+    "Financial loss",
+    "Public humiliation",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-143",
+   "q": "One way to prevent honey trapping is:",
+   "options": [
+    "Sharing intimate content quickly",
+    "Being cautious with online relationships",
+    "Trusting strangers immediately",
+    "Ignoring suspicious demands"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-144",
+   "q": "Honey trapping schemes may particularly target:",
+   "options": [
+    "Government officials and uniformed personnel",
+    "Only children",
+    "Only farmers",
+    "Only shopkeepers"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-145",
+   "q": "Identity theft occurs when criminals gain unauthorised access to:",
+   "options": [
+    "Personal information",
+    "Bank details",
+    "Credit card information",
+    "All of these"
+   ],
+   "answer": "D",
+   "status": "original"
+  },
+  {
+   "id": "CS3-146",
+   "q": "A data breach occurs when companies fail to secure:",
+   "options": [
+    "Sensitive information",
+    "Furniture",
+    "School uniforms",
+    "Sports fields"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-147",
+   "q": "Ransomware attacks involve hackers:",
+   "options": [
+    "Deleting batteries",
+    "Encrypting files and demanding payment",
+    "Improving software automatically",
+    "Reducing storage"
+   ],
+   "answer": "B",
+   "status": "original"
+  },
+  {
+   "id": "CS3-148",
+   "q": "Ransomware is commonly spread through:",
+   "options": [
+    "Malicious email attachments or infected websites",
+    "Printed notices",
+    "Postal letters",
+    "Newspaper advertisements"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-149",
+   "q": "Cyber espionage refers to hacking for gathering:",
+   "options": [
+    "Confidential or classified information",
+    "Sports results only",
+    "Tourist photos",
+    "Public songs"
+   ],
+   "answer": "A",
+   "status": "original"
+  },
+  {
+   "id": "CS3-150",
+   "q": "The chapter concludes that safer online use requires:",
+   "options": [
+    "Education, vigilance, and responsible behaviour",
+    "Oversharing and trust in strangers",
+    "Ignoring privacy settings",
+    "Posting without thinking"
+   ],
+   "answer": "A",
+   "status": "original"
+  }
+ ]
+}
