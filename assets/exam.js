@@ -6,6 +6,11 @@ const date = d => new Date(d).toLocaleString('en-IN', {day:'2-digit', month:'sho
 const store = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }, del: k => { try { localStorage.removeItem(k); } catch {} } };
 const pct = a => a.max_score ? Math.round(a.score / a.max_score * 1000) / 10 : 0;
 const grade = p => p >= 70 ? 'A' : p >= 55 ? 'B' : p >= 33 ? 'C' : 'Fail';
+// Change to true when the OTP email is ready. Until then, exam.html?login=1 shows the login for testing.
+const LOGIN_OPEN = false;
+const loginOn = LOGIN_OPEN || new URLSearchParams(location.search).get('login') === '1';
+// B Certificate written paper: questions per subject (marks / 2), same as private.blueprint in the database
+const GUEST = { code: 'B', title: 'B Certificate Full Mock Exam', minutes: 150, mark: 2, penalty: 0.5, questions: 175, plan: [['Weapon Training',10],['Obstacle Training',5],['Drone',7],['NCC Building Blocks',4],['National Integration',3],['Border & Coastal Areas',5],['Disaster Management',11],['Environmental Awareness & General Awareness',7],['Living with Nature',5],['SSCD',10],['Morale & Ethics',7],['Personality Development',13],['Cyber Science',11],['Career Counselling',4],['Physical & Mental Wellness',18],['Military History',10],['Armed Forces',6],['Field Craft & Battle Craft',10],['Military Communication',5],['Map Reading',17],['Military Weapons & Equipment',7]] };
 let me = null, X = null, tick = null, tab = 'approve', college = null;
 
 async function rpc(name, args) {
@@ -21,7 +26,31 @@ async function run(btn, fn) { if (btn) btn.disabled = true; try { await fn(); } 
 function sure(btn, text) { if (btn.dataset.sure) return true; const old = btn.textContent; btn.dataset.sure = 1; btn.textContent = text; setTimeout(() => { delete btn.dataset.sure; btn.textContent = old; }, 4000); return false; }
 
 /* ---------- Login ---------- */
+function guestView() {
+  $('logout').classList.add('hide');
+  const old = store.get('ncc-guest');
+  view(`${examCard(GUEST, true)}<p class="msg" id="msg" aria-live="polite"></p>${old && new Date(old.ends_at) > new Date() ? '<p>You have an unfinished exam. Press the button to continue it.</p>' : ''}<div class="card"><h2>Cadet, ANO and Admin login</h2><p class="mute">Login will open soon. It will let your ANO see your result and prepare the rank list.</p></div>`);
+  app.onclick = ev => { const b = ev.target.closest('[data-start]'); if (b) run(b, startGuest); };
+}
+async function startGuest() {
+  let a = store.get('ncc-guest');
+  if (!a || new Date(a.ends_at) <= new Date()) {
+    if (a) store.del('ncc-' + a.id);
+    const cat = await getJson('data/subjects.json'), ids = [];
+    for (const [name, n] of GUEST.plan) { const fs = await Promise.all(cat.subjects.find(x => x.name === name).chapters.map(c => getJson(c.file))); ids.push(...mix(fs.flatMap(f => f.questions.map(q => q.id))).slice(0, n)); }
+    const t = Date.now(); a = { id: 'guest-' + t, guest: true, exam: GUEST.code, question_ids: ids, started_at: new Date(t), ends_at: new Date(t + GUEST.minutes * 6e4) };
+    store.set('ncc-guest', a);
+  }
+  await openExam({ ...a, now: new Date() });
+}
+function markGuest(a, qs, picks) {
+  const subjects = GUEST.plan.map(([subject, n]) => { const g = qs.filter(q => q.subject === subject), c = g.filter(q => picks[q.id] === q.answer).length, w = g.filter(q => picks[q.id] && picks[q.id] !== q.answer).length; return { subject, n, c, w, score: c * GUEST.mark - w * GUEST.penalty }; });
+  const sum = k => subjects.reduce((t, s) => t + s[k], 0), c = sum('c'), w = sum('w');
+  store.del('ncc-guest');
+  return { ...a, picks, subjects, correct: c, wrong: w, skipped: qs.length - c - w, score: sum('score'), max_score: qs.length * GUEST.mark, late: false };
+}
 function loginView(email = '') {
+  if (!loginOn) return guestView();
   $('logout').classList.add('hide');
   view(`<div class="card"><h2>Log in with your email</h2><p class="mute">Cadets, ANOs and Admin use the same login. A one-time code (OTP) will be sent to your email. No password is needed.</p>
   <form id="f"><label for="em">Email address</label><input id="em" type="email" autocomplete="email" required value="${esc(email)}"><div class="nav"><button class="btn" id="go">Send OTP</button></div></form><p class="msg" id="msg" aria-live="polite"></p></div>`);
@@ -71,7 +100,7 @@ function pendingView() {
   view(`<div class="card"><h2>Waiting for ANO approval</h2><p>${esc(c.name)} · ${esc(c.reg_no)}<br>${esc(c.college)}</p><p class="mute">You can start the full mock exam after your ANO approves you. Until then, use the practice portal.</p><div class="nav"><button class="btn" id="chk">Check again</button><button class="btn alt" id="ed">Correct my details</button></div><p class="msg" id="msg"></p></div>`);
   $('chk').onclick = ev => run(ev.target, async () => { await home(); if (me.cadet?.status === 'pending') say('Not approved yet.'); }); $('ed').onclick = registerView;
 }
-const examCard = x => `<div class="card"><h2>${esc(x.title)}</h2><div class="facts"><div><b>${x.questions}</b>questions</div><div><b>${x.minutes}</b>minutes</div><div><b>+${x.mark}</b>correct</div><div><b>−${x.penalty}</b>wrong</div></div><p class="small mute">No marks are cut for questions left blank. Your answers are saved on this device, so continue on the same phone if the page closes. The clock does not stop. Your first attempt counts for the rank list.</p><div class="nav"><button class="btn red" data-start="${esc(x.code)}">Start or continue exam</button></div></div>`;
+const examCard = (x, guest) => `<div class="card"><h2>${esc(x.title)}</h2><div class="facts"><div><b>${x.questions}</b>questions</div><div><b>${x.minutes}</b>minutes</div><div><b>+${x.mark}</b>correct</div><div><b>−${x.penalty}</b>wrong</div></div><p class="small mute">No marks are cut for questions left blank. Your answers are saved on this device, so continue on the same phone if the page closes. The clock does not stop. ${guest ? 'No login is needed. Your name is not asked and the result is not sent to anyone, so take a screenshot if your ANO wants it.' : 'Your first attempt counts for the rank list.'}</p><div class="nav"><button class="btn red" data-start="${esc(x.code)}">Start or continue exam</button></div></div>`;
 async function cadetView() {
   const rs = await rpc('my_results');
   view(`<div class="card"><h2>Welcome, ${esc(me.cadet.name)}</h2><p class="mute">${esc(me.cadet.reg_no)} · ${esc(me.cadet.college)}</p></div><p class="msg" id="msg" aria-live="polite"></p>${me.exams.map(examCard).join('')}
@@ -90,7 +119,10 @@ async function questions(ids) {
 }
 const mix = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 async function startExam(code) {
-  const a = await rpc('start_exam', { p_exam: code }), qs = await questions(a.question_ids);
+  await openExam(await rpc('start_exam', { p_exam: code }));
+}
+async function openExam(a) {
+  const qs = await questions(a.question_ids);
   const saved = store.get('ncc-' + a.id) || { picks: {}, i: 0, order: {} };
   for (const q of qs) saved.order[q.id] ??= q.options.some(o => /^(both|all|none|neither)\b/i.test(o)) ? [0,1,2,3] : mix([0,1,2,3]);
   // The clock follows the server's time, not the phone's
@@ -119,7 +151,7 @@ function draw() {
 async function send() {
   X.busy = true; clearInterval(tick); $('sub2').disabled = true; $('opts').onclick = null;
   say('Submitting…', true);
-  try { const a = await rpc('submit_exam', { p_id: X.a.id, p_picks: X.picks }); store.del('ncc-' + a.id); $('logout').classList.remove('hide'); await resultView(a); }
+  try { const a = X.a.guest ? markGuest(X.a, X.qs, X.picks) : await rpc('submit_exam', { p_id: X.a.id, p_picks: X.picks }); store.del('ncc-' + a.id); $('logout').classList.toggle('hide', !!a.guest); await resultView(a); }
   catch (e) { say(e.message + ' Your answers are safe on this device. Connect to the internet and press Submit again.'); const b = $('sub2'); b.disabled = false; b.onclick = send; b.textContent = 'Submit again'; }
 }
 async function resultView(a) {
@@ -129,7 +161,7 @@ async function resultView(a) {
   <p class="small mute">The level uses written marks only. The real grade also adds 150 practical marks, and you must pass each paper.${a.late ? ' <b>This exam was submitted after the time ended.</b>' : ''}</p><div class="nav"><button class="btn" id="bk">Back</button></div></div>
   <div class="card"><h2>Subject-wise marks</h2><div class="tw"><table><tr><th>Subject</th><th class="n">Questions</th><th class="n">Correct</th><th class="n">Wrong</th><th class="n">Marks</th></tr>${(a.subjects || []).map(s => `<tr><td>${esc(s.subject)}${s.c / s.n < .5 ? ' <b class="bad-t">Revise</b>' : ''}</td><td class="n">${s.n}</td><td class="n">${s.c}</td><td class="n">${s.w}</td><td class="n">${s.score} / ${s.n * a.max_score / a.question_ids.length}</td></tr>`).join('')}</table></div></div>
   <div class="card"><h2>Review answers</h2><div id="rev">Loading…</div></div>`);
-  $('bk').onclick = () => home().catch(e => alert(e.message));
+  $('bk').onclick = () => (a.guest ? Promise.resolve(loginView()) : home()).catch(e => alert(e.message));
   try { const qs = await questions(a.question_ids); if ($('rev')) $('rev').innerHTML = qs.map((q, i) => { const k = a.picks?.[q.id], good = k === q.answer; return `<div class="rev"><p>${i + 1}. ${esc(q.q)}</p><div>Your answer: ${k ? `<span class="${good ? 'ok-t' : 'bad-t'}">${esc(q.options[L.indexOf(k)])}</span>` : '<span class="mute">Left blank</span>'}</div>${good ? '' : `<div>Correct answer: <span class="ok-t">${esc(q.options[L.indexOf(q.answer)])}</span></div>`}</div>`; }).join(''); }
   catch (e) { if ($('rev')) $('rev').textContent = e.message; }
 }
