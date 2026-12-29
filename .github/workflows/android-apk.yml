@@ -30,7 +30,7 @@ jobs:
       - name: Copy the portal into the app (works offline)
         run: |
           mkdir -p www
-          cp -r index.html data assets www/
+          cp -r index.html exam.html data assets www/
 
       - name: Create Android project
         run: npx cap add android
